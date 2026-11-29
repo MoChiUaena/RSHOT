@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T02:30:07.937Z",
+  "generatedAt": "2026-11-29T02:30:08.644Z",
   "categories": [
     {
       "key": "paper",
@@ -29,31 +29,7 @@
   ],
   "sources": [
     {
-      "name": "GDAL · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "NASA Earthdata · 科学数据与工具",
-      "kind": "rss"
-    },
-    {
-      "name": "STAC FastAPI · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "TorchGeo · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "Earth System Science Data · 数据论文与讨论稿",
-      "kind": "web_list"
-    },
-    {
-      "name": "PySTAC · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "Google Earth 与 Earth Engine · 官方博客",
+      "name": "earthaccess · 稳定版本发布",
       "kind": "rss"
     },
     {
@@ -61,7 +37,11 @@
       "kind": "rss"
     },
     {
-      "name": "Copernicus Data Space · 数据与平台动态",
+      "name": "Earth System Science Data · 数据论文与讨论稿",
+      "kind": "web_list"
+    },
+    {
+      "name": "openEO Python Client · 稳定版本发布",
       "kind": "rss"
     },
     {
@@ -69,15 +49,7 @@
       "kind": "rss"
     },
     {
-      "name": "ESA · 对地观测",
-      "kind": "rss"
-    },
-    {
-      "name": "rioxarray · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "EOReader · 稳定版本发布",
+      "name": "Copernicus Data Space · 数据与平台动态",
       "kind": "rss"
     },
     {
@@ -89,7 +61,31 @@
       "kind": "rss"
     },
     {
-      "name": "earthaccess · 稳定版本发布",
+      "name": "rioxarray · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "Google Earth 与 Earth Engine · 官方博客",
+      "kind": "rss"
+    },
+    {
+      "name": "PySTAC · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "EOReader · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "GDAL · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "NASA Earthdata · 科学数据与工具",
+      "kind": "rss"
+    },
+    {
+      "name": "geemap · 稳定版本发布",
       "kind": "rss"
     },
     {
@@ -97,15 +93,43 @@
       "kind": "rss"
     },
     {
-      "name": "openEO Python Client · 稳定版本发布",
+      "name": "STAC FastAPI · 稳定版本发布",
       "kind": "rss"
     },
     {
-      "name": "geemap · 稳定版本发布",
+      "name": "ESA · 对地观测",
+      "kind": "rss"
+    },
+    {
+      "name": "TorchGeo · 稳定版本发布",
       "kind": "rss"
     }
   ],
   "items": [
+    {
+      "id": "unajj7jmcjzgs3j1iac98dsv5",
+      "title": "预印本利用测高海平面数据构建全球虚拟海岸站网络",
+      "originalTitle": "Global network of virtual coastal stations from altimetry-based sea level data",
+      "summary": "基于论文摘要，研究构建了包含1653个虚拟海岸站的海平面数据网络，站点平均距海岸约4 km，其中20%距海岸不足2 km。",
+      "reason": "该研究通过针对海岸带的重跟踪与地球物理改正，在更靠近海岸的位置建立海平面时间序列，并与其他测高数据集及验潮站记录进行比较验证。",
+      "source": {
+        "name": "Earth System Science Data · 数据论文与讨论稿",
+        "kind": "web_list",
+        "firstParty": true
+      },
+      "originalUrl": "https://essd.copernicus.org/preprints/essd-2026-934/",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "timelineAt": "2026-11-28T07:27:44.509Z",
+      "category": "data",
+      "tags": [
+        "论文/研究",
+        "海洋",
+        "气候",
+        "ESA"
+      ],
+      "score": 83,
+      "selected": true
+    },
     {
       "id": "bgqru2ymufacvo0fdm8avh3pk",
       "title": "UzSolarHeat Weather 预印本发布乌兹别克斯坦170个节点的太阳能长周期调整代表年数据集",
@@ -5033,6 +5057,33 @@
     }
   ],
   "reports": [
+    {
+      "kind": "daily",
+      "key": "2026-11-29",
+      "title": "遥感日报 · 2026-11-29",
+      "generatedAt": "2026-11-29T00:00:41.795Z",
+      "editorialMode": "model",
+      "lead": {
+        "title": "全球虚拟海岸站网络构建",
+        "leadParagraph": "预印本研究利用测高海平面数据，构建了包含1653个虚拟海岸站的全球海平面数据网络。站点平均距海岸约4公里，其中20%的站点距海岸不足2公里。"
+      },
+      "overview": null,
+      "sections": [
+        {
+          "label": "数据集与基准",
+          "summary": null,
+          "items": [
+            {
+              "itemId": "unajj7jmcjzgs3j1iac98dsv5",
+              "title": "预印本利用测高海平面数据构建全球虚拟海岸站网络",
+              "summary": "基于论文摘要，研究构建了包含1653个虚拟海岸站的海平面数据网络，站点平均距海岸约4 km，其中20%距海岸不足2 km。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/preprints/essd-2026-934/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "kind": "daily",
       "key": "2026-11-28",
@@ -10431,6 +10482,7 @@
       "group": "company",
       "definition": "ESA 的遥感研究、观测数据与工程动态。",
       "itemIds": [
+        "unajj7jmcjzgs3j1iac98dsv5",
         "vfwb96wzjckmrihzvhxc5u88z",
         "mq9u0rq1tokp5cfhcjcq5j5to",
         "xruyou2g1ukxrjwo1sldxqyic",
@@ -10896,6 +10948,7 @@
       "group": "genre",
       "definition": "值得关注的遥感论文与研究，保留原文入口与适用条件。",
       "itemIds": [
+        "unajj7jmcjzgs3j1iac98dsv5",
         "f1uyi073xef3fvxn2gcfuxu2p",
         "m9cu3s7lxx8xn8d8v0fd71c8k",
         "hmxyje9sn9ozbgqumhpw5h791",
@@ -11161,7 +11214,7 @@
     }
   ],
   "hot": {
-    "computedAt": "2026-11-28T02:25:17.079Z",
+    "computedAt": "2026-11-29T02:25:39.782Z",
     "windowHours": 48,
     "entries": []
   }
