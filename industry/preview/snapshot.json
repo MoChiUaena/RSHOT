@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T02:30:08.644Z",
+  "generatedAt": "2026-11-30T02:30:09.827Z",
   "categories": [
     {
       "key": "paper",
@@ -29,6 +29,70 @@
   ],
   "sources": [
     {
+      "name": "GDAL · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "TorchGeo · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "Earth System Science Data · 数据论文与讨论稿",
+      "kind": "web_list"
+    },
+    {
+      "name": "NASA Earthdata · 科学数据与工具",
+      "kind": "rss"
+    },
+    {
+      "name": "中国科学院空天院 · 科研动态",
+      "kind": "web_list"
+    },
+    {
+      "name": "geemap · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "PySTAC · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "arXiv · 遥感与地球观测预印本",
+      "kind": "rss"
+    },
+    {
+      "name": "Copernicus Data Space · 数据与平台动态",
+      "kind": "rss"
+    },
+    {
+      "name": "openEO Python Client · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "ESA · 对地观测",
+      "kind": "rss"
+    },
+    {
+      "name": "EOReader · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "Google Earth 与 Earth Engine · 官方博客",
+      "kind": "rss"
+    },
+    {
+      "name": "rioxarray · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "STAC FastAPI · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "Rasterio · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
       "name": "earthaccess · 稳定版本发布",
       "kind": "rss"
     },
@@ -37,71 +101,7 @@
       "kind": "rss"
     },
     {
-      "name": "Earth System Science Data · 数据论文与讨论稿",
-      "kind": "web_list"
-    },
-    {
-      "name": "openEO Python Client · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
       "name": "TerraTorch · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "Copernicus Data Space · 数据与平台动态",
-      "kind": "rss"
-    },
-    {
-      "name": "中国科学院空天院 · 科研动态",
-      "kind": "web_list"
-    },
-    {
-      "name": "Rasterio · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "rioxarray · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "Google Earth 与 Earth Engine · 官方博客",
-      "kind": "rss"
-    },
-    {
-      "name": "PySTAC · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "EOReader · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "GDAL · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "NASA Earthdata · 科学数据与工具",
-      "kind": "rss"
-    },
-    {
-      "name": "geemap · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "arXiv · 遥感与地球观测预印本",
-      "kind": "rss"
-    },
-    {
-      "name": "STAC FastAPI · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "ESA · 对地观测",
-      "kind": "rss"
-    },
-    {
-      "name": "TorchGeo · 稳定版本发布",
       "kind": "rss"
     }
   ],
@@ -7902,6 +7902,135 @@
     },
     {
       "kind": "weekly",
+      "key": "2026-W48",
+      "title": "RSHOT 周报 · 2026-W48",
+      "generatedAt": "2026-11-30T02:00:31.272Z",
+      "editorialMode": "model",
+      "lead": {
+        "title": "开放词汇分割多点推进 海洋气候数据更新",
+        "leadParagraph": "本期覆盖2026-11-23至2026-11-29，入选动态显示开放词汇视觉方法正从通用分割扩展到SAR解译、建筑损伤评估和云检测：SOVS-Net面向SAR图像，HS-OVSeg融合场景级、目标级和像素级监督，LAMIA-IBDA将视觉—语言对齐落实到单体建筑损伤，十二种零样本方法的云检测评测则揭示厚云、薄云、云阴影与背景的多类别分割仍具挑战。数据方面，1653个虚拟海岸站网络、CORA OA 1960–2024全球温盐场及乌兹别克斯坦、澳大利亚太阳能数据集扩充了观测与应用基础。工具端，earthaccess v1.0.0默认改用HTTPS，openEO后端提升批量任务速度、处理范围和输出可靠性。"
+      },
+      "overview": "本期覆盖2026-11-23至2026-11-29，入选动态显示开放词汇视觉方法正从通用分割扩展到SAR解译、建筑损伤评估和云检测：SOVS-Net面向SAR图像，HS-OVSeg融合场景级、目标级和像素级监督，LAMIA-IBDA将视觉—语言对齐落实到单体建筑损伤，十二种零样本方法的云检测评测则揭示厚云、薄云、云阴影与背景的多类别分割仍具挑战。数据方面，1653个虚拟海岸站网络、CORA OA 1960–2024全球温盐场及乌兹别克斯坦、澳大利亚太阳能数据集扩充了观测与应用基础。工具端，earthaccess v1.0.0默认改用HTTPS，openEO后端提升批量任务速度、处理范围和输出可靠性。",
+      "sections": [
+        {
+          "label": "开放词汇方法拓展",
+          "summary": "开放词汇与视觉—语言方法成为本期最集中的方法主线。SOVS-Net面向SAR图像开放词汇语义分割，HS-OVSeg以场景级、目标级和像素级异构监督支持多粒度分割，LAMIA-IBDA则将实例自适应对齐用于双时相影像的单体建筑损伤评估。GeOPD通过显式地理上下文标注和GeoContext-5K开展遥感多模态模型蒸馏，云检测评测同时提示零样本方法在多类别任务上的局限。",
+          "items": [
+            {
+              "itemId": "ldyro4e5c422wz3b112rs227o",
+              "title": "空天院团队提出SAR图像开放词汇语义分割框架SOVS-Net",
+              "summary": "中国科学院空天信息创新研究院王超团队提出SAR图像开放词汇语义分割框架SOVS-Net，相关论文发表于《ISPRS Journal of Photogrammetry and Remote Sensing》。",
+              "sourceName": "中国科学院空天院 · 科研动态",
+              "originalUrl": "https://aircas.cas.cn/dtxw/kydt/202611/t20261124_8313161.html"
+            },
+            {
+              "itemId": "je0m8ilx35002845a4vb10xf2",
+              "title": "预印本提出 HS-OVSeg：通过异构监督实现遥感多粒度开放词汇语义分割",
+              "summary": "基于论文摘要，HS-OVSeg 预印本提出统一训练框架，融合场景级、目标级和像素级异构监督，用于遥感开放词汇语义分割。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2611.32518v1"
+            },
+            {
+              "itemId": "y42cq0hbke9e669k36tl7e5hn",
+              "title": "预印本提出 LAMIA-IBDA：以实例自适应视觉—语言对齐开展建筑损伤评估",
+              "summary": "基于论文摘要，LAMIA-IBDA 提出面向双时相遥感影像实例级建筑损伤评估的视觉—语言框架，使损伤语义适应局部观测和单体建筑。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2611.32777v1"
+            },
+            {
+              "itemId": "e39q5zgnyhrkqqp1l0cl9z28m",
+              "title": "预印本评测十二种零样本开放词汇分割方法的云检测能力与局限",
+              "summary": "Jose Sosa 在预印本中评测十二种零样本开放词汇语义分割方法的云检测能力，覆盖六个公开地球观测数据集，且不针对目标数据微调或适配。基于论文摘要，SegEarth-OV3 在其中四个数据集上取得最高的二值云检测表现，而厚云、薄云、云阴影和背景的多类别分割仍更具挑战；受控实验还显示提示词敏感性因模型而异。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2611.32625v1"
+            },
+            {
+              "itemId": "hmxyje9sn9ozbgqumhpw5h791",
+              "title": "预印本提出 GeOPD：用显式地理上下文标注进行遥感多模态模型的 on-policy 蒸馏",
+              "summary": "基于论文摘要，Yichang Luo 的预印本提出 GeOPD，并构建含 5,394 个训练对的 GeoContext-5K，将遥感 VQA 中的空间线索、视觉事实和支持区域显式化，用于在保留周边空间参照的条件下进行 on-policy 蒸馏。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2611.34700v1"
+            }
+          ]
+        },
+        {
+          "label": "海洋气候数据更新",
+          "summary": "海洋与气候数据产品覆盖海平面、温盐和太阳能应用。全球虚拟海岸站网络包含1653个站点，平均距海岸约4 km；CORA OA 1960–2024提供0.5°分辨率、0–5500 m共186层的全球月均温盐客观分析场，并更新分析初猜。UzSolarHeat Weather构建乌兹别克斯坦170个节点的逐小时太阳能代表年，TMY-MER与TMY-MER-IDW则服务澳大利亚太阳辐射评估。",
+          "items": [
+            {
+              "itemId": "fopp09y0d6qbkc9fx9ib8dzxo",
+              "title": "CORA OA 1960–2024发布全球网格化现场温盐数据集，更新客观分析初猜",
+              "summary": "基于论文摘要，CORA OA 1960–2024提供由Copernicus Marine Service分发的全球网格化月均温盐客观分析场，水平分辨率0.5°、0–5500 m设186个垂向层，并以WOA23年代际温盐气候态时间插值得到的月场更新分析初猜。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/8821/2026/"
+            },
+            {
+              "itemId": "unajj7jmcjzgs3j1iac98dsv5",
+              "title": "预印本利用测高海平面数据构建全球虚拟海岸站网络",
+              "summary": "基于论文摘要，研究构建了包含1653个虚拟海岸站的海平面数据网络，站点平均距海岸约4 km，其中20%距海岸不足2 km。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/preprints/essd-2026-934/"
+            },
+            {
+              "itemId": "bgqru2ymufacvo0fdm8avh3pk",
+              "title": "UzSolarHeat Weather 预印本发布乌兹别克斯坦170个节点的太阳能长周期调整代表年数据集",
+              "summary": "基于论文摘要，UzSolarHeat Weather 构建乌兹别克斯坦全国模拟电网170个节点的逐小时太阳能代表年，以 NSRDB Meteosat-IODC（2017至2019年）提供逐小时变化，并在候选月选择前分别按全球辐射42年、直射辐射25年的气候态统一尺度。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/preprints/essd-2026-896/"
+            },
+            {
+              "itemId": "rmspwss52fvyrqtddsqh5cqyq",
+              "title": "研究构建澳大利亚太阳辐射评估用空间分布典型气象年数据集 TMY-MER 与 TMY-MER-IDW",
+              "summary": "基于论文摘要，研究开发 TMY-MER 与 TMY-MER-IDW，为澳大利亚以 GHI 为中心的太阳辐射分析提供空间分布典型气象年产品。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/8923/2026/"
+            }
+          ]
+        },
+        {
+          "label": "遥感工具链升级",
+          "summary": "数据访问与云端处理工具同步调整。earthaccess v1.0.0稳定版让open()、download()和virtualize()默认改用HTTPS，保留旧行为需传入access=\"s3\"，并移除运行时AWS us-west-2检测。Copernicus Data Space的openEO后端通过任务跟踪、性能和内存改进加快批量任务、支持更大处理范围并改善输出可靠性，示例以一整年Sentinel-2 10 m数据生成154×114 km合成结果。",
+          "items": [
+            {
+              "itemId": "nufwx9l5i1dzk41e0b5tt17zf",
+              "title": "earthaccess v1.0.0 稳定版发布，默认改用 HTTPS 并更新检索接口",
+              "summary": "earthaccess 发布 v1.0.0 稳定版，open()、download() 和 virtualize() 默认改用 HTTPS，保留旧行为需传入 access=\"s3\"，并移除运行时 AWS us-west-2 检测。",
+              "sourceName": "earthaccess · 稳定版本发布",
+              "originalUrl": "https://github.com/earthaccess-dev/earthaccess/releases/tag/v1.0.0"
+            },
+            {
+              "itemId": "pk71zslrbaehq42jud6b4bd93",
+              "title": "openEO 更新：批量任务提速并支持更大范围，改进输出可靠性",
+              "summary": "Copernicus Data Space 的 openEO 后端上线更新，通过 job tracker 优化与性能、内存改进加快批量任务并支持更大处理范围，示例为单个任务以一整年 Sentinel-2 10 m 数据生成 154×114 km 合成结果，可处理规模仍取决于数据与处理步骤。",
+              "sourceName": "Copernicus Data Space · 数据与平台动态",
+              "originalUrl": "https://dataspace.copernicus.eu/news/2026-11-26-whats-new-openeo-faster-larger-batch-jobs-and-more-reliable-results"
+            }
+          ]
+        },
+        {
+          "label": "基础模型表征评测",
+          "summary": "预训练表征的效用与可解释性受到直接检验。TerraMind相关研究不直接处理原始影像，而在其压缩潜空间表示上进行线性与非线性探测，用Sentinel-1 GRD SAR影像完成船舶检测、定位和类型分类。另一项预印本评估AlphaEarth Foundation Model嵌入在摩洛哥农业LULC和灌溉类型制图中的表现，并与单日期及时序遥感特征比较，关注嵌入的物理可解释性。",
+          "items": [
+            {
+              "itemId": "qneqw9033ifhaece9ww9i3anf",
+              "title": "预印本：基于 TerraMind 潜空间表示的 Sentinel-1 船舶检测、定位与类型分类",
+              "summary": "基于论文摘要，Rikard Vinge 在预印本中提出直接在 TerraMind 压缩潜空间表示上进行线性与非线性探测，以 Sentinel-1 GRD 的 SAR 影像完成船舶检测、定位和表征，减少直接处理原始影像的需求。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2611.34899v1"
+            },
+            {
+              "itemId": "m9cu3s7lxx8xn8d8v0fd71c8k",
+              "title": "预印本评估 AlphaEarth Foundation 嵌入在摩洛哥农业制图中的效用与物理可解释性",
+              "summary": "基于论文摘要，该预印本评估 AlphaEarth Foundation Model（AEF）嵌入用于摩洛哥农业 LULC 和灌溉类型制图，并与单日期及时序遥感特征比较。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2611.34019v1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "weekly",
       "key": "2026-W47",
       "title": "RSHOT 周报 · 2026-W47",
       "generatedAt": "2026-11-23T02:00:27.895Z",
@@ -11214,7 +11343,7 @@
     }
   ],
   "hot": {
-    "computedAt": "2026-11-29T02:25:39.782Z",
+    "computedAt": "2026-11-30T02:25:17.021Z",
     "windowHours": 48,
     "entries": []
   }
