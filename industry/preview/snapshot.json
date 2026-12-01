@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T02:30:09.827Z",
+  "generatedAt": "2026-12-01T02:30:08.363Z",
   "categories": [
     {
       "key": "paper",
@@ -29,55 +29,11 @@
   ],
   "sources": [
     {
-      "name": "GDAL · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "TorchGeo · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "Earth System Science Data · 数据论文与讨论稿",
-      "kind": "web_list"
-    },
-    {
-      "name": "NASA Earthdata · 科学数据与工具",
-      "kind": "rss"
-    },
-    {
       "name": "中国科学院空天院 · 科研动态",
       "kind": "web_list"
     },
     {
-      "name": "geemap · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "PySTAC · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
       "name": "arXiv · 遥感与地球观测预印本",
-      "kind": "rss"
-    },
-    {
-      "name": "Copernicus Data Space · 数据与平台动态",
-      "kind": "rss"
-    },
-    {
-      "name": "openEO Python Client · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "ESA · 对地观测",
-      "kind": "rss"
-    },
-    {
-      "name": "EOReader · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "Google Earth 与 Earth Engine · 官方博客",
       "kind": "rss"
     },
     {
@@ -85,11 +41,19 @@
       "kind": "rss"
     },
     {
-      "name": "STAC FastAPI · 稳定版本发布",
+      "name": "Copernicus Data Space · 数据与平台动态",
       "kind": "rss"
     },
     {
-      "name": "Rasterio · 稳定版本发布",
+      "name": "Google Earth 与 Earth Engine · 官方博客",
+      "kind": "rss"
+    },
+    {
+      "name": "NASA Earthdata · 科学数据与工具",
+      "kind": "rss"
+    },
+    {
+      "name": "GDAL · 稳定版本发布",
       "kind": "rss"
     },
     {
@@ -97,15 +61,175 @@
       "kind": "rss"
     },
     {
-      "name": "Earth Engine API · 稳定版本发布",
+      "name": "geemap · 稳定版本发布",
       "kind": "rss"
     },
     {
       "name": "TerraTorch · 稳定版本发布",
       "kind": "rss"
+    },
+    {
+      "name": "ESA · 对地观测",
+      "kind": "rss"
+    },
+    {
+      "name": "openEO Python Client · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "STAC FastAPI · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "PySTAC · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "Rasterio · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "Earth System Science Data · 数据论文与讨论稿",
+      "kind": "web_list"
+    },
+    {
+      "name": "EOReader · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "Earth Engine API · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "TorchGeo · 稳定版本发布",
+      "kind": "rss"
     }
   ],
   "items": [
+    {
+      "id": "frlrh92x9dfbijes2cqzhchr6",
+      "title": "Copernicus Data Space说明Sentinel-5P O3和CLOUD产品UPAS 3.0.1的QA值问题，并给出UPAS 3.0.2部署前的临时过滤建议",
+      "originalTitle": "Sentinel-5P O3 and CLOUD: UPAS 3.0.1 QA Value Issue and Temporary Filtering Recommendations until UPAS 3.0.2 Deployment",
+      "summary": "Copernicus Data Space针对Sentinel-5P O3和CLOUD产品的UPAS 3.0.1处理质量问题给出临时过滤建议：饱和标志被过于频繁地错误设置，导致QA值过度降低，常用QA值大于0.5的筛选可能使部分轨道区域出现空缺。",
+      "reason": "针对UPAS 3.0.1中饱和标志误设导致QA值过度降低的问题，给出O3与CLOUD产品各自可执行的临时过滤条件及Python示例，有助于避免常规阈值筛选造成轨道部分区域数据空缺。",
+      "source": {
+        "name": "Copernicus Data Space · 数据与平台动态",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://dataspace.copernicus.eu/news/2026-11-30-sentinel-5p-o3-and-cloud-upas-301-qa-value-issue-and-temporary-filtering",
+      "publishedAt": "2026-11-30T12:21:14.000Z",
+      "timelineAt": "2026-11-30T15:13:43.424Z",
+      "category": "data",
+      "tags": [
+        "工具更新",
+        "卫星/传感器",
+        "数据质量",
+        "定量反演",
+        "Copernicus"
+      ],
+      "score": 66,
+      "selected": true
+    },
+    {
+      "id": "umzgkmdhvemhg8rxf03kyxrva",
+      "title": "《遥感考古：理论、技术与应用》正式出版",
+      "originalTitle": null,
+      "summary": "中国科学院空天信息创新研究院副研究员骆磊撰写的学术专著《遥感考古：理论、技术与应用》近日由测绘出版社正式出版。全书共九章，围绕“理论、技术与应用”主线，系统梳理物探、声呐、多/高光谱、合成孔径雷达和激光雷达等技术，并展望人工智能、大数据、云计算、数字孪生在遥感考古中的应用。",
+      "reason": null,
+      "source": {
+        "name": "中国科学院空天院 · 科研动态",
+        "kind": "web_list",
+        "firstParty": true
+      },
+      "originalUrl": "https://aircas.cas.cn/dtxw/kydt/202611/t20261130_8317950.html",
+      "publishedAt": "2026-11-29T16:00:00.000Z",
+      "timelineAt": "2026-11-30T07:12:19.812Z",
+      "category": "paper",
+      "tags": [
+        "论文/研究",
+        "光学遥感",
+        "SAR",
+        "高光谱",
+        "LiDAR",
+        "中国科学院空天院"
+      ],
+      "score": 40,
+      "selected": false
+    },
+    {
+      "id": "i66a28wvvb3fsepmu1nsq2mq8",
+      "title": "研究发布北半球1950–2025年知识引导逐日多层土壤冻融数据集FT-KGML",
+      "originalTitle": "A knowledge-guided daily multi-layer soil freeze-thaw dataset for the Northern Hemisphere during 1950–2025",
+      "summary": "基于论文摘要，研究发布FT-KGML数据集，以0.1°空间分辨率提供北半球冻土区1950–2025年10、30和50 cm深度的逐日土壤冻融状态。",
+      "reason": "基于论文摘要，该研究以土壤温度模拟与原位观测约束的知识引导神经网络生成1950–2025年北半球逐日多层土壤冻融数据，并用独立站点及其他冻融产品进行评估。",
+      "source": {
+        "name": "Earth System Science Data · 数据论文与讨论稿",
+        "kind": "web_list",
+        "firstParty": true
+      },
+      "originalUrl": "https://essd.copernicus.org/articles/18/9011/2026/",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "timelineAt": "2026-11-30T06:12:22.697Z",
+      "category": "data",
+      "tags": [
+        "数据集/基准",
+        "分类识别",
+        "时序分析",
+        "定量反演"
+      ],
+      "score": 85,
+      "selected": true
+    },
+    {
+      "id": "uypdchabzxokifu2zdesm4ocz",
+      "title": "全球蒸散发趋势研究系统比较14套数据集并提出趋势签名拓扑框架",
+      "originalTitle": "Agreement, opposition, and dataset influence in global evapotranspiration trends",
+      "summary": "该研究系统比较2000–2019年14套全球陆地蒸散发（ET）数据集，并提出按多产品集合中趋势签名分类的拓扑框架。基于论文摘要，许多产品以正趋势为主，但多区域的幅度和方向缺乏一致，部分区域趋势相差超过一个数量级，显著趋势的空间格局高度依赖产品；放大负趋势的产品持续反对集合主导方向，而放大正趋势的产品往往在多数数据集变化弱或不显著处产生显著趋势。",
+      "reason": "研究将多产品ET趋势差异的比较推进到趋势幅度、方向、显著性与空间一致性，并提出拓扑框架识别产品在多产品集合中放大或反对主导趋势的结构作用；配套趋势估计与拓扑指标已给出存档链接。",
+      "source": {
+        "name": "Earth System Science Data · 数据论文与讨论稿",
+        "kind": "web_list",
+        "firstParty": true
+      },
+      "originalUrl": "https://essd.copernicus.org/articles/18/8989/2026/",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "timelineAt": "2026-11-30T06:12:22.682Z",
+      "category": "paper",
+      "tags": [
+        "论文/研究",
+        "定量反演",
+        "时序分析",
+        "数据质量"
+      ],
+      "score": 77,
+      "selected": true
+    },
+    {
+      "id": "a798zjxmt2sg896umfdq5c261",
+      "title": "天基云技术验证01、02卫星成功发射",
+      "originalTitle": null,
+      "summary": "天基云技术验证01、02卫星于2026年11月29日由长征六号丙遥三运载火箭在太原卫星发射中心成功发射，并进入预定轨道。作为天基云系列卫星的首组星，双星将开展网云化天基信息服务系统试验验证和卫星组网互联，应用方向包括应急减灾、农业监测等领域。工程由中国科学院负责组织实施，本次发射标志着天基信息服务体系建设进入在轨验证阶段。",
+      "reason": "天基云技术验证01、02卫星进入预定轨道，将开展卫星组网互联及网云化天基信息服务系统的在轨试验验证。",
+      "source": {
+        "name": "中国科学院空天院 · 科研动态",
+        "kind": "web_list",
+        "firstParty": true
+      },
+      "originalUrl": "https://aircas.cas.cn/dtxw/kydt/202611/t20261130_8317857.html",
+      "publishedAt": "2026-11-29T16:00:00.000Z",
+      "timelineAt": "2026-11-30T03:08:18.847Z",
+      "category": "satellite",
+      "tags": [
+        "卫星/传感器",
+        "中国科学院空天院",
+        "灾害监测",
+        "农业",
+        "部署/工程"
+      ],
+      "score": 63,
+      "selected": true
+    },
     {
       "id": "unajj7jmcjzgs3j1iac98dsv5",
       "title": "预印本利用测高海平面数据构建全球虚拟海岸站网络",
@@ -5057,6 +5181,66 @@
     }
   ],
   "reports": [
+    {
+      "kind": "daily",
+      "key": "2026-12-01",
+      "title": "遥感日报 · 2026-12-01",
+      "generatedAt": "2026-12-01T00:00:58.330Z",
+      "editorialMode": "model",
+      "lead": {
+        "title": "天基云技术验证01、02卫星成功发射",
+        "leadParagraph": "天基云技术验证01、02卫星于2026年11月29日由长征六号丙遥三运载火箭在太原成功发射并进入预定轨道，将开展网云化天基信息服务系统试验验证和卫星组网互联。研究还发布北半球1950–2025年逐日多层土壤冻融数据集FT-KGML；另有研究指出全球蒸散发产品在多区域的趋势幅度和方向缺乏一致。"
+      },
+      "overview": null,
+      "sections": [
+        {
+          "label": "论文与方法",
+          "summary": null,
+          "items": [
+            {
+              "itemId": "uypdchabzxokifu2zdesm4ocz",
+              "title": "全球蒸散发趋势研究系统比较14套数据集并提出趋势签名拓扑框架",
+              "summary": "该研究系统比较2000–2019年14套全球陆地蒸散发（ET）数据集，并提出按多产品集合中趋势签名分类的拓扑框架。基于论文摘要，许多产品以正趋势为主，但多区域的幅度和方向缺乏一致，部分区域趋势相差超过一个数量级，显著趋势的空间格局高度依赖产品；放大负趋势的产品持续反对集合主导方向，而放大正趋势的产品往往在多数数据集变化弱或不显著处产生显著趋势。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/8989/2026/"
+            }
+          ]
+        },
+        {
+          "label": "数据集与基准",
+          "summary": null,
+          "items": [
+            {
+              "itemId": "i66a28wvvb3fsepmu1nsq2mq8",
+              "title": "研究发布北半球1950–2025年知识引导逐日多层土壤冻融数据集FT-KGML",
+              "summary": "基于论文摘要，研究发布FT-KGML数据集，以0.1°空间分辨率提供北半球冻土区1950–2025年10、30和50 cm深度的逐日土壤冻融状态。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/9011/2026/"
+            },
+            {
+              "itemId": "frlrh92x9dfbijes2cqzhchr6",
+              "title": "Copernicus Data Space说明Sentinel-5P O3和CLOUD产品UPAS 3.0.1的QA值问题，并给出UPAS 3.0.2部署前的临时过滤建议",
+              "summary": "Copernicus Data Space针对Sentinel-5P O3和CLOUD产品的UPAS 3.0.1处理质量问题给出临时过滤建议：饱和标志被过于频繁地错误设置，导致QA值过度降低，常用QA值大于0.5的筛选可能使部分轨道区域出现空缺。",
+              "sourceName": "Copernicus Data Space · 数据与平台动态",
+              "originalUrl": "https://dataspace.copernicus.eu/news/2026-11-30-sentinel-5p-o3-and-cloud-upas-301-qa-value-issue-and-temporary-filtering"
+            }
+          ]
+        },
+        {
+          "label": "卫星与传感器",
+          "summary": null,
+          "items": [
+            {
+              "itemId": "a798zjxmt2sg896umfdq5c261",
+              "title": "天基云技术验证01、02卫星成功发射",
+              "summary": "天基云技术验证01、02卫星于2026年11月29日由长征六号丙遥三运载火箭在太原卫星发射中心成功发射，并进入预定轨道。作为天基云系列卫星的首组星，双星将开展网云化天基信息服务系统试验验证和卫星组网互联，应用方向包括应急减灾、农业监测等领域。工程由中国科学院负责组织实施，本次发射标志着天基信息服务体系建设进入在轨验证阶段。",
+              "sourceName": "中国科学院空天院 · 科研动态",
+              "originalUrl": "https://aircas.cas.cn/dtxw/kydt/202611/t20261130_8317857.html"
+            }
+          ]
+        }
+      ]
+    },
     {
       "kind": "daily",
       "key": "2026-11-29",
@@ -10624,6 +10808,7 @@
       "group": "company",
       "definition": "Copernicus 的遥感研究、观测数据与工程动态。",
       "itemIds": [
+        "frlrh92x9dfbijes2cqzhchr6",
         "bgqru2ymufacvo0fdm8avh3pk",
         "f1uyi073xef3fvxn2gcfuxu2p",
         "pk71zslrbaehq42jud6b4bd93",
@@ -10654,6 +10839,7 @@
       "group": "company",
       "definition": "中国科学院空天院 的遥感研究、观测数据与工程动态。",
       "itemIds": [
+        "a798zjxmt2sg896umfdq5c261",
         "ldyro4e5c422wz3b112rs227o",
         "mjq868a18m244i0n1skmqf9gx",
         "a3tnf7n4040i9jbqm9ay9wvuj"
@@ -10875,6 +11061,9 @@
       "group": "field",
       "definition": "追踪定量反演的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "frlrh92x9dfbijes2cqzhchr6",
+        "i66a28wvvb3fsepmu1nsq2mq8",
+        "uypdchabzxokifu2zdesm4ocz",
         "bgqru2ymufacvo0fdm8avh3pk",
         "wj3lye4n1u4e7ke32hjfv564t",
         "ktmpjgwcuwkq6npyoq1o2m6v4",
@@ -11006,6 +11195,7 @@
       "group": "field",
       "definition": "追踪灾害监测的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "a798zjxmt2sg896umfdq5c261",
         "clvmnekvh5hyc7nxa1vncdn1o",
         "gstlj3nt4qnairh398go4o74v",
         "gpzxrh22az2jibzxeyd6uobb7",
@@ -11033,6 +11223,7 @@
       "group": "field",
       "definition": "追踪农业的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "a798zjxmt2sg896umfdq5c261",
         "m9cu3s7lxx8xn8d8v0fd71c8k",
         "mjq868a18m244i0n1skmqf9gx",
         "r8h5aw5kmp06pvv35yhym2v15",
@@ -11077,6 +11268,7 @@
       "group": "genre",
       "definition": "值得关注的遥感论文与研究，保留原文入口与适用条件。",
       "itemIds": [
+        "uypdchabzxokifu2zdesm4ocz",
         "unajj7jmcjzgs3j1iac98dsv5",
         "f1uyi073xef3fvxn2gcfuxu2p",
         "m9cu3s7lxx8xn8d8v0fd71c8k",
@@ -11185,6 +11377,7 @@
       "group": "genre",
       "definition": "值得关注的遥感数据集与基准，保留原文入口与适用条件。",
       "itemIds": [
+        "i66a28wvvb3fsepmu1nsq2mq8",
         "bgqru2ymufacvo0fdm8avh3pk",
         "hmxyje9sn9ozbgqumhpw5h791",
         "rmspwss52fvyrqtddsqh5cqyq",
@@ -11301,6 +11494,8 @@
       "group": "genre",
       "definition": "值得关注的遥感卫星与传感器，保留原文入口与适用条件。",
       "itemIds": [
+        "frlrh92x9dfbijes2cqzhchr6",
+        "a798zjxmt2sg896umfdq5c261",
         "bb589jl1403kmvt4hwk0gyox7",
         "z5yw5760vfpcaxcvqhui6vs1x",
         "le9tcuhykbm4yp1xuy7iw5ntj",
@@ -11343,7 +11538,7 @@
     }
   ],
   "hot": {
-    "computedAt": "2026-11-30T02:25:17.021Z",
+    "computedAt": "2026-12-01T02:25:41.025Z",
     "windowHours": 48,
     "entries": []
   }
