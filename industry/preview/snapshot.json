@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T02:30:08.363Z",
+  "generatedAt": "2026-12-02T02:30:08.810Z",
   "categories": [
     {
       "key": "paper",
@@ -29,47 +29,7 @@
   ],
   "sources": [
     {
-      "name": "中国科学院空天院 · 科研动态",
-      "kind": "web_list"
-    },
-    {
-      "name": "arXiv · 遥感与地球观测预印本",
-      "kind": "rss"
-    },
-    {
-      "name": "rioxarray · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "Copernicus Data Space · 数据与平台动态",
-      "kind": "rss"
-    },
-    {
-      "name": "Google Earth 与 Earth Engine · 官方博客",
-      "kind": "rss"
-    },
-    {
       "name": "NASA Earthdata · 科学数据与工具",
-      "kind": "rss"
-    },
-    {
-      "name": "GDAL · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "earthaccess · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "geemap · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "TerraTorch · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "ESA · 对地观测",
       "kind": "rss"
     },
     {
@@ -77,23 +37,27 @@
       "kind": "rss"
     },
     {
-      "name": "STAC FastAPI · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "PySTAC · 稳定版本发布",
-      "kind": "rss"
+      "name": "Earth System Science Data · 数据论文与讨论稿",
+      "kind": "web_list"
     },
     {
       "name": "Rasterio · 稳定版本发布",
       "kind": "rss"
     },
     {
-      "name": "Earth System Science Data · 数据论文与讨论稿",
+      "name": "ESA · 对地观测",
+      "kind": "rss"
+    },
+    {
+      "name": "中国科学院空天院 · 科研动态",
       "kind": "web_list"
     },
     {
-      "name": "EOReader · 稳定版本发布",
+      "name": "TorchGeo · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "earthaccess · 稳定版本发布",
       "kind": "rss"
     },
     {
@@ -101,11 +65,191 @@
       "kind": "rss"
     },
     {
-      "name": "TorchGeo · 稳定版本发布",
+      "name": "rioxarray · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "geemap · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "Google Earth 与 Earth Engine · 官方博客",
+      "kind": "rss"
+    },
+    {
+      "name": "EOReader · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "TerraTorch · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "STAC FastAPI · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "Copernicus Data Space · 数据与平台动态",
+      "kind": "rss"
+    },
+    {
+      "name": "GDAL · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "arXiv · 遥感与地球观测预印本",
+      "kind": "rss"
+    },
+    {
+      "name": "PySTAC · 稳定版本发布",
       "kind": "rss"
     }
   ],
   "items": [
+    {
+      "id": "kzsww1ebqn0e2gev1js8xd4tx",
+      "title": "《中国图象图形学报》被EI工程索引收录",
+      "originalTitle": null,
+      "summary": "《中国图象图形学报》近日正式纳入EI工程索引数据库收录范围。学报创刊于1996年，现已被Ei Compendex、Scopus、JST、EBSCO等国际数据库收录，并入选中国科协四大学科领域高质量科技期刊T1级。",
+      "reason": null,
+      "source": {
+        "name": "中国科学院空天院 · 科研动态",
+        "kind": "web_list",
+        "firstParty": true
+      },
+      "originalUrl": "https://aircas.cas.cn/dtxw/kydt/202612/t20261201_8318819.html",
+      "publishedAt": "2026-11-30T16:00:00.000Z",
+      "timelineAt": "2026-12-01T10:34:13.431Z",
+      "category": "industry",
+      "tags": [
+        "行业动态",
+        "开源生态",
+        "中国科学院空天院"
+      ],
+      "score": 28,
+      "selected": false
+    },
+    {
+      "id": "tvsg6zqp98snh16t5jup4f2u3",
+      "title": "openEO Python Client v0.55.0 发布",
+      "originalTitle": "openEO Python Client v0.55.0",
+      "summary": "openEO Python Client v0.55.0 发布，新增 openeo.extra.job_management 中的 group_geometries 辅助函数，可将采样位置等几何对象按空间聚类拆分为作业批次，并支持按瓦片网格逐瓦片分组。",
+      "reason": null,
+      "source": {
+        "name": "openEO Python Client · 稳定版本发布",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://github.com/Open-EO/openeo-python-client/releases/tag/v0.55.0",
+      "publishedAt": "2026-12-01T08:19:16.000Z",
+      "timelineAt": "2026-12-01T09:09:17.856Z",
+      "category": "rs-tools",
+      "tags": [
+        "工具更新",
+        "云端处理",
+        "开源生态"
+      ],
+      "score": 55,
+      "selected": false
+    },
+    {
+      "id": "fzcf8h106vy05zwa3p7eqky50",
+      "title": "SPMR：结合集合预测与多正样本识别的遥感图像细粒度目标检测框架（预印本）",
+      "originalTitle": "SPMR: Bridging Set Prediction and Multi-Positive Recognition for Fine-Grained Object Detection in Remote Sensing Images",
+      "summary": "SPMR 是一种遥感图像细粒度目标检测框架，将集合预测与多正样本识别结合，无需 NMS 即可完成推理。基于论文摘要，该方法通过稀疏方向候选框网络（SOPN）生成类无关方向候选框，再由查询感知细化头（QARH）执行细粒度识别，并利用双阶段共识评分（DSCS）融合两阶段得分。",
+      "reason": "该工作将稀疏类无关候选框生成与细粒度识别分离，并施加不同监督，通过双阶段共识评分实现无 NMS 推理，为遥感细粒度目标检测提供了新的框架设计。",
+      "source": {
+        "name": "arXiv · 遥感与地球观测预印本",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://arxiv.org/abs/2611.41003v1",
+      "publishedAt": "2026-11-30T12:09:40.000Z",
+      "timelineAt": "2026-12-01T06:40:15.860Z",
+      "category": "paper",
+      "tags": [
+        "论文/研究",
+        "目标检测",
+        "arXiv"
+      ],
+      "score": 75,
+      "selected": true
+    },
+    {
+      "id": "yl1dq79y3t8y01fdxgsiu4kl9",
+      "title": "ESSD发表欧洲1994—2023年GPS日尺度垂直位移数据集，用于水文大地测量研究",
+      "originalTitle": "Dataset of daily vertical displacements observed by GPS between 1994 and 2023 for hydrogeodetic studies over Europe",
+      "summary": "ESSD发表欧洲及周边地区1994—2023年GPS日尺度垂直位移质量控制数据集，服务于水文大地测量与陆地水储量（TWS）研究。基于论文摘要，数据覆盖4443个GPS天线，经过预处理和预筛选以剔除看似与水圈荷载无关的位移，并依据2003—2022年水文模型分类为长期（>1.1年）、季节（4个月至1.4年）和短期（2天至5个月）三个基准数据集。",
+      "reason": "论文提供经过预处理、预筛选与质量控制的欧洲及周边GPS日尺度垂直位移数据集，并划分为适用于不同时间尺度的水文参考基准，为利用地表位移估计高时空分辨率陆地水储量变化提供了可复用的数据基础。",
+      "source": {
+        "name": "Earth System Science Data · 数据论文与讨论稿",
+        "kind": "web_list",
+        "firstParty": true
+      },
+      "originalUrl": "https://essd.copernicus.org/articles/18/9057/2026/",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "timelineAt": "2026-12-01T06:33:33.602Z",
+      "category": "data",
+      "tags": [
+        "数据集/基准",
+        "InSAR",
+        "定量反演",
+        "时序分析",
+        "气候",
+        "Copernicus"
+      ],
+      "score": 86,
+      "selected": true
+    },
+    {
+      "id": "fqfgdwh5z1r45pz4rrjfuqo8q",
+      "title": "预印本提出 Vernier：从观测学习将 HRRR 地面天气预报降尺度至 100 m",
+      "originalTitle": "Vernier: Learning to Resolve Subkilometer Surface Weather from Observations",
+      "summary": "基于论文摘要，Vernier 仅由稀疏气象站监督，将 3 km HRRR 的 2 m 温度、2 m 露点和 10 m 风预报偏差校正并降尺度至 100 m 网格，通过物理先验残差校正、融合地球观测嵌入的编码器及 Searchlight 推理生成相干集合场。",
+      "reason": "Vernier 在仅由稀疏气象站监督的条件下将 3 km HRRR 预报偏差校正并降尺度至 100 m，并以 2026 年留出年份的未见站点检验集合预报与局地站点差异的恢复能力。",
+      "source": {
+        "name": "arXiv · 遥感与地球观测预印本",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://arxiv.org/abs/2611.39922v1",
+      "publishedAt": "2026-11-29T17:48:55.000Z",
+      "timelineAt": "2026-12-01T05:39:16.650Z",
+      "category": "paper",
+      "tags": [
+        "论文/研究",
+        "定量反演",
+        "数据融合",
+        "多模态",
+        "城市"
+      ],
+      "score": 80,
+      "selected": true
+    },
+    {
+      "id": "mlbrnqvrcvrhb7evdd84xi29b",
+      "title": "预印本提出面向精准农业的近地土壤制图问题形式化、总体架构与开放研究问题",
+      "originalTitle": "Proximal Soil Mapping in Precision Agriculture: Problem Formulation, Grand Architecture, and Open Research Questions",
+      "summary": "基于论文摘要，该预印本将非结构化户外条件下的近地土壤制图形式化为耦合连续近地RGB观测与稀疏异步原位传感器测量、推断空间土壤属性及预测不确定性的综合问题，并提出以SOP Mapping标准化田间作业与多模态同步协议为核心的五模块架构。",
+      "reason": "将非结构化户外条件下的近地土壤制图形式化为融合连续近地RGB观测与稀疏异步原位传感器测量的问题，并给出以SOP Mapping为核心的五模块系统架构。",
+      "source": {
+        "name": "arXiv · 遥感与地球观测预印本",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://arxiv.org/abs/2611.39398v1",
+      "publishedAt": "2026-11-29T06:36:59.000Z",
+      "timelineAt": "2026-12-01T04:38:40.825Z",
+      "category": "paper",
+      "tags": [
+        "论文/研究",
+        "农业",
+        "多模态",
+        "定量反演"
+      ],
+      "score": 60,
+      "selected": true
+    },
     {
       "id": "frlrh92x9dfbijes2cqzhchr6",
       "title": "Copernicus Data Space说明Sentinel-5P O3和CLOUD产品UPAS 3.0.1的QA值问题，并给出UPAS 3.0.2部署前的临时过滤建议",
@@ -5183,6 +5327,60 @@
   "reports": [
     {
       "kind": "daily",
+      "key": "2026-12-02",
+      "title": "遥感日报 · 2026-12-02",
+      "generatedAt": "2026-12-02T00:00:28.949Z",
+      "editorialMode": "model",
+      "lead": {
+        "title": "欧洲发布30年GPS日尺度垂直位移数据集",
+        "leadParagraph": "欧洲及周边1994—2023年GPS日尺度垂直位移质量控制数据集在ESSD发表，覆盖4443个GPS天线，服务水文大地测量与陆地水储量研究。预印本Vernier以稀疏气象站监督，将3公里HRRR地面预报偏差校正并降尺度至100米。遥感检测与精准农业近地土壤制图也有新方法及架构提出。"
+      },
+      "overview": null,
+      "sections": [
+        {
+          "label": "论文与方法",
+          "summary": null,
+          "items": [
+            {
+              "itemId": "fqfgdwh5z1r45pz4rrjfuqo8q",
+              "title": "预印本提出 Vernier：从观测学习将 HRRR 地面天气预报降尺度至 100 m",
+              "summary": "基于论文摘要，Vernier 仅由稀疏气象站监督，将 3 km HRRR 的 2 m 温度、2 m 露点和 10 m 风预报偏差校正并降尺度至 100 m 网格，通过物理先验残差校正、融合地球观测嵌入的编码器及 Searchlight 推理生成相干集合场。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2611.39922v1"
+            },
+            {
+              "itemId": "fzcf8h106vy05zwa3p7eqky50",
+              "title": "SPMR：结合集合预测与多正样本识别的遥感图像细粒度目标检测框架（预印本）",
+              "summary": "SPMR 是一种遥感图像细粒度目标检测框架，将集合预测与多正样本识别结合，无需 NMS 即可完成推理。基于论文摘要，该方法通过稀疏方向候选框网络（SOPN）生成类无关方向候选框，再由查询感知细化头（QARH）执行细粒度识别，并利用双阶段共识评分（DSCS）融合两阶段得分。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2611.41003v1"
+            },
+            {
+              "itemId": "mlbrnqvrcvrhb7evdd84xi29b",
+              "title": "预印本提出面向精准农业的近地土壤制图问题形式化、总体架构与开放研究问题",
+              "summary": "基于论文摘要，该预印本将非结构化户外条件下的近地土壤制图形式化为耦合连续近地RGB观测与稀疏异步原位传感器测量、推断空间土壤属性及预测不确定性的综合问题，并提出以SOP Mapping标准化田间作业与多模态同步协议为核心的五模块架构。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2611.39398v1"
+            }
+          ]
+        },
+        {
+          "label": "数据集与基准",
+          "summary": null,
+          "items": [
+            {
+              "itemId": "yl1dq79y3t8y01fdxgsiu4kl9",
+              "title": "ESSD发表欧洲1994—2023年GPS日尺度垂直位移数据集，用于水文大地测量研究",
+              "summary": "ESSD发表欧洲及周边地区1994—2023年GPS日尺度垂直位移质量控制数据集，服务于水文大地测量与陆地水储量（TWS）研究。基于论文摘要，数据覆盖4443个GPS天线，经过预处理和预筛选以剔除看似与水圈荷载无关的位移，并依据2003—2022年水文模型分类为长期（>1.1年）、季节（4个月至1.4年）和短期（2天至5个月）三个基准数据集。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/9057/2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "daily",
       "key": "2026-12-01",
       "title": "遥感日报 · 2026-12-01",
       "generatedAt": "2026-12-01T00:00:58.330Z",
@@ -9817,6 +10015,281 @@
     },
     {
       "kind": "monthly",
+      "key": "2026-11",
+      "title": "RSHOT 月报 · 2026-11",
+      "generatedAt": "2026-12-01T02:31:08.225Z",
+      "editorialMode": "model",
+      "lead": {
+        "title": "海平面测高接力 陆表数据集扩容",
+        "leadParagraph": "本期覆盖2026年11月1日至11月30日。最重要的在轨进展是Sentinel-6B投入业务运行，将延续始于1992年的全球海平面卫星测高记录，并在未来数月成为高精度海洋测高参考卫星。数据供给继续向长时序、逐日化和多圈层扩展：北冰洋融池、北半球多层土壤冻融与活动层厚度、雪密度、南极冰架损伤及全球岩石冰川编目集中发布；海面非地转流、南海再分析、潜热通量、蒸散发趋势比较和全球碳收支进一步完善水热与碳循环观测。城市立面材料、消费端毁林排放和土壤性质数据拓展高分辨率应用。方法侧，基础模型、开放词汇分割、跨模态检索与免训练推理活跃，高光谱地质解译、细粒度描述和波段归因基准开始检验模型证据与可靠性。"
+      },
+      "overview": "本期覆盖2026年11月1日至11月30日。最重要的在轨进展是Sentinel-6B投入业务运行，将延续始于1992年的全球海平面卫星测高记录，并在未来数月成为高精度海洋测高参考卫星。数据供给继续向长时序、逐日化和多圈层扩展：北冰洋融池、北半球多层土壤冻融与活动层厚度、雪密度、南极冰架损伤及全球岩石冰川编目集中发布；海面非地转流、南海再分析、潜热通量、蒸散发趋势比较和全球碳收支进一步完善水热与碳循环观测。城市立面材料、消费端毁林排放和土壤性质数据拓展高分辨率应用。方法侧，基础模型、开放词汇分割、跨模态检索与免训练推理活跃，高光谱地质解译、细粒度描述和波段归因基准开始检验模型证据与可靠性。",
+      "sections": [
+        {
+          "label": "海洋观测接力与重建",
+          "summary": "Sentinel-6B于2026年10月30日投入业务运行，将延续30余年海平面测高记录，并成为下一阶段参考卫星。数据端新增1653个虚拟海岸站、1993—2023年全球逐日海面非地转流，以及2001—2024年南海1/30°再分析；PARDIG探索从稀疏卫星观测生成近实时全球降水，水面耀斑光谱校正则针对辐射测量误差。",
+          "items": [
+            {
+              "itemId": "le9tcuhykbm4yp1xuy7iw5ntj",
+              "title": "Copernicus Sentinel-6B 投入业务运行，延续 30 余年全球海平面卫星测高记录",
+              "summary": "Copernicus Sentinel-6B 于 2026 年 10 月 30 日投入业务运行，由 EUMETSAT 代表欧盟委员会运营，将在未来数月成为国际公认的高精度海洋测高参考卫星，把始于 1992 年 TOPEX/Poseidon 与 Jason 系列的海平面记录延续到 2030 年代。",
+              "sourceName": "ESA · 对地观测",
+              "originalUrl": "https://www.eumetsat.int/sentinel-6b-track-rising-seas-predict-storms-and-aid-forecasts"
+            },
+            {
+              "itemId": "rie3ti24q8g59p0jwdl91j0v3",
+              "title": "ESSD发表1993–2023年全球逐日海面非地转流数据集（物理信息深度学习）",
+              "summary": "基于论文摘要，该数据集论文重建了1993–2023年0.25°分辨率的全球逐日海面环流，采用融合卫星测高与地转平衡、风应力和非线性平流动量约束的物理信息框架，以刻画地转流产品缺失的非地转运动。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/8149/2026/"
+            },
+            {
+              "itemId": "unajj7jmcjzgs3j1iac98dsv5",
+              "title": "预印本利用测高海平面数据构建全球虚拟海岸站网络",
+              "summary": "基于论文摘要，研究构建了包含1653个虚拟海岸站的海平面数据网络，站点平均距海岸约4 km，其中20%距海岸不足2 km。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/preprints/essd-2026-934/"
+            },
+            {
+              "itemId": "u2aje0o81y6xr9ru3kvmj8amq",
+              "title": "南海海洋再分析数据集 SCSORA 发布：1/30° 分辨率、覆盖 2001–2024 年",
+              "summary": "基于论文摘要，Zhu 和 Zhang 提出南海海洋再分析数据集 SCSORA，由 SCSOFSv2 生成，以 1/30° 分辨率提供 2001–2024 年日均温度、盐度、流速三维场及海表面高度。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/8471/2026/"
+            },
+            {
+              "itemId": "bc3vwkds8rz13ie3fnupf56e8",
+              "title": "预印本提出 PARDIG：从稀疏卫星观测学习全球降水估计",
+              "summary": "基于论文摘要，预印本提出 PARDIG，一个基于球面图网格 Transformer 架构的人工智能框架，从稀疏卫星观测学习生成近实时全球降水估计。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2611.13941v1"
+            },
+            {
+              "itemId": "f1uyi073xef3fvxn2gcfuxu2p",
+              "title": "用于消除水面以上辐射测量中耀斑扰动的光谱校正因子",
+              "summary": "基于论文摘要，研究提出了用于消除水面以上辐射测量中耀斑扰动的光谱校正因子（ρ-factors）的理论计算方法，覆盖340–1020 nm光谱范围及代表性内陆、沿岸和开阔大洋水体。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/8971/2026/"
+            }
+          ]
+        },
+        {
+          "label": "冰冻圈长时序加密",
+          "summary": "冰冻圈数据覆盖海冰、冰架、冻土、积雪和山地冰缘过程：MODIS形成2000—2024年北冰洋逐日融池与净冰面比例产品，Landsat制成南极九个冰架170幅逐年损伤图；北半球新增1950—2025年三层土壤冻融、2000—2024年活动层厚度和1982—2025年逐日雪密度数据，全球统一框架岩石冰川编目记录301,524个多边形。",
+          "items": [
+            {
+              "itemId": "ktmpjgwcuwkq6npyoq1o2m6v4",
+              "title": "研究发布基于MODIS可见光影像的2000–2024年北冰洋逐日融池与净冰面比例数据集",
+              "summary": "基于论文摘要，研究基于MODIS Terra v6.1的1、3、4通道反射率，改进既有光谱解混方法，生成2000–2024年6—8月北极海冰逐日融池比例数据集，提供500 m和12.5 km网格分辨率，并给出净冰面比例及浮冰间开阔水面比例。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/8537/2026/"
+            },
+            {
+              "itemId": "i66a28wvvb3fsepmu1nsq2mq8",
+              "title": "研究发布北半球1950–2025年知识引导逐日多层土壤冻融数据集FT-KGML",
+              "summary": "基于论文摘要，研究发布FT-KGML数据集，以0.1°空间分辨率提供北半球冻土区1950–2025年10、30和50 cm深度的逐日土壤冻融状态。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/9011/2026/"
+            },
+            {
+              "itemId": "fg4asx909tjogsekwy68v047x",
+              "title": "北半球多年冻土活动层厚度 1 km 网格数据集（2000–2024）",
+              "summary": "基于论文摘要，研究构建了 2000–2024 年北半球多年冻土区 1 km 分辨率逐年活动层厚度（ALT）网格数据集，采用 LightGBM–XGBoost 集成框架重建。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/8211/2026/"
+            },
+            {
+              "itemId": "czzkxdpznod60jlm5xh59j3zx",
+              "title": "预印本：NH-SDN 发布 1982–2025 年北半球逐日 0.25° 雪密度数据集，基于深度学习构建",
+              "summary": "基于论文摘要，该讨论稿提出 SDN-Net 时空框架（结合 vision Transformer 与卷积网络，融合多源环境变量），并据此构建 NH-SDN：1982–2025 年北半球逐日 0.25° 雪密度数据集。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/preprints/essd-2026-689/"
+            },
+            {
+              "itemId": "zw50hvcrhyuft3cx91q8ijqxf",
+              "title": "研究发布1999–2024年南极九个冰架表面损伤数据集",
+              "summary": "基于论文摘要，研究发布基于 Landsat 光学影像的1999–2024年南极九个冰架表面损伤数据集，包含170幅30 m分辨率逐年冰架损伤图。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/8591/2026/"
+            },
+            {
+              "itemId": "ehsg00z84knfyyjt53s9ued1m",
+              "title": "ESSD讨论稿：全球岩石冰川编目发布，覆盖19个主要山系38,849平方公里",
+              "summary": "本研究提出了首个在全球统一制图框架下构建的岩石冰川编目（预印本，ESSD讨论稿）。基于论文摘要，作者对高分辨率（约2.4米）卫星影像应用语义分割模型集成，经专家人工后处理与独立视觉评估，在全球19个主要山地和高纬度地区绘制了301,524个岩石冰川多边形，覆盖面积38,849平方公里。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/preprints/essd-2026-575/"
+            }
+          ]
+        },
+        {
+          "label": "陆碳水热数据扩展",
+          "summary": "《全球碳收支2026》讨论稿估计2025年人为二氧化碳排放为11.7±0.9 GtC、大气浓度达425.6 ppm；消费端毁林排放、智利原生林碳储量及全球植物氮同位素产品补充碳循环空间信息。土壤、气象、雪冻与通量数据继续细化，但14套蒸散发产品在不少区域的趋势幅度、方向和显著性格局上缺乏一致，显示多产品比较仍不可省略。",
+          "items": [
+            {
+              "itemId": "zh108gwhpp0sj9bcjfys6o3vr",
+              "title": "《全球碳收支2026》数据论文讨论稿发布：2025年人为CO2排放11.7±0.9 GtC，大气浓度达425.6 ppm",
+              "summary": "基于论文摘要，Friedlingstein 等以讨论稿形式发布 Global Carbon Budget 2026，给出1959–2025年全球碳收支五分量的估计与不确定性。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/preprints/essd-2026-895/"
+            },
+            {
+              "itemId": "ux0zet2w5onvdxis7xsg1oxe4",
+              "title": "研究发布2001–2020年全球消费端毁林碳排放及区域热点1 km网格数据集",
+              "summary": "研究发布了2001–2020年全球1 km分辨率的消费端毁林碳排放网格数据集，并分析区域热点。基于论文摘要，数据整合道路网络、毁林和森林碳通量空间信息与国家级全球贸易统计，估计贸易相关毁林排放为39.6 Gt CO2e，占全球毁林排放的31.8%。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/8345/2026/"
+            },
+            {
+              "itemId": "yms4jiqx7bny4zv7kbvaboq7e",
+              "title": "ESSD 讨论稿：基于 Landsat 构建 1984–2023 年全球 30 m 年度氮稳定同位素（δ15N）时间序列图",
+              "summary": "基于论文摘要，Yang 等在 ESSD 讨论稿中提出基于 Landsat 反射率和 Google Earth Engine 计算全球年度植物氮稳定同位素（δ15N）的方法，形成 1984–2023 年 30 m 时间序列图并计划后续更新。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/preprints/essd-2026-738/"
+            },
+            {
+              "itemId": "fyuchou6wwzq3ap9an8c361dh",
+              "title": "智利原生林样地级活立木生物量与碳储量国家尺度数据集（预印本）",
+              "summary": "该研究发布了智利原生林国家尺度的活立木生物量与碳储量开放数据集。基于论文摘要，作者整合了2024个野外样地中59,408株树木（77个物种）的实测数据，采用物种特异性异速生长方程结合Boosted Regression Trees模型估算样地级地上生物量密度与碳密度。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/preprints/essd-2026-720/"
+            },
+            {
+              "itemId": "uypdchabzxokifu2zdesm4ocz",
+              "title": "全球蒸散发趋势研究系统比较14套数据集并提出趋势签名拓扑框架",
+              "summary": "该研究系统比较2000–2019年14套全球陆地蒸散发（ET）数据集，并提出按多产品集合中趋势签名分类的拓扑框架。基于论文摘要，许多产品以正趋势为主，但多区域的幅度和方向缺乏一致，部分区域趋势相差超过一个数量级，显著趋势的空间格局高度依赖产品；放大负趋势的产品持续反对集合主导方向，而放大正趋势的产品往往在多数数据集变化弱或不显著处产生显著趋势。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/8989/2026/"
+            },
+            {
+              "itemId": "g97gzak3gjq1v2idao8wz3pbx",
+              "title": "标准化土壤湿度-温度复合指数（SSTCI）：1961–2023年全球日尺度数据集与复合干热极端事件目录",
+              "summary": "基于论文摘要，作者提出了标准化土壤湿度-温度复合指数（SSTCI）并构建了1961–2023年全球（除南极洲外）0.1°分辨率的日尺度数据集与复合干热极端事件（CDHE）目录。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/7981/2026/"
+            },
+            {
+              "itemId": "shleywl5qfzrrkir04kkvz67y",
+              "title": "ESSD 讨论稿：基于能量-阻力耦合框架的 2001–2020 年全球 0.05° 逐日潜热通量与阻力数据集",
+              "summary": "基于论文摘要，作者通过能量-阻力耦合（ERC）迭代框架生成了 2001–2020 年全球 0.05° 逐日数据集，包含潜热通量（LE）、空气动力学阻力（r_ae）、地表阻力（r_s）、解耦系数（Ω）和最大地表相对湿度（h_s,max）。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/preprints/essd-2026-678/"
+            },
+            {
+              "itemId": "sx1jbcp3ihuag0kohvyteobtx",
+              "title": "ESSD发布全球土壤数据集GSDEv2讨论稿：支持地球系统建模的90米分辨率数据",
+              "summary": "研究提出GSDEv2，一套用于地球系统建模的全球土壤数据集（预印本）。该数据集提供20项理化性质、6个标准深度层的90米网格预测，融合中国、美国等区域土壤产品；基于论文摘要，其RMSE较GSDEv1、SoilGrids 2.0和HWSD 2.0分别降低22.2%、5.8%和24.6%，并改善CoLM2024表层土壤湿度模拟。数据已通过国家青藏高原科学数据中心和ScienceDB开放获取。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/preprints/essd-2026-770/"
+            }
+          ]
+        },
+        {
+          "label": "遥感基础模型竞进",
+          "summary": "方法研究从单一任务转向共享表示、跨模态和开放词汇能力：UniFlow-RS统一六类任务，CroCoMAE、CAPE-JEPA与RS-JEPA推进SAR—光学学习及检索，SpotDiff、GeoScope探索免训练执行，SOVS-Net、HS-OVSeg和ASCoR面向开放词汇分割与域泛化。稀疏自编码器分解地球观测嵌入、TerraMind潜空间船舶探测及星地全色锐化管线，则分别关注可解释性、推理效率和传输约束。",
+          "items": [
+            {
+              "itemId": "pcrc7uazq9i3q4ihhmonbgfpg",
+              "title": "UniFlow-RS 预印本：单一潜流匹配预测器统一六类遥感任务",
+              "summary": "基于论文摘要，UniFlow-RS 用一个共享的潜流匹配预测器统一六类遥感任务，将任务输出转为公共潜空间中的结构化视觉目标，并以 Task-Modality Adaptive Timestep Sampling 协调多任务优化。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2611.14281v1"
+            },
+            {
+              "itemId": "es04cn2axyzenalm7w5ge1qe7",
+              "title": "CroCoMAE：面向SAR-光学遥感数据的跨模态自监督协同表示学习（预印本）",
+              "summary": "CroCoMAE提出一种面向SAR-光学遥感数据的跨模态自监督学习框架，在ViT架构中统一对比学习与掩码图像建模。基于论文摘要，该方法在图像级通过类Token的模态内对比学习获取全局判别性表示，在补丁级通过掩码建模和跨模态对比目标对齐共享子空间，同时保留模态特定信息。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2611.14124v1"
+            },
+            {
+              "itemId": "ajrhbsvd25za2pvolhf81irff",
+              "title": "预印本：CAPE-JEPA 提出跨模态对抗概率嵌入 JEPA 用于 SAR 与多光谱遥感图像检索",
+              "summary": "基于论文摘要，CAPE-JEPA 提出一种概率化跨模态 JEPA 架构用于跨模态遥感图像检索（RS-CMIR），在 BEN-14K 与 fMoW 上相对 X-JEPA 分别最高提升 13.74 和 15.59 个百分点。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2611.06247v1"
+            },
+            {
+              "itemId": "w1b7wi4bv0k1xoe97jzh9b586",
+              "title": "RS-JEPA 预印本：基于扫描路径视图的遥感联合嵌入预测架构用于跨传感器影像检索",
+              "summary": "基于论文摘要，预印本提出 RS-JEPA，一种基于双传感器共享 Vision Mamba 编码器的紧凑联合嵌入预测框架，将同一影像的两种读取顺序视为扫描路径视图，并用对抗视图耦合（AVC）与邻域一致性损失进行跨传感器检索训练。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2611.14496v1"
+            },
+            {
+              "itemId": "ovm1fdzpu9cnmgdixu9nyrnlj",
+              "title": "SpotDiff：基于基础模型组合的遥感零样本变化检测即插即用框架（预印本）",
+              "summary": "基于论文摘要，SpotDiff 提出一种无需训练、即插即用的零样本遥感变化检测框架，通过组合 DINOv3 语义特征、AnyUp 像素级上采样与 SAM 3 文本引导区域提议，在 LEVIR-CD 上达到 82.46 F1。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2611.17172v1"
+            },
+            {
+              "itemId": "dwewbn1fy9d8uc4zp7amrzbu6",
+              "title": "GeoScope：预印本提出免训练程序化执行方法，突破超高分辨率遥感问答的计数视域限制",
+              "summary": "基于论文摘要，GeoScope 提出一种免训练方法，用纯文本语言模型把问题解析为带类型的空间程序以固定区域与分辨率，让 VLM 只在其可工作范围内做定位与计数，方向关系由定位框显式计算。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2611.12699v1"
+            },
+            {
+              "itemId": "ldyro4e5c422wz3b112rs227o",
+              "title": "空天院团队提出SAR图像开放词汇语义分割框架SOVS-Net",
+              "summary": "中国科学院空天信息创新研究院王超团队提出SAR图像开放词汇语义分割框架SOVS-Net，相关论文发表于《ISPRS Journal of Photogrammetry and Remote Sensing》。",
+              "sourceName": "中国科学院空天院 · 科研动态",
+              "originalUrl": "https://aircas.cas.cn/dtxw/kydt/202611/t20261124_8313161.html"
+            },
+            {
+              "itemId": "je0m8ilx35002845a4vb10xf2",
+              "title": "预印本提出 HS-OVSeg：通过异构监督实现遥感多粒度开放词汇语义分割",
+              "summary": "基于论文摘要，HS-OVSeg 预印本提出统一训练框架，融合场景级、目标级和像素级异构监督，用于遥感开放词汇语义分割。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2611.32518v1"
+            }
+          ]
+        },
+        {
+          "label": "基准转向可靠性检验",
+          "summary": "新基准不仅扩大规模，也开始检验模型是否依据影像证据作答。HyGeoBench以一万道题诊断高光谱地质解译，并配套工具增强框架；RICapBench提供245,466条实例级标注和498,005个空间关系三元组，统一评测定位与细粒度描述。TerraMesh-Masks提供1600万开放词汇掩码，Sentinel-2作物分类研究则用三种归因方法检验波段解释，土壤湿度基准支持跨站点建模。",
+          "items": [
+            {
+              "itemId": "adys589j1en46fzdj9b99zxq2",
+              "title": "HyGeoBench预印本评测高光谱遥感地质解译可靠性，并提出工具增强框架HyGeoAgent",
+              "summary": "研究提出包含10,000道问题的高光谱地质影像诊断基准HyGeoBench，并提出工具增强框架HyGeoAgent。基于论文摘要，基准覆盖推理可靠性、先验与证据对比、光谱判别三个维度及十种任务类型，采用选择题和开放式回答；评测显示模型在细粒度识别和基于证据的解译上存在局限。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2611.24068v1"
+            },
+            {
+              "itemId": "vxw73cd0ji6xrmtqrdc7hzvtg",
+              "title": "预印本提出 RICapBench：面向遥感视觉语言模型的细粒度视觉理解基准数据集",
+              "summary": "RICapBench 提出面向遥感视觉语言模型的细粒度理解基准，将实例定位与细粒度描述统一评测。基于论文摘要，数据集包含 245,466 条实例级标注与 498,005 个空间关系三元组，覆盖通用遥感、无人机遥感与密集小目标场景，每条标注将旋转框与可见属性及空间关系的自然语言描述配对；作者还提出空间关系解析器、RelCap-F1 指标与复合指标 RICScore。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2611.16413v1"
+            },
+            {
+              "itemId": "r8h5aw5kmp06pvv35yhym2v15",
+              "title": "论文对 Sentinel-2 时序作物分类中的光谱波段归因进行合理性检验（预印本）",
+              "summary": "基于论文摘要，作者在 PASTIS 基准的 Sentinel-2 时序数据上训练 U-TAE 分割模型做作物分类，用 GradientSHAP、Shapley sampling 与 Occlusion 三种归因方法检验波段归因是否识别任务必需特征。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2611.19889v1"
+            },
+            {
+              "itemId": "mq9u0rq1tokp5cfhcjcq5j5to",
+              "title": "预印本：TerraMesh-Masks 面向地球观测的开放词汇分割数据集提出",
+              "summary": "基于论文摘要，该预印本提出 TerraMesh-Masks，一个面向地球观测的大规模开放词汇分割数据集，包含与 900 万 TerraMesh 多模态样本对齐的 1600 万二值掩码，语义标注来自 OpenStreetMap 和 Overture 派生数据，并附带 523 个样本、覆盖 200 余类的专家评审评测集。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2611.08081v1"
+            },
+            {
+              "itemId": "lq9zzraefp3asf68l60lwge6k",
+              "title": "SoMoBench：面向数据驱动土壤湿度建模的准全球基准数据集（预印本）",
+              "summary": "SoMoBench 提出一个准全球基准数据集，整合国际土壤湿度网络与巴西 CEMADEN 网络的原位观测，提供标准化预测变量与土壤湿度目标。基于论文摘要，数据覆盖 2001–2024 年，包含 1,445 个网格单元，按 0.25° 网格和三层土壤深度（0–10、10–30、30–50 cm）组织，并使用 ERA5 气象数据作为预测变量。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/preprints/essd-2026-620/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "monthly",
       "key": "2026-10",
       "title": "RSHOT 月度观察 · 2026-10（截至 2026-10-31）",
       "generatedAt": "2026-11-01T11:07:49.602Z",
@@ -10808,6 +11281,7 @@
       "group": "company",
       "definition": "Copernicus 的遥感研究、观测数据与工程动态。",
       "itemIds": [
+        "yl1dq79y3t8y01fdxgsiu4kl9",
         "frlrh92x9dfbijes2cqzhchr6",
         "bgqru2ymufacvo0fdm8avh3pk",
         "f1uyi073xef3fvxn2gcfuxu2p",
@@ -10901,6 +11375,7 @@
       "group": "field",
       "definition": "追踪干涉测量的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "yl1dq79y3t8y01fdxgsiu4kl9",
         "vfwb96wzjckmrihzvhxc5u88z",
         "oly7ht74h0ot0mvd61dempnax",
         "ad5lwrpkxedyar3hpvfyhz4df"
@@ -11011,6 +11486,7 @@
       "group": "field",
       "definition": "追踪目标检测的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "fzcf8h106vy05zwa3p7eqky50",
         "qneqw9033ifhaece9ww9i3anf",
         "ew58zmd9xi8hqs4f77826z754",
         "vxw73cd0ji6xrmtqrdc7hzvtg",
@@ -11061,6 +11537,9 @@
       "group": "field",
       "definition": "追踪定量反演的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "yl1dq79y3t8y01fdxgsiu4kl9",
+        "fqfgdwh5z1r45pz4rrjfuqo8q",
+        "mlbrnqvrcvrhb7evdd84xi29b",
         "frlrh92x9dfbijes2cqzhchr6",
         "i66a28wvvb3fsepmu1nsq2mq8",
         "uypdchabzxokifu2zdesm4ocz",
@@ -11223,6 +11702,7 @@
       "group": "field",
       "definition": "追踪农业的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "mlbrnqvrcvrhb7evdd84xi29b",
         "a798zjxmt2sg896umfdq5c261",
         "m9cu3s7lxx8xn8d8v0fd71c8k",
         "mjq868a18m244i0n1skmqf9gx",
@@ -11268,6 +11748,9 @@
       "group": "genre",
       "definition": "值得关注的遥感论文与研究，保留原文入口与适用条件。",
       "itemIds": [
+        "fzcf8h106vy05zwa3p7eqky50",
+        "fqfgdwh5z1r45pz4rrjfuqo8q",
+        "mlbrnqvrcvrhb7evdd84xi29b",
         "uypdchabzxokifu2zdesm4ocz",
         "unajj7jmcjzgs3j1iac98dsv5",
         "f1uyi073xef3fvxn2gcfuxu2p",
@@ -11377,6 +11860,7 @@
       "group": "genre",
       "definition": "值得关注的遥感数据集与基准，保留原文入口与适用条件。",
       "itemIds": [
+        "yl1dq79y3t8y01fdxgsiu4kl9",
         "i66a28wvvb3fsepmu1nsq2mq8",
         "bgqru2ymufacvo0fdm8avh3pk",
         "hmxyje9sn9ozbgqumhpw5h791",
@@ -11538,7 +12022,7 @@
     }
   ],
   "hot": {
-    "computedAt": "2026-12-01T02:25:41.025Z",
+    "computedAt": "2026-12-02T02:25:19.852Z",
     "windowHours": 48,
     "entries": []
   }
