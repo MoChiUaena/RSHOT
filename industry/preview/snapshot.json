@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:30:08.810Z",
+  "generatedAt": "2026-12-04T02:30:08.579Z",
   "categories": [
     {
       "key": "paper",
@@ -33,51 +33,11 @@
       "kind": "rss"
     },
     {
-      "name": "openEO Python Client · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "Earth System Science Data · 数据论文与讨论稿",
-      "kind": "web_list"
-    },
-    {
-      "name": "Rasterio · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
       "name": "ESA · 对地观测",
       "kind": "rss"
     },
     {
-      "name": "中国科学院空天院 · 科研动态",
-      "kind": "web_list"
-    },
-    {
-      "name": "TorchGeo · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "earthaccess · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "Earth Engine API · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "rioxarray · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "geemap · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "Google Earth 与 Earth Engine · 官方博客",
-      "kind": "rss"
-    },
-    {
-      "name": "EOReader · 稳定版本发布",
+      "name": "openEO Python Client · 稳定版本发布",
       "kind": "rss"
     },
     {
@@ -85,15 +45,31 @@
       "kind": "rss"
     },
     {
+      "name": "中国科学院空天院 · 科研动态",
+      "kind": "web_list"
+    },
+    {
       "name": "STAC FastAPI · 稳定版本发布",
       "kind": "rss"
     },
     {
-      "name": "Copernicus Data Space · 数据与平台动态",
+      "name": "Earth Engine API · 稳定版本发布",
       "kind": "rss"
     },
     {
-      "name": "GDAL · 稳定版本发布",
+      "name": "Google Earth 与 Earth Engine · 官方博客",
+      "kind": "rss"
+    },
+    {
+      "name": "geemap · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "Rasterio · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "earthaccess · 稳定版本发布",
       "kind": "rss"
     },
     {
@@ -101,11 +77,367 @@
       "kind": "rss"
     },
     {
+      "name": "Copernicus Data Space · 数据与平台动态",
+      "kind": "rss"
+    },
+    {
+      "name": "Earth System Science Data · 数据论文与讨论稿",
+      "kind": "web_list"
+    },
+    {
+      "name": "EOReader · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "GDAL · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "rioxarray · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
       "name": "PySTAC · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "TorchGeo · 稳定版本发布",
       "kind": "rss"
     }
   ],
   "items": [
+    {
+      "id": "n66gg3962jvp11dfcehd6vhyy",
+      "title": "STEM 预印本提出基于时空情景记忆的主动溯因推理，并构建 HASTE 长时序稀疏状态演化基准",
+      "originalTitle": "STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory",
+      "summary": "基于论文摘要，预印本提出免训练主动溯因推理框架 STEM，并构建覆盖遥感与纵向医学影像的轨迹级基准 HASTE，用于从稀疏、异步且观测条件多变的历史快照生成有依据的状态演化报告。",
+      "reason": "STEM 将证据获取与报告生成分离，并以不确定性触发记忆访问、尺度解耦时空节点、锚点约束检索、物理感知门控和回溯整合处理稀疏异步观测；HASTE 提供跨遥感与纵向医学影像的轨迹级评测，覆盖三类开放权重和两类闭源 API 骨干及多类记忆基线。",
+      "source": {
+        "name": "arXiv · 遥感与地球观测预印本",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://arxiv.org/abs/2612.03803v1",
+      "publishedAt": "2026-12-02T13:16:21.000Z",
+      "timelineAt": "2026-12-03T19:20:35.531Z",
+      "category": "paper",
+      "tags": [
+        "论文/研究",
+        "数据集/基准",
+        "时序分析",
+        "多模态"
+      ],
+      "score": 70,
+      "selected": true
+    },
+    {
+      "id": "t2hq3h7mt0t5w1mfe8liov4vc",
+      "title": "LOSCAR：以单一 VLM 架构进行地球观测的空间与叙事变化检测（预印本）",
+      "originalTitle": "The Change You Want To Talk About: Spatial and narrative Change Detection in Earth Observation with a single VLM architecture",
+      "summary": "LOSCAR 通过特定提示在单一多任务 VLM 中联合生成变化的自然语言描述和空间掩码，面向双时相地球观测影像变化检测。基于论文摘要，该模型采用时空架构和将多模态特征转换为稠密图像掩码的空间解码器，支持连续开放词表；多数据集训练后的实验报告其变化描述达到最先进结果，并在复杂语义变化轨迹上实现准确空间定位与稳健推理。代码和数据可用性未说明。",
+      "reason": "LOSCAR 将变化描述与显式空间掩码输出整合到同一 VLM 提示范式中，针对既有工作常采用解耦、事后匹配流程的问题提供了联合建模方案。",
+      "source": {
+        "name": "arXiv · 遥感与地球观测预印本",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://arxiv.org/abs/2612.03848v1",
+      "publishedAt": "2026-12-02T13:47:15.000Z",
+      "timelineAt": "2026-12-03T18:19:20.743Z",
+      "category": "paper",
+      "tags": [
+        "论文/研究",
+        "变化检测",
+        "多模态",
+        "语义分割"
+      ],
+      "score": 76,
+      "selected": true
+    },
+    {
+      "id": "o2dodl75wnfuyzffq3dr69xwt",
+      "title": "GeoSeek 预印本提出行星尺度地球观测因果定位任务与基准",
+      "originalTitle": "GeoSeek: Are We Ready for Planetary-Scale Earth Observation?",
+      "summary": "GeoSeek 预印本提出“行星搜索”和 GeoSeek 任务：给定观测到的结果，在卫星观测档案中推理并定位其原因。基于论文摘要，作者将 57 个来源的事件整理为 10,239 个因果对，覆盖 8 类结果和 17 类原因，并以两名独立评审者复核的 1,019 对测试集，在接入五种卫星传感器实时档案的交互环境中评测多种开放及专有视觉语言模型和非专家人类。",
+      "reason": "该预印本将地球观测档案中的因果追溯形式化为“行星搜索”与 GeoSeek 任务，并给出 10,239 个因果对、双人复核测试集及五类卫星传感器实时档案交互环境，可用于比较视觉语言模型与非专家人类的求解行为。",
+      "source": {
+        "name": "arXiv · 遥感与地球观测预印本",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://arxiv.org/abs/2612.03873v1",
+      "publishedAt": "2026-12-02T14:02:26.000Z",
+      "timelineAt": "2026-12-03T18:19:20.731Z",
+      "category": "data",
+      "tags": [
+        "论文/研究",
+        "数据集/基准",
+        "遥感基础模型",
+        "多模态"
+      ],
+      "score": 84,
+      "selected": true
+    },
+    {
+      "id": "b9gxfx5wefwn6ebpz4ypdax5k",
+      "title": "openEO Python Client v0.55.1 发布",
+      "originalTitle": "openEO Python Client v0.55.1",
+      "summary": "openEO Python Client v0.55.1 移除了 BatchJob.logs() 的 audience 参数，不再请求日志 audience。此前 v0.55.0 请求 \"all\" 会被部分后端拒绝，现在 execute_batch / start_and_wait 等获取的任务日志（含错误日志）始终为用户（非开发者）日志。",
+      "reason": null,
+      "source": {
+        "name": "openEO Python Client · 稳定版本发布",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://github.com/Open-EO/openeo-python-client/releases/tag/v0.55.1",
+      "publishedAt": "2026-12-03T13:27:26.000Z",
+      "timelineAt": "2026-12-03T16:48:18.133Z",
+      "category": "rs-tools",
+      "tags": [
+        "工具更新",
+        "云端处理",
+        "开源生态"
+      ],
+      "score": 28,
+      "selected": false
+    },
+    {
+      "id": "qomvd4lk7a0ds6u9m1gyj5u2g",
+      "title": "亚洲甲烷反演比较（MICA）：多模型估算区域与国家排放并开放数据集",
+      "originalTitle": "Methane Inversion interComparison (MICA): a multi-model estimation of regional and national emissions in Asia",
+      "summary": "MICA研究基于六个反演系统同化地面原位测量与GOSAT卫星反演，建立2010–2021年亚洲区域甲烷排放数据集。基于论文摘要，独立地面和气球观测验证显示反演后模型—观测RMSE显著降低，研究区后验排放较先验总体下调约15%，东亚降幅约25.8%；研究还报告印度、巴基斯坦和孟加拉国国家温室气体清单存在系统性低报，并指出水平分辨率是模型间差异的重要驱动因素。",
+      "reason": "研究以统一协议组织六个反演系统开展亚洲甲烷反演比较，并用独立地面与气球观测评估跨系统一致性；原文指出模型间差异主要受水平分辨率影响，可用于分析区域排放反演的不确定性来源。",
+      "source": {
+        "name": "Earth System Science Data · 数据论文与讨论稿",
+        "kind": "web_list",
+        "firstParty": true
+      },
+      "originalUrl": "https://essd.copernicus.org/articles/18/9289/2026/",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "timelineAt": "2026-12-03T10:23:23.856Z",
+      "category": "data",
+      "tags": [
+        "数据集/基准",
+        "定量反演",
+        "数据融合",
+        "气候",
+        "数据质量",
+        "Copernicus"
+      ],
+      "score": 84,
+      "selected": true
+    },
+    {
+      "id": "pes74qu03uxxeosi9tmcz23lx",
+      "title": "Copernicus CDSE 基础设施将于 12 月 7 日升级",
+      "originalTitle": "Upgrade of CDSE infrastructure on 07 December 2026",
+      "summary": "Copernicus 宣布 CDSE 基础设施将于 12 月 7 日 10:00 至 16:00（CET）进行计划升级。期间数据访问（Download 和 EOData）、Sentinel Hub 及 Copernicus Browser 服务可能出现轻微中断，新 EO 产品发布或有短暂延迟。",
+      "reason": null,
+      "source": {
+        "name": "Copernicus Data Space · 数据与平台动态",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://dataspace.copernicus.eu/news/2026-12-3-upgrade-cdse-infrastructure-07-december-2026",
+      "publishedAt": "2026-12-03T08:55:09.000Z",
+      "timelineAt": "2026-12-03T09:15:14.969Z",
+      "category": "rs-tools",
+      "tags": [
+        "工具更新",
+        "Copernicus",
+        "云端处理"
+      ],
+      "score": 19,
+      "selected": false
+    },
+    {
+      "id": "xl6wpj5596cd53x1n35ifa4tq",
+      "title": "Earth Engine API v1.7.55 发布",
+      "originalTitle": "v1.7.55",
+      "summary": "Google Earth Engine 发布 Earth Engine API v1.7.55，客户端库更新构建产物与 algorithms.json，并防止 GcsHelper.download_dir_to_temp 路径穿越。publish-to-npm 工作流改用 NPM“trusted publishing”，且仅支持 immutable type。",
+      "reason": null,
+      "source": {
+        "name": "Earth Engine API · 稳定版本发布",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://github.com/google/earthengine-api/releases/tag/v1.7.55",
+      "publishedAt": "2026-12-02T20:34:56.000Z",
+      "timelineAt": "2026-12-02T21:04:42.489Z",
+      "category": "rs-tools",
+      "tags": [
+        "工具更新",
+        "Google Earth Engine",
+        "部署/工程",
+        "开源生态"
+      ],
+      "score": 33,
+      "selected": false
+    },
+    {
+      "id": "fwbreyfwbzag0d6kuipfqeak2",
+      "title": "预印本记录OCO-2/3任务二氧化碳反演的模拟不确定性量化实现",
+      "originalTitle": "Simulation-based uncertainty quantification implementation for the Orbiting Carbon Observatory-2/3 missions",
+      "summary": "该预印本记录了面向OCO-2/3卫星大气二氧化碳反演的模拟不确定性量化（SBUQ）实现。基于论文摘要，研究通过蒙特卡洛实验纳入大气与地表条件的实际变化及观测系统认知不完善带来的误差，研究反演结果与真实状态的联合概率行为；该方法建立了给定反演状态的柱平均二氧化碳浓度XCO2统计模型，可应用于业务数据产品。",
+      "reason": "论文记录了SBUQ在OCO-2/3二氧化碳反演中的实现，以蒙特卡洛实验建立给定反演状态的XCO2统计模型，可用于业务数据产品的不确定性表征。",
+      "source": {
+        "name": "arXiv · 遥感与地球观测预印本",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://arxiv.org/abs/2612.01404v1",
+      "publishedAt": "2026-12-01T09:42:07.000Z",
+      "timelineAt": "2026-12-02T18:59:26.542Z",
+      "category": "paper",
+      "tags": [
+        "论文/研究",
+        "定量反演",
+        "光学遥感",
+        "NASA"
+      ],
+      "score": 72,
+      "selected": true
+    },
+    {
+      "id": "m7x82su33lgworc8nwdv9cu23",
+      "title": "预印本评测面向真实 Sentinel-2 应用的超分辨率模型：一项案例研究",
+      "originalTitle": "Evaluating Super-Resolution Models for Real-World Sentinel-2 Applications: A Case Study",
+      "summary": "该预印本训练和基准测试了多种超分辨率方法，以提升开放卫星数据的下游任务表现。基于论文摘要，研究使用 Sentinel-2（20m 至 10m）与 VENuS（10m 至 5m）两个 16 位单波段数据集，比较 Transformer 和扩散模型等方法的 PSNR、SSIM、FID、NIQE 及多种数据混合设置。",
+      "reason": "将超分辨率模型的参考与无参考质量评价和 Sentinel-2 田块边界检测下游任务结合，用两类数据尺度比较不同架构的保真度与感知质量取舍。",
+      "source": {
+        "name": "arXiv · 遥感与地球观测预印本",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://arxiv.org/abs/2612.01662v1",
+      "publishedAt": "2026-12-01T12:14:40.000Z",
+      "timelineAt": "2026-12-02T17:58:26.516Z",
+      "category": "paper",
+      "tags": [
+        "论文/研究",
+        "定量反演",
+        "农业"
+      ],
+      "score": 62,
+      "selected": true
+    },
+    {
+      "id": "x127d9a5ocge3h1ra6wzg3k0q",
+      "title": "预印本 ReliableSAM-RS 提出遥感掩膜误差诊断、修正与候选选择框架",
+      "originalTitle": "ReliableSAM-RS: Learning When and How to Repair Remote Sensing Masks",
+      "summary": "基于论文摘要，ReliableSAM-RS 预印本提出基于冻结 SAM2.1 的遥感实例掩膜诊断、修正与选择框架，包含 1.46M 可训练参数。",
+      "reason": "该预印本将掩膜质量诊断、方向性修正和候选选择组合在冻结 SAM2.1 上，并以相同 GT 框提示、检测器框级联和风险选择对照实验验证各环节的互补作用。",
+      "source": {
+        "name": "arXiv · 遥感与地球观测预印本",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://arxiv.org/abs/2612.02047v1",
+      "publishedAt": "2026-12-01T15:34:02.000Z",
+      "timelineAt": "2026-12-02T17:58:26.502Z",
+      "category": "paper",
+      "tags": [
+        "论文/研究",
+        "语义分割",
+        "遥感基础模型",
+        "目标检测"
+      ],
+      "score": 78,
+      "selected": true
+    },
+    {
+      "id": "dvb7prg9w61ujp3n5p8bip2pb",
+      "title": "Copernicus Browser 30 天访问量突破一百万",
+      "originalTitle": "Copernicus Browser reaches more than one million visitors in 30 days!",
+      "summary": "Copernicus Browser 的 30 天访客量达到一百万并持续增长，访问按唯一 IP 地址统计。平台近期在 Browser URL 根目录加入 llms.txt，方便 AI agents 生成有效链接，例如生成布鲁塞尔 Sentinel-2 影像的直达链接；指南发布后，团队观察到来自常用 AI 聊天 agents 推荐来源的流量增加，认为增长部分与 AI 工具带来的访问提升有关。",
+      "reason": null,
+      "source": {
+        "name": "Copernicus Data Space · 数据与平台动态",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://dataspace.copernicus.eu/news/2026-11-30-copernicus-browser-reaches-more-one-million-visitors-30-days",
+      "publishedAt": "2026-11-30T12:29:29.000Z",
+      "timelineAt": "2026-12-02T08:52:25.685Z",
+      "category": "rs-tools",
+      "tags": [
+        "工具更新",
+        "Copernicus",
+        "云端处理"
+      ],
+      "score": 44,
+      "selected": false
+    },
+    {
+      "id": "gwy5k3dvoke7fsi2micaevmcd",
+      "title": "格陵兰冰盖中西部冰面湖排水机制分类基准深度学习数据集发表",
+      "originalTitle": "A benchmark deep learning dataset for the classification of supraglacial lake drainage mechanism across the central-west Greenland Ice Sheet",
+      "summary": "基于论文摘要，Rines 等发布格陵兰冰盖中西部冰面湖排水机制分类基准数据集，将分类由排水速率扩展至冰下水力破裂、冰臼、侧向溪流输导和裂隙场等机制。",
+      "reason": "该数据集以逐像素的 Sentinel-2 时空影像和专家排水机制标签替代仅依赖排水速率的标量分类，并提供基线深度学习分类器以支持机制分类复现。",
+      "source": {
+        "name": "Earth System Science Data · 数据论文与讨论稿",
+        "kind": "web_list",
+        "firstParty": true
+      },
+      "originalUrl": "https://essd.copernicus.org/articles/18/9159/2026/",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "timelineAt": "2026-12-02T06:57:33.668Z",
+      "category": "data",
+      "tags": [
+        "数据集/基准",
+        "分类识别",
+        "时序分析",
+        "数据许可",
+        "Copernicus"
+      ],
+      "score": 85,
+      "selected": true
+    },
+    {
+      "id": "wztr6kilekuali6fzcnmppzqt",
+      "title": "rioxarray 0.25.2 发布：修复写入 CRS 时保留 transform 的问题",
+      "originalTitle": "0.25.2",
+      "summary": "rioxarray 0.25.2 发布，修复写入 CRS 时保留 transform 的问题（#972）。该版本距上一提交仅包含 1 个提交，贡献者包括 snowman2 与 alfredoahds。",
+      "reason": null,
+      "source": {
+        "name": "rioxarray · 稳定版本发布",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://github.com/vylor/rioxarray/releases/tag/0.25.2",
+      "publishedAt": "2026-12-01T16:05:02.000Z",
+      "timelineAt": "2026-12-02T05:33:21.931Z",
+      "category": "rs-tools",
+      "tags": [
+        "工具更新",
+        "开源生态"
+      ],
+      "score": 36,
+      "selected": false
+    },
+    {
+      "id": "y5a0q59cme2slw710a7r342fl",
+      "title": "中国科学院空天院完成国内最高速率激光通信地面无线实验，最高下行1Tbps",
+      "originalTitle": "空天院成功实现国内激光通信最高速率地面无线实验验证",
+      "summary": "中国科学院空天信息创新研究院联合多家单位完成国内最高速率激光通信地面无线实验验证，在中国遥感卫星地面站密云站实现最高下行1Tbps数据传输速率。实验在大气相干长度约3厘米的中等偏强湍流条件下开展，报告小时级稳定零误码通信、传输效率稳定保持95%以上，使用自主研发的全国产化设备搭建地面试验平台。",
+      "reason": "实验在大气相干长度约3厘米的条件下验证Tbps级地面无线激光通信，报告小时级稳定零误码、95%以上传输效率和最高下行1Tbps速率，并明确后续仍需星上搭载与在轨试验。",
+      "source": {
+        "name": "中国科学院空天院 · 科研动态",
+        "kind": "web_list",
+        "firstParty": true
+      },
+      "originalUrl": "https://aircas.cas.cn/dtxw/kydt/202612/t20261202_8319191.html",
+      "publishedAt": "2026-12-01T16:00:00.000Z",
+      "timelineAt": "2026-12-02T03:47:18.903Z",
+      "category": "satellite",
+      "tags": [
+        "行业动态",
+        "卫星/传感器",
+        "中国科学院空天院"
+      ],
+      "score": 74,
+      "selected": true
+    },
     {
       "id": "kzsww1ebqn0e2gev1js8xd4tx",
       "title": "《中国图象图形学报》被EI工程索引收录",
@@ -549,28 +881,6 @@
       "selected": true
     },
     {
-      "id": "k0ex9qw6mdrq8qipmzjwdjhj3",
-      "title": "rioxarray 0.25.1 发布",
-      "originalTitle": "0.25.1",
-      "summary": "rioxarray 0.25.1 发布，修复了应用新元数据前先移除 convention 元数据的问题，并更新贡献指南。本次更新包含 #966、#957 等贡献，完整变更对比 0.25.0...0.25.1。",
-      "reason": null,
-      "source": {
-        "name": "rioxarray · 稳定版本发布",
-        "kind": "rss",
-        "firstParty": true
-      },
-      "originalUrl": "https://github.com/vylor/rioxarray/releases/tag/0.25.1",
-      "publishedAt": "2026-11-25T19:21:07.000Z",
-      "timelineAt": "2026-11-25T22:48:18.404Z",
-      "category": "rs-tools",
-      "tags": [
-        "工具更新",
-        "开源生态"
-      ],
-      "score": 31,
-      "selected": false
-    },
-    {
       "id": "rmspwss52fvyrqtddsqh5cqyq",
       "title": "研究构建澳大利亚太阳辐射评估用空间分布典型气象年数据集 TMY-MER 与 TMY-MER-IDW",
       "originalTitle": "Developing a spatially distributed typical meteorological year dataset for solar radiation assessment in Australia",
@@ -666,29 +976,6 @@
       ],
       "score": 75,
       "selected": true
-    },
-    {
-      "id": "nd7aaov4juqhhsrla6tyh8huh",
-      "title": "rioxarray 0.25.0 发布：改进 Zarr 的 CRS 与变换写入",
-      "originalTitle": "0.25.0",
-      "summary": "rioxarray 发布 0.25.0，为 Zarr 的 write_crs 和 write_transform 增加 propagate_to_variables 参数，并修复向 Zarr 写入 WKT2 的问题。此次更新还从 build-system 移除 wheel，修正 write_gcps 参数命名和 Lock 参数传递相关文档；完整变更范围为 0.24.0...0.25.0。",
-      "reason": null,
-      "source": {
-        "name": "rioxarray · 稳定版本发布",
-        "kind": "rss",
-        "firstParty": true
-      },
-      "originalUrl": "https://github.com/vylor/rioxarray/releases/tag/0.25.0",
-      "publishedAt": "2026-11-24T17:59:35.000Z",
-      "timelineAt": "2026-11-25T05:38:17.667Z",
-      "category": "rs-tools",
-      "tags": [
-        "工具更新",
-        "开源生态",
-        "辐射定标"
-      ],
-      "score": 53,
-      "selected": false
     },
     {
       "id": "nufwx9l5i1dzk41e0b5tt17zf",
@@ -5325,6 +5612,127 @@
     }
   ],
   "reports": [
+    {
+      "kind": "daily",
+      "key": "2026-12-04",
+      "title": "遥感日报 · 2026-12-04",
+      "generatedAt": "2026-12-04T00:00:33.301Z",
+      "editorialMode": "model",
+      "lead": {
+        "title": "MICA研究发布2010–2021年亚洲甲烷排放数据集",
+        "leadParagraph": "MICA研究基于六个反演系统同化地面原位测量与GOSAT卫星反演，建立2010–2021年亚洲区域甲烷排放数据集，后验排放较先验总体下调约15%，东亚降幅约25%。同日，GeoSeek、LOSCAR与STEM等预印本分别从因果定位、变化检测和状态演化报告等方向拓展地球观测分析方法。"
+      },
+      "overview": null,
+      "sections": [
+        {
+          "label": "论文与方法",
+          "summary": null,
+          "items": [
+            {
+              "itemId": "t2hq3h7mt0t5w1mfe8liov4vc",
+              "title": "LOSCAR：以单一 VLM 架构进行地球观测的空间与叙事变化检测（预印本）",
+              "summary": "LOSCAR 通过特定提示在单一多任务 VLM 中联合生成变化的自然语言描述和空间掩码，面向双时相地球观测影像变化检测。基于论文摘要，该模型采用时空架构和将多模态特征转换为稠密图像掩码的空间解码器，支持连续开放词表；多数据集训练后的实验报告其变化描述达到最先进结果，并在复杂语义变化轨迹上实现准确空间定位与稳健推理。代码和数据可用性未说明。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2612.03848v1"
+            },
+            {
+              "itemId": "n66gg3962jvp11dfcehd6vhyy",
+              "title": "STEM 预印本提出基于时空情景记忆的主动溯因推理，并构建 HASTE 长时序稀疏状态演化基准",
+              "summary": "基于论文摘要，预印本提出免训练主动溯因推理框架 STEM，并构建覆盖遥感与纵向医学影像的轨迹级基准 HASTE，用于从稀疏、异步且观测条件多变的历史快照生成有依据的状态演化报告。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2612.03803v1"
+            }
+          ]
+        },
+        {
+          "label": "数据集与基准",
+          "summary": null,
+          "items": [
+            {
+              "itemId": "qomvd4lk7a0ds6u9m1gyj5u2g",
+              "title": "亚洲甲烷反演比较（MICA）：多模型估算区域与国家排放并开放数据集",
+              "summary": "MICA研究基于六个反演系统同化地面原位测量与GOSAT卫星反演，建立2010–2021年亚洲区域甲烷排放数据集。基于论文摘要，独立地面和气球观测验证显示反演后模型—观测RMSE显著降低，研究区后验排放较先验总体下调约15%，东亚降幅约25.8%；研究还报告印度、巴基斯坦和孟加拉国国家温室气体清单存在系统性低报，并指出水平分辨率是模型间差异的重要驱动因素。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/9289/2026/"
+            },
+            {
+              "itemId": "o2dodl75wnfuyzffq3dr69xwt",
+              "title": "GeoSeek 预印本提出行星尺度地球观测因果定位任务与基准",
+              "summary": "GeoSeek 预印本提出“行星搜索”和 GeoSeek 任务：给定观测到的结果，在卫星观测档案中推理并定位其原因。基于论文摘要，作者将 57 个来源的事件整理为 10,239 个因果对，覆盖 8 类结果和 17 类原因，并以两名独立评审者复核的 1,019 对测试集，在接入五种卫星传感器实时档案的交互环境中评测多种开放及专有视觉语言模型和非专家人类。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2612.03873v1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "daily",
+      "key": "2026-12-03",
+      "title": "遥感日报 · 2026-12-03",
+      "generatedAt": "2026-12-03T00:00:38.978Z",
+      "editorialMode": "model",
+      "lead": {
+        "title": "空天院完成国内最高速率激光通信地面无线实验",
+        "leadParagraph": "中国科学院空天信息创新研究院联合多家单位在中国遥感卫星地面站密云站完成国内最高速率激光通信地面无线实验验证，最高下行数据传输速率达1Tbps。实验在中等偏强湍流条件下开展，报告小时级稳定零误码通信。"
+      },
+      "overview": null,
+      "sections": [
+        {
+          "label": "论文与方法",
+          "summary": null,
+          "items": [
+            {
+              "itemId": "x127d9a5ocge3h1ra6wzg3k0q",
+              "title": "预印本 ReliableSAM-RS 提出遥感掩膜误差诊断、修正与候选选择框架",
+              "summary": "基于论文摘要，ReliableSAM-RS 预印本提出基于冻结 SAM2.1 的遥感实例掩膜诊断、修正与选择框架，包含 1.46M 可训练参数。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2612.02047v1"
+            },
+            {
+              "itemId": "fwbreyfwbzag0d6kuipfqeak2",
+              "title": "预印本记录OCO-2/3任务二氧化碳反演的模拟不确定性量化实现",
+              "summary": "该预印本记录了面向OCO-2/3卫星大气二氧化碳反演的模拟不确定性量化（SBUQ）实现。基于论文摘要，研究通过蒙特卡洛实验纳入大气与地表条件的实际变化及观测系统认知不完善带来的误差，研究反演结果与真实状态的联合概率行为；该方法建立了给定反演状态的柱平均二氧化碳浓度XCO2统计模型，可应用于业务数据产品。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2612.01404v1"
+            },
+            {
+              "itemId": "m7x82su33lgworc8nwdv9cu23",
+              "title": "预印本评测面向真实 Sentinel-2 应用的超分辨率模型：一项案例研究",
+              "summary": "该预印本训练和基准测试了多种超分辨率方法，以提升开放卫星数据的下游任务表现。基于论文摘要，研究使用 Sentinel-2（20m 至 10m）与 VENuS（10m 至 5m）两个 16 位单波段数据集，比较 Transformer 和扩散模型等方法的 PSNR、SSIM、FID、NIQE 及多种数据混合设置。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2612.01662v1"
+            }
+          ]
+        },
+        {
+          "label": "数据集与基准",
+          "summary": null,
+          "items": [
+            {
+              "itemId": "gwy5k3dvoke7fsi2micaevmcd",
+              "title": "格陵兰冰盖中西部冰面湖排水机制分类基准深度学习数据集发表",
+              "summary": "基于论文摘要，Rines 等发布格陵兰冰盖中西部冰面湖排水机制分类基准数据集，将分类由排水速率扩展至冰下水力破裂、冰臼、侧向溪流输导和裂隙场等机制。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/9159/2026/"
+            }
+          ]
+        },
+        {
+          "label": "卫星与传感器",
+          "summary": null,
+          "items": [
+            {
+              "itemId": "y5a0q59cme2slw710a7r342fl",
+              "title": "中国科学院空天院完成国内最高速率激光通信地面无线实验，最高下行1Tbps",
+              "summary": "中国科学院空天信息创新研究院联合多家单位完成国内最高速率激光通信地面无线实验验证，在中国遥感卫星地面站密云站实现最高下行1Tbps数据传输速率。实验在大气相干长度约3厘米的中等偏强湍流条件下开展，报告小时级稳定零误码通信、传输效率稳定保持95%以上，使用自主研发的全国产化设备搭建地面试验平台。",
+              "sourceName": "中国科学院空天院 · 科研动态",
+              "originalUrl": "https://aircas.cas.cn/dtxw/kydt/202612/t20261202_8319191.html"
+            }
+          ]
+        }
+      ]
+    },
     {
       "kind": "daily",
       "key": "2026-12-02",
@@ -11257,6 +11665,7 @@
       "group": "company",
       "definition": "NASA 的遥感研究、观测数据与工程动态。",
       "itemIds": [
+        "fwbreyfwbzag0d6kuipfqeak2",
         "nufwx9l5i1dzk41e0b5tt17zf",
         "kq80bfsslud9me8zt3gc33gft",
         "le9tcuhykbm4yp1xuy7iw5ntj"
@@ -11281,6 +11690,8 @@
       "group": "company",
       "definition": "Copernicus 的遥感研究、观测数据与工程动态。",
       "itemIds": [
+        "qomvd4lk7a0ds6u9m1gyj5u2g",
+        "gwy5k3dvoke7fsi2micaevmcd",
         "yl1dq79y3t8y01fdxgsiu4kl9",
         "frlrh92x9dfbijes2cqzhchr6",
         "bgqru2ymufacvo0fdm8avh3pk",
@@ -11313,6 +11724,7 @@
       "group": "company",
       "definition": "中国科学院空天院 的遥感研究、观测数据与工程动态。",
       "itemIds": [
+        "y5a0q59cme2slw710a7r342fl",
         "a798zjxmt2sg896umfdq5c261",
         "ldyro4e5c422wz3b112rs227o",
         "mjq868a18m244i0n1skmqf9gx",
@@ -11422,6 +11834,7 @@
       "group": "field",
       "definition": "追踪光学遥感的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "fwbreyfwbzag0d6kuipfqeak2",
         "y42cq0hbke9e669k36tl7e5hn",
         "zw50hvcrhyuft3cx91q8ijqxf",
         "ktmpjgwcuwkq6npyoq1o2m6v4",
@@ -11469,6 +11882,7 @@
       "group": "field",
       "definition": "追踪变化检测的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "t2hq3h7mt0t5w1mfe8liov4vc",
         "e9ltnkuftkqn56bwxqyg7s2om",
         "zm1w1koscn6xb6tdbkzhrgbjs",
         "d1nb9n3fi0cp4p13cvblxc681",
@@ -11486,6 +11900,7 @@
       "group": "field",
       "definition": "追踪目标检测的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "x127d9a5ocge3h1ra6wzg3k0q",
         "fzcf8h106vy05zwa3p7eqky50",
         "qneqw9033ifhaece9ww9i3anf",
         "ew58zmd9xi8hqs4f77826z754",
@@ -11508,6 +11923,8 @@
       "group": "field",
       "definition": "追踪语义分割的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "t2hq3h7mt0t5w1mfe8liov4vc",
+        "x127d9a5ocge3h1ra6wzg3k0q",
         "je0m8ilx35002845a4vb10xf2",
         "e39q5zgnyhrkqqp1l0cl9z28m",
         "eqapbwtr5ckgu4nq813e2xce5",
@@ -11537,6 +11954,9 @@
       "group": "field",
       "definition": "追踪定量反演的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "qomvd4lk7a0ds6u9m1gyj5u2g",
+        "fwbreyfwbzag0d6kuipfqeak2",
+        "m7x82su33lgworc8nwdv9cu23",
         "yl1dq79y3t8y01fdxgsiu4kl9",
         "fqfgdwh5z1r45pz4rrjfuqo8q",
         "mlbrnqvrcvrhb7evdd84xi29b",
@@ -11586,6 +12006,8 @@
       "group": "field",
       "definition": "追踪遥感基础模型的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "o2dodl75wnfuyzffq3dr69xwt",
+        "x127d9a5ocge3h1ra6wzg3k0q",
         "m9cu3s7lxx8xn8d8v0fd71c8k",
         "hmxyje9sn9ozbgqumhpw5h791",
         "qneqw9033ifhaece9ww9i3anf",
@@ -11702,6 +12124,7 @@
       "group": "field",
       "definition": "追踪农业的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "m7x82su33lgworc8nwdv9cu23",
         "mlbrnqvrcvrhb7evdd84xi29b",
         "a798zjxmt2sg896umfdq5c261",
         "m9cu3s7lxx8xn8d8v0fd71c8k",
@@ -11748,6 +12171,12 @@
       "group": "genre",
       "definition": "值得关注的遥感论文与研究，保留原文入口与适用条件。",
       "itemIds": [
+        "n66gg3962jvp11dfcehd6vhyy",
+        "t2hq3h7mt0t5w1mfe8liov4vc",
+        "o2dodl75wnfuyzffq3dr69xwt",
+        "fwbreyfwbzag0d6kuipfqeak2",
+        "m7x82su33lgworc8nwdv9cu23",
+        "x127d9a5ocge3h1ra6wzg3k0q",
         "fzcf8h106vy05zwa3p7eqky50",
         "fqfgdwh5z1r45pz4rrjfuqo8q",
         "mlbrnqvrcvrhb7evdd84xi29b",
@@ -11860,6 +12289,10 @@
       "group": "genre",
       "definition": "值得关注的遥感数据集与基准，保留原文入口与适用条件。",
       "itemIds": [
+        "n66gg3962jvp11dfcehd6vhyy",
+        "o2dodl75wnfuyzffq3dr69xwt",
+        "qomvd4lk7a0ds6u9m1gyj5u2g",
+        "gwy5k3dvoke7fsi2micaevmcd",
         "yl1dq79y3t8y01fdxgsiu4kl9",
         "i66a28wvvb3fsepmu1nsq2mq8",
         "bgqru2ymufacvo0fdm8avh3pk",
@@ -11978,6 +12411,7 @@
       "group": "genre",
       "definition": "值得关注的遥感卫星与传感器，保留原文入口与适用条件。",
       "itemIds": [
+        "y5a0q59cme2slw710a7r342fl",
         "frlrh92x9dfbijes2cqzhchr6",
         "a798zjxmt2sg896umfdq5c261",
         "bb589jl1403kmvt4hwk0gyox7",
@@ -12022,7 +12456,7 @@
     }
   ],
   "hot": {
-    "computedAt": "2026-12-02T02:25:19.852Z",
+    "computedAt": "2026-12-04T02:25:22.591Z",
     "windowHours": 48,
     "entries": []
   }
