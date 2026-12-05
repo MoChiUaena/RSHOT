@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T02:30:08.579Z",
+  "generatedAt": "2026-12-05T02:30:10.832Z",
   "categories": [
     {
       "key": "paper",
@@ -33,11 +33,39 @@
       "kind": "rss"
     },
     {
+      "name": "Google Earth 与 Earth Engine · 官方博客",
+      "kind": "rss"
+    },
+    {
+      "name": "arXiv · 遥感与地球观测预印本",
+      "kind": "rss"
+    },
+    {
       "name": "ESA · 对地观测",
       "kind": "rss"
     },
     {
       "name": "openEO Python Client · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "geemap · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "Copernicus Data Space · 数据与平台动态",
+      "kind": "rss"
+    },
+    {
+      "name": "EOReader · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "Earth Engine API · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "earthaccess · 稳定版本发布",
       "kind": "rss"
     },
     {
@@ -49,43 +77,7 @@
       "kind": "web_list"
     },
     {
-      "name": "STAC FastAPI · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "Earth Engine API · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "Google Earth 与 Earth Engine · 官方博客",
-      "kind": "rss"
-    },
-    {
-      "name": "geemap · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "Rasterio · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "earthaccess · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "arXiv · 遥感与地球观测预印本",
-      "kind": "rss"
-    },
-    {
-      "name": "Copernicus Data Space · 数据与平台动态",
-      "kind": "rss"
-    },
-    {
-      "name": "Earth System Science Data · 数据论文与讨论稿",
-      "kind": "web_list"
-    },
-    {
-      "name": "EOReader · 稳定版本发布",
+      "name": "rioxarray · 稳定版本发布",
       "kind": "rss"
     },
     {
@@ -93,19 +85,195 @@
       "kind": "rss"
     },
     {
-      "name": "rioxarray · 稳定版本发布",
+      "name": "STAC FastAPI · 稳定版本发布",
       "kind": "rss"
     },
     {
-      "name": "PySTAC · 稳定版本发布",
+      "name": "Earth System Science Data · 数据论文与讨论稿",
+      "kind": "web_list"
+    },
+    {
+      "name": "Rasterio · 稳定版本发布",
       "kind": "rss"
     },
     {
       "name": "TorchGeo · 稳定版本发布",
       "kind": "rss"
+    },
+    {
+      "name": "PySTAC · 稳定版本发布",
+      "kind": "rss"
     }
   ],
   "items": [
+    {
+      "id": "mmnxrqorcpm15sktbb3y9ljnj",
+      "title": "预印本提出结合共形预测与光谱解混的高光谱土地覆盖分类不确定性诊断框架",
+      "originalTitle": "Diagnosing Classification Uncertainty of Hyperspectral Land-Cover Maps with Conformal Prediction and Spectral Unmixing",
+      "summary": "Lina Jarboui 提出结合共形预测与光谱解混的框架，用于校准并诊断高光谱土地覆盖图的像元级分类不确定性。基于论文摘要，丰度熵用于划分校准组，标签充足时再加入类别归属；在标注像素随机抽样且不要求空间独立的条件下建立组条件覆盖保证，并将预测集仅含制图类别的像元标为可靠，其余像元按丰度熵、像元亮度和集成分歧给出诊断类别。",
+      "reason": "该框架以丰度熵划分校准组，并在标注像素随机抽样且不要求空间独立的条件下给出组条件覆盖保证，同时用诊断类别定位需复核的像元。",
+      "source": {
+        "name": "arXiv · 遥感与地球观测预印本",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://arxiv.org/abs/2612.06068v1",
+      "publishedAt": "2026-12-03T16:57:54.000Z",
+      "timelineAt": "2026-12-04T19:39:43.100Z",
+      "category": "paper",
+      "tags": [
+        "论文/研究",
+        "高光谱",
+        "分类识别",
+        "定量反演"
+      ],
+      "score": 78,
+      "selected": true
+    },
+    {
+      "id": "pg1xo9laxh38yp3ncnxsmqsn0",
+      "title": "阿萨蒂格岛被东北风暴重塑，Tom's Cove 被冲出新入水口",
+      "originalTitle": "Assateague Island Reshaped by Nor'easter",
+      "summary": "11月24日的东北风暴重塑了阿萨蒂格岛海岸线，摧毁沙丘、停车场和海滩设施，并在弗吉尼亚州南段的 Tom's Cove 冲出新入水口。NASA Worldview 用11月17日与30日的 HLS Sentinel-2B 30米影像对比变化：真彩色图更清楚显示沙粒羽流，短波红外假彩色图（波段12、8A、4）更突出海岸缺口。",
+      "reason": null,
+      "source": {
+        "name": "NASA Earthdata · 科学数据与工具",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://www.earthdata.nasa.gov/news/worldview-image-archive/assateague-island-reshaped-noreaster",
+      "publishedAt": "2026-12-03T20:42:11.000Z",
+      "timelineAt": "2026-12-04T18:47:44.003Z",
+      "category": "tip",
+      "tags": [
+        "应用案例",
+        "光学遥感",
+        "变化检测",
+        "灾害监测",
+        "NASA",
+        "ESA"
+      ],
+      "score": 27,
+      "selected": false
+    },
+    {
+      "id": "grrg9dx8vg1h5bt3czrsweo96",
+      "title": "RSPrune 预印本提出面向超高分辨率遥感多模态大模型的移除敏感度引导视觉 token 剪枝方法",
+      "originalTitle": "RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs",
+      "summary": "基于论文摘要，RSPrune 面向超高分辨率遥感图像的多模态大模型处理，在中间 ViT 层模拟分组移除、估计查询条件下的移除敏感度，并以空间约束的证据覆盖进行固定预算 token 选择。",
+      "reason": "通过逐层分组移除分析识别对后续视觉特征编码敏感的 token 组，并将其用于中间 ViT 层的免训练剪枝，同时给出准确率、推理加速和 FLOPs 的对比结果。",
+      "source": {
+        "name": "arXiv · 遥感与地球观测预印本",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://arxiv.org/abs/2612.06109v1",
+      "publishedAt": "2026-12-03T17:24:48.000Z",
+      "timelineAt": "2026-12-04T18:38:43.684Z",
+      "category": "paper",
+      "tags": [
+        "论文/研究",
+        "遥感基础模型",
+        "多模态"
+      ],
+      "score": 76,
+      "selected": true
+    },
+    {
+      "id": "kj21q36jt2y8t1j8xgipzgojn",
+      "title": "ControlEarth 预印本提出语义布局可控的 4K 地球观测影像生成框架",
+      "originalTitle": "ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation",
+      "summary": "基于论文摘要，ControlEarth 预印本提出由语义布局引导的直接 4K 地球观测影像生成框架，将区域类别提示和结构条件注入预训练多模态 flow-matching Transformer。",
+      "reason": "方法以 MERHA 在不生成稠密联合掩码的情况下融合全局视觉上下文与区域文本条件，并通过 4K 数据增强对多项下游任务及跨域分割的实验验证其用途。",
+      "source": {
+        "name": "arXiv · 遥感与地球观测预印本",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://arxiv.org/abs/2612.06315v1",
+      "publishedAt": "2026-12-03T18:59:46.000Z",
+      "timelineAt": "2026-12-04T18:38:43.668Z",
+      "category": "paper",
+      "tags": [
+        "论文/研究",
+        "多模态",
+        "语义分割",
+        "数据集/基准"
+      ],
+      "score": 80,
+      "selected": true
+    },
+    {
+      "id": "b8be95ihpwl1aga6ikecrtpth",
+      "title": "CDSE 互动圣诞工作坊：从卫星影像到艺术版画",
+      "originalTitle": "CDSE Interactive Christmas Workshop: From Satellite Imagery to Art Prints",
+      "summary": "Copernicus Data Space 推出 CDSE 互动圣诞工作坊，引导参与者将卫星影像创作成艺术版画。活动面向制作个性礼物、共同体验节日创作或尝试新型艺术的人群，即使没有看过卫星图像也可参加。",
+      "reason": null,
+      "source": {
+        "name": "Copernicus Data Space · 数据与平台动态",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://dataspace.copernicus.eu/news/2026-12-4-cdse-interactive-christmas-workshop-satellite-imagery-art-prints",
+      "publishedAt": "2026-12-04T07:47:58.000Z",
+      "timelineAt": "2026-12-04T08:36:37.900Z",
+      "category": "tip",
+      "tags": [
+        "教程/实践",
+        "云端处理",
+        "Copernicus"
+      ],
+      "score": 14,
+      "selected": false
+    },
+    {
+      "id": "kcbr9wxduewmujpbecqdxcnob",
+      "title": "预印本发布全球河流流量、悬沙浓度与悬沙输运量协调站点参考数据集",
+      "originalTitle": "A harmonized global station-reference dataset of river discharge, suspended sediment concentration, and suspended sediment load",
+      "summary": "基于论文摘要，Wei 等提出全球河流流量（Q）、悬浮泥沙浓度（SSC）和悬沙输运量（SSL）协调站点参考数据集，用于来源可追溯的泥沙数据分析和模型评估。",
+      "reason": "材料给出统一元数据、站点—河网关联、质量标记及三个组件的站点和记录规模，并将站点观测与卫星产品进行 SSC 交叉比较，为可追溯的河流悬沙数据筛选和模型评估提供具体依据。",
+      "source": {
+        "name": "Earth System Science Data · 数据论文与讨论稿",
+        "kind": "web_list",
+        "firstParty": true
+      },
+      "originalUrl": "https://essd.copernicus.org/preprints/essd-2026-746/",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "timelineAt": "2026-12-04T07:42:47.706Z",
+      "category": "data",
+      "tags": [
+        "数据集/基准",
+        "数据质量",
+        "海洋",
+        "定量反演"
+      ],
+      "score": 85,
+      "selected": true
+    },
+    {
+      "id": "z3m2ta31dq76j4do8tyv0wbrj",
+      "title": "研究发布 2000–2023 年南极冰面湖 MODIS 数据集，提供 8 天分辨率的长时序观测",
+      "originalTitle": "A 23-year, 8 d temporal resolution Antarctic supraglacial lake dataset from MODIS",
+      "summary": "研究发布了覆盖 2000–2023 年、时间分辨率为 8 天的南极冰面湖（SGL）面积分数数据集。基于论文摘要，该数据集在机器学习框架中融合高时间分辨率 MODIS 影像与高空间分辨率 Sentinel-2 数据。",
+      "reason": "该数据集论文将高时间分辨率 MODIS 影像与高空间分辨率 Sentinel-2 数据在机器学习框架中结合，形成 2000–2023 年、8 天分辨率的南极冰面湖面积分数数据集，并给出公开 DOI。",
+      "source": {
+        "name": "Earth System Science Data · 数据论文与讨论稿",
+        "kind": "web_list",
+        "firstParty": true
+      },
+      "originalUrl": "https://essd.copernicus.org/articles/18/9315/2026/",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "timelineAt": "2026-12-04T07:42:47.681Z",
+      "category": "data",
+      "tags": [
+        "数据集/基准",
+        "光学遥感",
+        "时序分析",
+        "定量反演"
+      ],
+      "score": 87,
+      "selected": true
+    },
     {
       "id": "n66gg3962jvp11dfcehd6vhyy",
       "title": "STEM 预印本提出基于时空情景记忆的主动溯因推理，并构建 HASTE 长时序稀疏状态演化基准",
@@ -5612,6 +5780,67 @@
     }
   ],
   "reports": [
+    {
+      "kind": "daily",
+      "key": "2026-12-05",
+      "title": "遥感日报 · 2026-12-05",
+      "generatedAt": "2026-12-05T00:00:11.289Z",
+      "editorialMode": "model",
+      "lead": {
+        "title": "2000–2023年南极冰面湖8天分辨率数据集发布",
+        "leadParagraph": "研究发布了2000–2023年南极冰面湖面积分数数据集，以8天时间分辨率提供长时序观测。当天其他新研究还包括全球河流流量与悬沙参考数据集、可控4K地球观测影像生成框架，以及高光谱分类不确定性诊断和超高分辨率遥感视觉token剪枝方法。"
+      },
+      "overview": null,
+      "sections": [
+        {
+          "label": "论文与方法",
+          "summary": null,
+          "items": [
+            {
+              "itemId": "kj21q36jt2y8t1j8xgipzgojn",
+              "title": "ControlEarth 预印本提出语义布局可控的 4K 地球观测影像生成框架",
+              "summary": "基于论文摘要，ControlEarth 预印本提出由语义布局引导的直接 4K 地球观测影像生成框架，将区域类别提示和结构条件注入预训练多模态 flow-matching Transformer。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2612.06315v1"
+            },
+            {
+              "itemId": "mmnxrqorcpm15sktbb3y9ljnj",
+              "title": "预印本提出结合共形预测与光谱解混的高光谱土地覆盖分类不确定性诊断框架",
+              "summary": "Lina Jarboui 提出结合共形预测与光谱解混的框架，用于校准并诊断高光谱土地覆盖图的像元级分类不确定性。基于论文摘要，丰度熵用于划分校准组，标签充足时再加入类别归属；在标注像素随机抽样且不要求空间独立的条件下建立组条件覆盖保证，并将预测集仅含制图类别的像元标为可靠，其余像元按丰度熵、像元亮度和集成分歧给出诊断类别。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2612.06068v1"
+            },
+            {
+              "itemId": "grrg9dx8vg1h5bt3czrsweo96",
+              "title": "RSPrune 预印本提出面向超高分辨率遥感多模态大模型的移除敏感度引导视觉 token 剪枝方法",
+              "summary": "基于论文摘要，RSPrune 面向超高分辨率遥感图像的多模态大模型处理，在中间 ViT 层模拟分组移除、估计查询条件下的移除敏感度，并以空间约束的证据覆盖进行固定预算 token 选择。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2612.06109v1"
+            }
+          ]
+        },
+        {
+          "label": "数据集与基准",
+          "summary": null,
+          "items": [
+            {
+              "itemId": "z3m2ta31dq76j4do8tyv0wbrj",
+              "title": "研究发布 2000–2023 年南极冰面湖 MODIS 数据集，提供 8 天分辨率的长时序观测",
+              "summary": "研究发布了覆盖 2000–2023 年、时间分辨率为 8 天的南极冰面湖（SGL）面积分数数据集。基于论文摘要，该数据集在机器学习框架中融合高时间分辨率 MODIS 影像与高空间分辨率 Sentinel-2 数据。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/9315/2026/"
+            },
+            {
+              "itemId": "kcbr9wxduewmujpbecqdxcnob",
+              "title": "预印本发布全球河流流量、悬沙浓度与悬沙输运量协调站点参考数据集",
+              "summary": "基于论文摘要，Wei 等提出全球河流流量（Q）、悬浮泥沙浓度（SSC）和悬沙输运量（SSL）协调站点参考数据集，用于来源可追溯的泥沙数据分析和模型评估。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/preprints/essd-2026-746/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "kind": "daily",
       "key": "2026-12-04",
@@ -11799,6 +12028,7 @@
       "group": "field",
       "definition": "追踪高光谱的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "mmnxrqorcpm15sktbb3y9ljnj",
         "adys589j1en46fzdj9b99zxq2",
         "r8h5aw5kmp06pvv35yhym2v15",
         "vfwb96wzjckmrihzvhxc5u88z",
@@ -11834,6 +12064,7 @@
       "group": "field",
       "definition": "追踪光学遥感的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "z3m2ta31dq76j4do8tyv0wbrj",
         "fwbreyfwbzag0d6kuipfqeak2",
         "y42cq0hbke9e669k36tl7e5hn",
         "zw50hvcrhyuft3cx91q8ijqxf",
@@ -11923,6 +12154,7 @@
       "group": "field",
       "definition": "追踪语义分割的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "kj21q36jt2y8t1j8xgipzgojn",
         "t2hq3h7mt0t5w1mfe8liov4vc",
         "x127d9a5ocge3h1ra6wzg3k0q",
         "je0m8ilx35002845a4vb10xf2",
@@ -11954,6 +12186,9 @@
       "group": "field",
       "definition": "追踪定量反演的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "mmnxrqorcpm15sktbb3y9ljnj",
+        "kcbr9wxduewmujpbecqdxcnob",
+        "z3m2ta31dq76j4do8tyv0wbrj",
         "qomvd4lk7a0ds6u9m1gyj5u2g",
         "fwbreyfwbzag0d6kuipfqeak2",
         "m7x82su33lgworc8nwdv9cu23",
@@ -12006,6 +12241,7 @@
       "group": "field",
       "definition": "追踪遥感基础模型的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "grrg9dx8vg1h5bt3czrsweo96",
         "o2dodl75wnfuyzffq3dr69xwt",
         "x127d9a5ocge3h1ra6wzg3k0q",
         "m9cu3s7lxx8xn8d8v0fd71c8k",
@@ -12171,6 +12407,9 @@
       "group": "genre",
       "definition": "值得关注的遥感论文与研究，保留原文入口与适用条件。",
       "itemIds": [
+        "mmnxrqorcpm15sktbb3y9ljnj",
+        "grrg9dx8vg1h5bt3czrsweo96",
+        "kj21q36jt2y8t1j8xgipzgojn",
         "n66gg3962jvp11dfcehd6vhyy",
         "t2hq3h7mt0t5w1mfe8liov4vc",
         "o2dodl75wnfuyzffq3dr69xwt",
@@ -12289,6 +12528,9 @@
       "group": "genre",
       "definition": "值得关注的遥感数据集与基准，保留原文入口与适用条件。",
       "itemIds": [
+        "kj21q36jt2y8t1j8xgipzgojn",
+        "kcbr9wxduewmujpbecqdxcnob",
+        "z3m2ta31dq76j4do8tyv0wbrj",
         "n66gg3962jvp11dfcehd6vhyy",
         "o2dodl75wnfuyzffq3dr69xwt",
         "qomvd4lk7a0ds6u9m1gyj5u2g",
@@ -12456,7 +12698,7 @@
     }
   ],
   "hot": {
-    "computedAt": "2026-12-04T02:25:22.591Z",
+    "computedAt": "2026-12-05T02:25:16.289Z",
     "windowHours": 48,
     "entries": []
   }
