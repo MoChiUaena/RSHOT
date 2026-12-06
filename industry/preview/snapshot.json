@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T02:30:10.832Z",
+  "generatedAt": "2026-12-06T02:30:10.241Z",
   "categories": [
     {
       "key": "paper",
@@ -29,38 +29,6 @@
   ],
   "sources": [
     {
-      "name": "NASA Earthdata · 科学数据与工具",
-      "kind": "rss"
-    },
-    {
-      "name": "Google Earth 与 Earth Engine · 官方博客",
-      "kind": "rss"
-    },
-    {
-      "name": "arXiv · 遥感与地球观测预印本",
-      "kind": "rss"
-    },
-    {
-      "name": "ESA · 对地观测",
-      "kind": "rss"
-    },
-    {
-      "name": "openEO Python Client · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "geemap · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "Copernicus Data Space · 数据与平台动态",
-      "kind": "rss"
-    },
-    {
-      "name": "EOReader · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
       "name": "Earth Engine API · 稳定版本发布",
       "kind": "rss"
     },
@@ -69,19 +37,11 @@
       "kind": "rss"
     },
     {
-      "name": "TerraTorch · 稳定版本发布",
+      "name": "openEO Python Client · 稳定版本发布",
       "kind": "rss"
     },
     {
-      "name": "中国科学院空天院 · 科研动态",
-      "kind": "web_list"
-    },
-    {
-      "name": "rioxarray · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "GDAL · 稳定版本发布",
+      "name": "ESA · 对地观测",
       "kind": "rss"
     },
     {
@@ -89,11 +49,11 @@
       "kind": "rss"
     },
     {
-      "name": "Earth System Science Data · 数据论文与讨论稿",
-      "kind": "web_list"
+      "name": "Google Earth 与 Earth Engine · 官方博客",
+      "kind": "rss"
     },
     {
-      "name": "Rasterio · 稳定版本发布",
+      "name": "EOReader · 稳定版本发布",
       "kind": "rss"
     },
     {
@@ -101,11 +61,75 @@
       "kind": "rss"
     },
     {
+      "name": "rioxarray · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "arXiv · 遥感与地球观测预印本",
+      "kind": "rss"
+    },
+    {
+      "name": "NASA Earthdata · 科学数据与工具",
+      "kind": "rss"
+    },
+    {
+      "name": "Rasterio · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "geemap · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "Earth System Science Data · 数据论文与讨论稿",
+      "kind": "web_list"
+    },
+    {
+      "name": "GDAL · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
       "name": "PySTAC · 稳定版本发布",
       "kind": "rss"
+    },
+    {
+      "name": "TerraTorch · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "Copernicus Data Space · 数据与平台动态",
+      "kind": "rss"
+    },
+    {
+      "name": "中国科学院空天院 · 科研动态",
+      "kind": "web_list"
     }
   ],
   "items": [
+    {
+      "id": "rp6fixlqviyex3s52ig5yitzs",
+      "title": "ChinaCoast-DIN-DIP v1.0：中国近海2003–2022年4 km分辨率表层溶解无机氮和磷月尺度无缝数据集（预印本）",
+      "originalTitle": "ChinaCoast-DIN-DIP v1.0: a seamless monthly dataset of surface dissolved inorganic nitrogen and phosphorus at 4 km resolution in the coastal waters of China (2003–2022)",
+      "summary": "该预印本提出中国近海2003–2022年表层溶解无机氮（DIN）和溶解无机磷（DIP）月尺度4 km无缝数据集ChinaCoast-DIN-DIP v1.0，基于论文摘要，数据由FTT-SG模型融合原位观测、海洋再分析和卫星数据重建。",
+      "reason": "该研究通过三类互补验证检验了中国近海月尺度营养盐数据集，明确报告了多个独立实测数据来源的区域验证结果、时间序列验证表现及不确定性范围。",
+      "source": {
+        "name": "Earth System Science Data · 数据论文与讨论稿",
+        "kind": "web_list",
+        "firstParty": true
+      },
+      "originalUrl": "https://essd.copernicus.org/preprints/essd-2026-936/",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "timelineAt": "2026-12-05T11:09:24.230Z",
+      "category": "data",
+      "tags": [
+        "数据集/基准",
+        "海洋",
+        "定量反演",
+        "Copernicus"
+      ],
+      "score": 81,
+      "selected": true
+    },
     {
       "id": "mmnxrqorcpm15sktbb3y9ljnj",
       "title": "预印本提出结合共形预测与光谱解混的高光谱土地覆盖分类不确定性诊断框架",
@@ -5780,6 +5804,33 @@
     }
   ],
   "reports": [
+    {
+      "kind": "daily",
+      "key": "2026-12-06",
+      "title": "遥感日报 · 2026-12-06",
+      "generatedAt": "2026-12-06T00:00:21.685Z",
+      "editorialMode": "model",
+      "lead": {
+        "title": "中国近海2003–2022年氮磷月尺度无缝数据集发布",
+        "leadParagraph": "预印本发布ChinaCoast-DIN-DIP v1.0数据集，覆盖中国近海2003–2022年表层溶解无机氮和溶解无机磷，提供4 km分辨率月尺度无缝数据。据论文摘要，该数据集由FTT-SG模型融合原位观测、海洋再分析和卫星数据重建。"
+      },
+      "overview": null,
+      "sections": [
+        {
+          "label": "数据集与基准",
+          "summary": null,
+          "items": [
+            {
+              "itemId": "rp6fixlqviyex3s52ig5yitzs",
+              "title": "ChinaCoast-DIN-DIP v1.0：中国近海2003–2022年4 km分辨率表层溶解无机氮和磷月尺度无缝数据集（预印本）",
+              "summary": "该预印本提出中国近海2003–2022年表层溶解无机氮（DIN）和溶解无机磷（DIP）月尺度4 km无缝数据集ChinaCoast-DIN-DIP v1.0，基于论文摘要，数据由FTT-SG模型融合原位观测、海洋再分析和卫星数据重建。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/preprints/essd-2026-936/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "kind": "daily",
       "key": "2026-12-05",
@@ -11919,6 +11970,7 @@
       "group": "company",
       "definition": "Copernicus 的遥感研究、观测数据与工程动态。",
       "itemIds": [
+        "rp6fixlqviyex3s52ig5yitzs",
         "qomvd4lk7a0ds6u9m1gyj5u2g",
         "gwy5k3dvoke7fsi2micaevmcd",
         "yl1dq79y3t8y01fdxgsiu4kl9",
@@ -12186,6 +12238,7 @@
       "group": "field",
       "definition": "追踪定量反演的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "rp6fixlqviyex3s52ig5yitzs",
         "mmnxrqorcpm15sktbb3y9ljnj",
         "kcbr9wxduewmujpbecqdxcnob",
         "z3m2ta31dq76j4do8tyv0wbrj",
@@ -12528,6 +12581,7 @@
       "group": "genre",
       "definition": "值得关注的遥感数据集与基准，保留原文入口与适用条件。",
       "itemIds": [
+        "rp6fixlqviyex3s52ig5yitzs",
         "kj21q36jt2y8t1j8xgipzgojn",
         "kcbr9wxduewmujpbecqdxcnob",
         "z3m2ta31dq76j4do8tyv0wbrj",
@@ -12698,7 +12752,7 @@
     }
   ],
   "hot": {
-    "computedAt": "2026-12-05T02:25:16.289Z",
+    "computedAt": "2026-12-06T02:25:25.390Z",
     "windowHours": 48,
     "entries": []
   }
