@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T02:30:10.241Z",
+  "generatedAt": "2026-12-07T02:30:05.906Z",
   "categories": [
     {
       "key": "paper",
@@ -29,19 +29,15 @@
   ],
   "sources": [
     {
+      "name": "Copernicus Data Space · 数据与平台动态",
+      "kind": "rss"
+    },
+    {
       "name": "Earth Engine API · 稳定版本发布",
       "kind": "rss"
     },
     {
-      "name": "earthaccess · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "openEO Python Client · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "ESA · 对地观测",
+      "name": "geemap · 稳定版本发布",
       "kind": "rss"
     },
     {
@@ -49,11 +45,27 @@
       "kind": "rss"
     },
     {
-      "name": "Google Earth 与 Earth Engine · 官方博客",
+      "name": "PySTAC · 稳定版本发布",
       "kind": "rss"
     },
     {
-      "name": "EOReader · 稳定版本发布",
+      "name": "earthaccess · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "ESA · 对地观测",
+      "kind": "rss"
+    },
+    {
+      "name": "GDAL · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "中国科学院空天院 · 科研动态",
+      "kind": "web_list"
+    },
+    {
+      "name": "NASA Earthdata · 科学数据与工具",
       "kind": "rss"
     },
     {
@@ -65,11 +77,7 @@
       "kind": "rss"
     },
     {
-      "name": "arXiv · 遥感与地球观测预印本",
-      "kind": "rss"
-    },
-    {
-      "name": "NASA Earthdata · 科学数据与工具",
+      "name": "openEO Python Client · 稳定版本发布",
       "kind": "rss"
     },
     {
@@ -77,7 +85,15 @@
       "kind": "rss"
     },
     {
-      "name": "geemap · 稳定版本发布",
+      "name": "EOReader · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "arXiv · 遥感与地球观测预印本",
+      "kind": "rss"
+    },
+    {
+      "name": "Google Earth 与 Earth Engine · 官方博客",
       "kind": "rss"
     },
     {
@@ -85,24 +101,8 @@
       "kind": "web_list"
     },
     {
-      "name": "GDAL · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "PySTAC · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
       "name": "TerraTorch · 稳定版本发布",
       "kind": "rss"
-    },
-    {
-      "name": "Copernicus Data Space · 数据与平台动态",
-      "kind": "rss"
-    },
-    {
-      "name": "中国科学院空天院 · 科研动态",
-      "kind": "web_list"
     }
   ],
   "items": [
@@ -8972,6 +8972,177 @@
     },
     {
       "kind": "weekly",
+      "key": "2026-W49",
+      "title": "RSHOT 周报 · 2026-W49",
+      "generatedAt": "2026-12-07T02:01:02.677Z",
+      "editorialMode": "model",
+      "lead": {
+        "title": "长时序数据集扩容与AI遥感方法突破",
+        "leadParagraph": "本期覆盖2026年11月30日至12月6日，遥感领域在数据集建设与人工智能方法创新方面呈现双线并进态势。数据层面，南极冰面湖、欧洲GPS垂直位移、北半球土壤冻融、格陵兰冰面湖排水机制等长时序或高分辨率基准数据集密集发布，亚洲甲烷反演比较（MICA）开放多模型排放估算数据，显示后验排放较先验总体下调约15%。方法层面，Vernier实现天气预报100米降尺度，ControlEarth支持4K语义可控影像生成，LOSCAR统一变化检测的语言与空间输出，RSPrune、SPMR等优化超高分辨率影像处理效率。基础设施方面，中国科学院空天院完成国内最高速率1Tbps激光通信地面验证，天基云技术验证双星成功发射，标志着星地数据传输与天基信息服务能力持续提升。"
+      },
+      "overview": "本期覆盖2026年11月30日至12月6日，遥感领域在数据集建设与人工智能方法创新方面呈现双线并进态势。数据层面，南极冰面湖、欧洲GPS垂直位移、北半球土壤冻融、格陵兰冰面湖排水机制等长时序或高分辨率基准数据集密集发布，亚洲甲烷反演比较（MICA）开放多模型排放估算数据，显示后验排放较先验总体下调约15%。方法层面，Vernier实现天气预报100米降尺度，ControlEarth支持4K语义可控影像生成，LOSCAR统一变化检测的语言与空间输出，RSPrune、SPMR等优化超高分辨率影像处理效率。基础设施方面，中国科学院空天院完成国内最高速率1Tbps激光通信地面验证，天基云技术验证双星成功发射，标志着星地数据传输与天基信息服务能力持续提升。",
+      "sections": [
+        {
+          "label": "地球系统数据集扩容",
+          "summary": "本期多项长时序、高分辨率基准数据集发布，覆盖冰冻圈、水文与生物地球化学循环。南极冰面湖MODIS数据集提供2000–2023年8天分辨率观测；欧洲GPS日尺度垂直位移数据集覆盖1994—2023年4443个天线；北半球土壤冻融数据集FT-KGML以0.1°分辨率提供1950–2025年逐日多层状态；格陵兰冰面湖排水机制分类基准将识别扩展至冰下水力破裂、冰臼等机制；中国近海DIN/DIP月尺度无缝数据集与全球河流泥沙协调站点参考数据集进一步完善海洋与河流观测体系。",
+          "items": [
+            {
+              "itemId": "z3m2ta31dq76j4do8tyv0wbrj",
+              "title": "研究发布 2000–2023 年南极冰面湖 MODIS 数据集，提供 8 天分辨率的长时序观测",
+              "summary": "研究发布了覆盖 2000–2023 年、时间分辨率为 8 天的南极冰面湖（SGL）面积分数数据集。基于论文摘要，该数据集在机器学习框架中融合高时间分辨率 MODIS 影像与高空间分辨率 Sentinel-2 数据。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/9315/2026/"
+            },
+            {
+              "itemId": "yl1dq79y3t8y01fdxgsiu4kl9",
+              "title": "ESSD发表欧洲1994—2023年GPS日尺度垂直位移数据集，用于水文大地测量研究",
+              "summary": "ESSD发表欧洲及周边地区1994—2023年GPS日尺度垂直位移质量控制数据集，服务于水文大地测量与陆地水储量（TWS）研究。基于论文摘要，数据覆盖4443个GPS天线，经过预处理和预筛选以剔除看似与水圈荷载无关的位移，并依据2003—2022年水文模型分类为长期（>1.1年）、季节（4个月至1.4年）和短期（2天至5个月）三个基准数据集。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/9057/2026/"
+            },
+            {
+              "itemId": "i66a28wvvb3fsepmu1nsq2mq8",
+              "title": "研究发布北半球1950–2025年知识引导逐日多层土壤冻融数据集FT-KGML",
+              "summary": "基于论文摘要，研究发布FT-KGML数据集，以0.1°空间分辨率提供北半球冻土区1950–2025年10、30和50 cm深度的逐日土壤冻融状态。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/9011/2026/"
+            },
+            {
+              "itemId": "gwy5k3dvoke7fsi2micaevmcd",
+              "title": "格陵兰冰盖中西部冰面湖排水机制分类基准深度学习数据集发表",
+              "summary": "基于论文摘要，Rines 等发布格陵兰冰盖中西部冰面湖排水机制分类基准数据集，将分类由排水速率扩展至冰下水力破裂、冰臼、侧向溪流输导和裂隙场等机制。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/9159/2026/"
+            },
+            {
+              "itemId": "kcbr9wxduewmujpbecqdxcnob",
+              "title": "预印本发布全球河流流量、悬沙浓度与悬沙输运量协调站点参考数据集",
+              "summary": "基于论文摘要，Wei 等提出全球河流流量（Q）、悬浮泥沙浓度（SSC）和悬沙输运量（SSL）协调站点参考数据集，用于来源可追溯的泥沙数据分析和模型评估。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/preprints/essd-2026-746/"
+            },
+            {
+              "itemId": "rp6fixlqviyex3s52ig5yitzs",
+              "title": "ChinaCoast-DIN-DIP v1.0：中国近海2003–2022年4 km分辨率表层溶解无机氮和磷月尺度无缝数据集（预印本）",
+              "summary": "该预印本提出中国近海2003–2022年表层溶解无机氮（DIN）和溶解无机磷（DIP）月尺度4 km无缝数据集ChinaCoast-DIN-DIP v1.0，基于论文摘要，数据由FTT-SG模型融合原位观测、海洋再分析和卫星数据重建。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/preprints/essd-2026-936/"
+            }
+          ]
+        },
+        {
+          "label": "甲烷反演与因果基准",
+          "summary": "亚洲甲烷反演比较（MICA）基于六个反演系统同化地面与GOSAT卫星观测，建立2010–2021年区域排放数据集，验证显示反演后模型—观测RMSE显著降低，研究区后验排放较先验总体下调约15%，东亚降幅约25.8%。同期，GeoSeek预印本提出行星尺度地球观测因果定位任务，构建包含10,239个因果对的基准，覆盖8类结果和17类原因，推动遥感从状态监测向因果推理与归因分析延伸。",
+          "items": [
+            {
+              "itemId": "qomvd4lk7a0ds6u9m1gyj5u2g",
+              "title": "亚洲甲烷反演比较（MICA）：多模型估算区域与国家排放并开放数据集",
+              "summary": "MICA研究基于六个反演系统同化地面原位测量与GOSAT卫星反演，建立2010–2021年亚洲区域甲烷排放数据集。基于论文摘要，独立地面和气球观测验证显示反演后模型—观测RMSE显著降低，研究区后验排放较先验总体下调约15%，东亚降幅约25.8%；研究还报告印度、巴基斯坦和孟加拉国国家温室气体清单存在系统性低报，并指出水平分辨率是模型间差异的重要驱动因素。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/9289/2026/"
+            },
+            {
+              "itemId": "o2dodl75wnfuyzffq3dr69xwt",
+              "title": "GeoSeek 预印本提出行星尺度地球观测因果定位任务与基准",
+              "summary": "GeoSeek 预印本提出“行星搜索”和 GeoSeek 任务：给定观测到的结果，在卫星观测档案中推理并定位其原因。基于论文摘要，作者将 57 个来源的事件整理为 10,239 个因果对，覆盖 8 类结果和 17 类原因，并以两名独立评审者复核的 1,019 对测试集，在接入五种卫星传感器实时档案的交互环境中评测多种开放及专有视觉语言模型和非专家人类。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2612.03873v1"
+            }
+          ]
+        },
+        {
+          "label": "生成式AI与不确定性",
+          "summary": "人工智能方法在遥感生成、理解与不确定性量化方面取得进展。Vernier仅由稀疏气象站监督将HRRR预报降尺度至100米；ControlEarth实现语义布局可控的4K地球观测影像生成；LOSCAR通过单一VLM架构联合输出变化描述与空间掩码；RSPrune提出视觉token剪枝方法优化超高分辨率多模态大模型效率；SPMR实现无需NMS的细粒度目标检测。此外，共形预测与光谱解混结合框架、OCO-2/3二氧化碳反演模拟不确定性量化、全球蒸散发趋势签名拓扑框架等研究，系统提升了遥感产品的可靠性评估与误差诊断能力。",
+          "items": [
+            {
+              "itemId": "fqfgdwh5z1r45pz4rrjfuqo8q",
+              "title": "预印本提出 Vernier：从观测学习将 HRRR 地面天气预报降尺度至 100 m",
+              "summary": "基于论文摘要，Vernier 仅由稀疏气象站监督，将 3 km HRRR 的 2 m 温度、2 m 露点和 10 m 风预报偏差校正并降尺度至 100 m 网格，通过物理先验残差校正、融合地球观测嵌入的编码器及 Searchlight 推理生成相干集合场。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2611.39922v1"
+            },
+            {
+              "itemId": "kj21q36jt2y8t1j8xgipzgojn",
+              "title": "ControlEarth 预印本提出语义布局可控的 4K 地球观测影像生成框架",
+              "summary": "基于论文摘要，ControlEarth 预印本提出由语义布局引导的直接 4K 地球观测影像生成框架，将区域类别提示和结构条件注入预训练多模态 flow-matching Transformer。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2612.06315v1"
+            },
+            {
+              "itemId": "t2hq3h7mt0t5w1mfe8liov4vc",
+              "title": "LOSCAR：以单一 VLM 架构进行地球观测的空间与叙事变化检测（预印本）",
+              "summary": "LOSCAR 通过特定提示在单一多任务 VLM 中联合生成变化的自然语言描述和空间掩码，面向双时相地球观测影像变化检测。基于论文摘要，该模型采用时空架构和将多模态特征转换为稠密图像掩码的空间解码器，支持连续开放词表；多数据集训练后的实验报告其变化描述达到最先进结果，并在复杂语义变化轨迹上实现准确空间定位与稳健推理。代码和数据可用性未说明。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2612.03848v1"
+            },
+            {
+              "itemId": "grrg9dx8vg1h5bt3czrsweo96",
+              "title": "RSPrune 预印本提出面向超高分辨率遥感多模态大模型的移除敏感度引导视觉 token 剪枝方法",
+              "summary": "基于论文摘要，RSPrune 面向超高分辨率遥感图像的多模态大模型处理，在中间 ViT 层模拟分组移除、估计查询条件下的移除敏感度，并以空间约束的证据覆盖进行固定预算 token 选择。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2612.06109v1"
+            },
+            {
+              "itemId": "fzcf8h106vy05zwa3p7eqky50",
+              "title": "SPMR：结合集合预测与多正样本识别的遥感图像细粒度目标检测框架（预印本）",
+              "summary": "SPMR 是一种遥感图像细粒度目标检测框架，将集合预测与多正样本识别结合，无需 NMS 即可完成推理。基于论文摘要，该方法通过稀疏方向候选框网络（SOPN）生成类无关方向候选框，再由查询感知细化头（QARH）执行细粒度识别，并利用双阶段共识评分（DSCS）融合两阶段得分。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2611.41003v1"
+            },
+            {
+              "itemId": "mmnxrqorcpm15sktbb3y9ljnj",
+              "title": "预印本提出结合共形预测与光谱解混的高光谱土地覆盖分类不确定性诊断框架",
+              "summary": "Lina Jarboui 提出结合共形预测与光谱解混的框架，用于校准并诊断高光谱土地覆盖图的像元级分类不确定性。基于论文摘要，丰度熵用于划分校准组，标签充足时再加入类别归属；在标注像素随机抽样且不要求空间独立的条件下建立组条件覆盖保证，并将预测集仅含制图类别的像元标为可靠，其余像元按丰度熵、像元亮度和集成分歧给出诊断类别。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2612.06068v1"
+            },
+            {
+              "itemId": "fwbreyfwbzag0d6kuipfqeak2",
+              "title": "预印本记录OCO-2/3任务二氧化碳反演的模拟不确定性量化实现",
+              "summary": "该预印本记录了面向OCO-2/3卫星大气二氧化碳反演的模拟不确定性量化（SBUQ）实现。基于论文摘要，研究通过蒙特卡洛实验纳入大气与地表条件的实际变化及观测系统认知不完善带来的误差，研究反演结果与真实状态的联合概率行为；该方法建立了给定反演状态的柱平均二氧化碳浓度XCO2统计模型，可应用于业务数据产品。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2612.01404v1"
+            },
+            {
+              "itemId": "uypdchabzxokifu2zdesm4ocz",
+              "title": "全球蒸散发趋势研究系统比较14套数据集并提出趋势签名拓扑框架",
+              "summary": "该研究系统比较2000–2019年14套全球陆地蒸散发（ET）数据集，并提出按多产品集合中趋势签名分类的拓扑框架。基于论文摘要，许多产品以正趋势为主，但多区域的幅度和方向缺乏一致，部分区域趋势相差超过一个数量级，显著趋势的空间格局高度依赖产品；放大负趋势的产品持续反对集合主导方向，而放大正趋势的产品往往在多数数据集变化弱或不显著处产生显著趋势。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/8989/2026/"
+            }
+          ]
+        },
+        {
+          "label": "星地通信与产品运维",
+          "summary": "星地数据传输与天基基础设施建设取得突破，同时数据产品质量控制受到关注。中国科学院空天信息创新研究院在密云站完成国内最高速率激光通信地面无线实验，实现最高下行1Tbps传输，小时级稳定零误码且效率保持95%以上。天基云技术验证01、02卫星成功发射，将开展网云化天基信息服务系统试验验证。运维方面，Copernicus Data Space针对Sentinel-5P O3和CLOUD产品UPAS 3.0.1的QA值异常问题发布临时过滤建议，提示饱和标志错误设置可能导致常用QA筛选出现轨道区域空缺。",
+          "items": [
+            {
+              "itemId": "y5a0q59cme2slw710a7r342fl",
+              "title": "中国科学院空天院完成国内最高速率激光通信地面无线实验，最高下行1Tbps",
+              "summary": "中国科学院空天信息创新研究院联合多家单位完成国内最高速率激光通信地面无线实验验证，在中国遥感卫星地面站密云站实现最高下行1Tbps数据传输速率。实验在大气相干长度约3厘米的中等偏强湍流条件下开展，报告小时级稳定零误码通信、传输效率稳定保持95%以上，使用自主研发的全国产化设备搭建地面试验平台。",
+              "sourceName": "中国科学院空天院 · 科研动态",
+              "originalUrl": "https://aircas.cas.cn/dtxw/kydt/202612/t20261202_8319191.html"
+            },
+            {
+              "itemId": "a798zjxmt2sg896umfdq5c261",
+              "title": "天基云技术验证01、02卫星成功发射",
+              "summary": "天基云技术验证01、02卫星于2026年11月29日由长征六号丙遥三运载火箭在太原卫星发射中心成功发射，并进入预定轨道。作为天基云系列卫星的首组星，双星将开展网云化天基信息服务系统试验验证和卫星组网互联，应用方向包括应急减灾、农业监测等领域。工程由中国科学院负责组织实施，本次发射标志着天基信息服务体系建设进入在轨验证阶段。",
+              "sourceName": "中国科学院空天院 · 科研动态",
+              "originalUrl": "https://aircas.cas.cn/dtxw/kydt/202611/t20261130_8317857.html"
+            },
+            {
+              "itemId": "frlrh92x9dfbijes2cqzhchr6",
+              "title": "Copernicus Data Space说明Sentinel-5P O3和CLOUD产品UPAS 3.0.1的QA值问题，并给出UPAS 3.0.2部署前的临时过滤建议",
+              "summary": "Copernicus Data Space针对Sentinel-5P O3和CLOUD产品的UPAS 3.0.1处理质量问题给出临时过滤建议：饱和标志被过于频繁地错误设置，导致QA值过度降低，常用QA值大于0.5的筛选可能使部分轨道区域出现空缺。",
+              "sourceName": "Copernicus Data Space · 数据与平台动态",
+              "originalUrl": "https://dataspace.copernicus.eu/news/2026-11-30-sentinel-5p-o3-and-cloud-upas-301-qa-value-issue-and-temporary-filtering"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "weekly",
       "key": "2026-W48",
       "title": "RSHOT 周报 · 2026-W48",
       "generatedAt": "2026-11-30T02:00:31.272Z",
@@ -12752,7 +12923,7 @@
     }
   ],
   "hot": {
-    "computedAt": "2026-12-06T02:25:25.390Z",
+    "computedAt": "2026-12-07T02:25:33.026Z",
     "windowHours": 48,
     "entries": []
   }
