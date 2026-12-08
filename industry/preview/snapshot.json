@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T02:30:05.906Z",
+  "generatedAt": "2026-12-08T02:30:08.766Z",
   "categories": [
     {
       "key": "paper",
@@ -29,19 +29,11 @@
   ],
   "sources": [
     {
-      "name": "Copernicus Data Space · 数据与平台动态",
-      "kind": "rss"
-    },
-    {
-      "name": "Earth Engine API · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "geemap · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
       "name": "STAC FastAPI · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "EOReader · 稳定版本发布",
       "kind": "rss"
     },
     {
@@ -49,11 +41,11 @@
       "kind": "rss"
     },
     {
-      "name": "earthaccess · 稳定版本发布",
+      "name": "openEO Python Client · 稳定版本发布",
       "kind": "rss"
     },
     {
-      "name": "ESA · 对地观测",
+      "name": "arXiv · 遥感与地球观测预印本",
       "kind": "rss"
     },
     {
@@ -61,11 +53,27 @@
       "kind": "rss"
     },
     {
+      "name": "Earth System Science Data · 数据论文与讨论稿",
+      "kind": "web_list"
+    },
+    {
+      "name": "TerraTorch · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
       "name": "中国科学院空天院 · 科研动态",
       "kind": "web_list"
     },
     {
-      "name": "NASA Earthdata · 科学数据与工具",
+      "name": "Copernicus Data Space · 数据与平台动态",
+      "kind": "rss"
+    },
+    {
+      "name": "ESA · 对地观测",
+      "kind": "rss"
+    },
+    {
+      "name": "Earth Engine API · 稳定版本发布",
       "kind": "rss"
     },
     {
@@ -77,19 +85,7 @@
       "kind": "rss"
     },
     {
-      "name": "openEO Python Client · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "Rasterio · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "EOReader · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "arXiv · 遥感与地球观测预印本",
+      "name": "geemap · 稳定版本发布",
       "kind": "rss"
     },
     {
@@ -97,15 +93,116 @@
       "kind": "rss"
     },
     {
-      "name": "Earth System Science Data · 数据论文与讨论稿",
-      "kind": "web_list"
+      "name": "Rasterio · 稳定版本发布",
+      "kind": "rss"
     },
     {
-      "name": "TerraTorch · 稳定版本发布",
+      "name": "NASA Earthdata · 科学数据与工具",
+      "kind": "rss"
+    },
+    {
+      "name": "earthaccess · 稳定版本发布",
       "kind": "rss"
     }
   ],
   "items": [
+    {
+      "id": "u4s0hd0i1dqty8t557g476gtb",
+      "title": "Earth Engine API v1.7.56 发布",
+      "originalTitle": "v1.7.56",
+      "summary": "Google Earth Engine API 发布 v1.7.56，更新 v1.7.56rc0 构建产物，并替换 ee.layers.AbstractOverlay、ee.layers.MapLayerOverlay 和 ee.arguments 中已弃用的 goog.structs.Set 方法。",
+      "reason": null,
+      "source": {
+        "name": "Earth Engine API · 稳定版本发布",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://github.com/google/earthengine-api/releases/tag/v1.7.56",
+      "publishedAt": "2026-12-07T18:38:11.000Z",
+      "timelineAt": "2026-12-07T19:20:20.427Z",
+      "category": "rs-tools",
+      "tags": [
+        "工具更新",
+        "云端处理",
+        "Google Earth Engine"
+      ],
+      "score": 25,
+      "selected": false
+    },
+    {
+      "id": "xbt5ao4toyz8wepb4whidjelg",
+      "title": "ESSD 讨论稿构建 1900–2022 年热带主要种植园类型协调年度数据集",
+      "originalTitle": "A harmonized annual dataset of major tropical plantation types from 1900 to 2022",
+      "summary": "基于论文摘要，Zhou 等人在 ESSD 讨论稿中提出 1900–2022 年、南北纬 30° 间四类热带种植园的 0.1°×0.1° 年度协调数据集，区分油棕、橡胶、速生阔叶和速生针叶种植园。",
+      "reason": "该讨论稿将种植树记录、面积统计及土地覆盖和森林变化产品协调为四类热带种植园的世纪尺度年度类型图，并区分速生阔叶与针叶种植园，为跨数据集面积差异和扩张来源比较提供空间显式依据。",
+      "source": {
+        "name": "Earth System Science Data · 数据论文与讨论稿",
+        "kind": "web_list",
+        "firstParty": true
+      },
+      "originalUrl": "https://essd.copernicus.org/preprints/essd-2026-904/",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "timelineAt": "2026-12-07T16:58:21.157Z",
+      "category": "data",
+      "tags": [
+        "数据集/基准",
+        "农业",
+        "森林/生态",
+        "时序分析"
+      ],
+      "score": 81,
+      "selected": true
+    },
+    {
+      "id": "nmj9foex5f1jyjf8x8jw0jsb6",
+      "title": "Copernicus Browser 已完成所有欧盟官方语言翻译",
+      "originalTitle": "Copernicus Browser is fully translated to all EU official languages",
+      "summary": "Copernicus Browser 已全面翻译为所有欧盟官方语言，消除了欧盟公民的语言障碍。此举旨在便利科学传播、教学及下游用户使用地球观测数据，支持自然过程解释、环境行动举证和媒体报道。翻译由 AI 完成，用户可在论坛反馈错误。",
+      "reason": null,
+      "source": {
+        "name": "Copernicus Data Space · 数据与平台动态",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://dataspace.copernicus.eu/news/2026-12-7-copernicus-browser-fully-translated-all-eu-official-languages",
+      "publishedAt": "2026-12-07T14:22:26.000Z",
+      "timelineAt": "2026-12-07T13:47:55.453Z",
+      "category": "rs-tools",
+      "tags": [
+        "工具更新",
+        "多模态",
+        "云端处理",
+        "Copernicus"
+      ],
+      "score": 43,
+      "selected": false
+    },
+    {
+      "id": "crjoe8fcuu8uquymks6kxhvbw",
+      "title": "Copernicus 发布 SSM v2 与 SWI 1km v3，将约 1 km 土壤水分监测扩展至全球",
+      "originalTitle": "From the surface to the roots: Copernicus expands soil moisture monitoring worldwide",
+      "summary": "Copernicus Land Monitoring Service 发布 Surface Soil Moisture（SSM）v2 和 Soil Water Index（SWI）1km v3 产品族，将原面向欧洲的约 1 km 土壤水分产品扩展至全球。",
+      "reason": "SSM v2 与 SWI 1km v3 将约 1 km 土壤水分产品从欧洲扩展至全球，并通过改进反演质控和统一重处理形成自 2015 年 1 月起的一致记录。",
+      "source": {
+        "name": "Copernicus Data Space · 数据与平台动态",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://dataspace.copernicus.eu/news/2026-12-7-surface-roots-copernicus-expands-soil-moisture-monitoring-worldwide",
+      "publishedAt": "2026-12-07T09:38:13.000Z",
+      "timelineAt": "2026-12-07T11:46:33.399Z",
+      "category": "data",
+      "tags": [
+        "行业动态",
+        "SAR",
+        "定量反演",
+        "农业",
+        "气候",
+        "Copernicus"
+      ],
+      "score": 90,
+      "selected": true
+    },
     {
       "id": "rp6fixlqviyex3s52ig5yitzs",
       "title": "ChinaCoast-DIN-DIP v1.0：中国近海2003–2022年4 km分辨率表层溶解无机氮和磷月尺度无缝数据集（预印本）",
@@ -798,32 +895,6 @@
       ],
       "score": 66,
       "selected": true
-    },
-    {
-      "id": "umzgkmdhvemhg8rxf03kyxrva",
-      "title": "《遥感考古：理论、技术与应用》正式出版",
-      "originalTitle": null,
-      "summary": "中国科学院空天信息创新研究院副研究员骆磊撰写的学术专著《遥感考古：理论、技术与应用》近日由测绘出版社正式出版。全书共九章，围绕“理论、技术与应用”主线，系统梳理物探、声呐、多/高光谱、合成孔径雷达和激光雷达等技术，并展望人工智能、大数据、云计算、数字孪生在遥感考古中的应用。",
-      "reason": null,
-      "source": {
-        "name": "中国科学院空天院 · 科研动态",
-        "kind": "web_list",
-        "firstParty": true
-      },
-      "originalUrl": "https://aircas.cas.cn/dtxw/kydt/202611/t20261130_8317950.html",
-      "publishedAt": "2026-11-29T16:00:00.000Z",
-      "timelineAt": "2026-11-30T07:12:19.812Z",
-      "category": "paper",
-      "tags": [
-        "论文/研究",
-        "光学遥感",
-        "SAR",
-        "高光谱",
-        "LiDAR",
-        "中国科学院空天院"
-      ],
-      "score": 40,
-      "selected": false
     },
     {
       "id": "i66a28wvvb3fsepmu1nsq2mq8",
@@ -5804,6 +5875,40 @@
     }
   ],
   "reports": [
+    {
+      "kind": "daily",
+      "key": "2026-12-08",
+      "title": "遥感日报 · 2026-12-08",
+      "generatedAt": "2026-12-08T00:00:25.387Z",
+      "editorialMode": "model",
+      "lead": {
+        "title": "哥白尼将约1公里土壤水分监测扩展至全球",
+        "leadParagraph": "哥白尼土地监测服务发布 SSM v2 与 SWI 1km v3 产品族，将原面向欧洲的约1公里土壤水分监测扩展至全球。ESSD 讨论稿提出1900–2022年热带四类主要种植园的年度协调数据集，为长期种植园变化研究提供新资料。"
+      },
+      "overview": null,
+      "sections": [
+        {
+          "label": "数据集与基准",
+          "summary": null,
+          "items": [
+            {
+              "itemId": "crjoe8fcuu8uquymks6kxhvbw",
+              "title": "Copernicus 发布 SSM v2 与 SWI 1km v3，将约 1 km 土壤水分监测扩展至全球",
+              "summary": "Copernicus Land Monitoring Service 发布 Surface Soil Moisture（SSM）v2 和 Soil Water Index（SWI）1km v3 产品族，将原面向欧洲的约 1 km 土壤水分产品扩展至全球。",
+              "sourceName": "Copernicus Data Space · 数据与平台动态",
+              "originalUrl": "https://dataspace.copernicus.eu/news/2026-12-7-surface-roots-copernicus-expands-soil-moisture-monitoring-worldwide"
+            },
+            {
+              "itemId": "xbt5ao4toyz8wepb4whidjelg",
+              "title": "ESSD 讨论稿构建 1900–2022 年热带主要种植园类型协调年度数据集",
+              "summary": "基于论文摘要，Zhou 等人在 ESSD 讨论稿中提出 1900–2022 年、南北纬 30° 间四类热带种植园的 0.1°×0.1° 年度协调数据集，区分油棕、橡胶、速生阔叶和速生针叶种植园。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/preprints/essd-2026-904/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "kind": "daily",
       "key": "2026-12-06",
@@ -12141,6 +12246,7 @@
       "group": "company",
       "definition": "Copernicus 的遥感研究、观测数据与工程动态。",
       "itemIds": [
+        "crjoe8fcuu8uquymks6kxhvbw",
         "rp6fixlqviyex3s52ig5yitzs",
         "qomvd4lk7a0ds6u9m1gyj5u2g",
         "gwy5k3dvoke7fsi2micaevmcd",
@@ -12213,6 +12319,7 @@
       "group": "field",
       "definition": "追踪SAR 与 InSAR的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "crjoe8fcuu8uquymks6kxhvbw",
         "qneqw9033ifhaece9ww9i3anf",
         "y42cq0hbke9e669k36tl7e5hn",
         "ldyro4e5c422wz3b112rs227o",
@@ -12409,6 +12516,7 @@
       "group": "field",
       "definition": "追踪定量反演的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "crjoe8fcuu8uquymks6kxhvbw",
         "rp6fixlqviyex3s52ig5yitzs",
         "mmnxrqorcpm15sktbb3y9ljnj",
         "kcbr9wxduewmujpbecqdxcnob",
@@ -12584,6 +12692,8 @@
       "group": "field",
       "definition": "追踪农业的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "xbt5ao4toyz8wepb4whidjelg",
+        "crjoe8fcuu8uquymks6kxhvbw",
         "m7x82su33lgworc8nwdv9cu23",
         "mlbrnqvrcvrhb7evdd84xi29b",
         "a798zjxmt2sg896umfdq5c261",
@@ -12608,6 +12718,7 @@
       "group": "field",
       "definition": "追踪森林与生态的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "xbt5ao4toyz8wepb4whidjelg",
         "mjq868a18m244i0n1skmqf9gx",
         "wj3lye4n1u4e7ke32hjfv564t",
         "ux0zet2w5onvdxis7xsg1oxe4",
@@ -12752,6 +12863,7 @@
       "group": "genre",
       "definition": "值得关注的遥感数据集与基准，保留原文入口与适用条件。",
       "itemIds": [
+        "xbt5ao4toyz8wepb4whidjelg",
         "rp6fixlqviyex3s52ig5yitzs",
         "kj21q36jt2y8t1j8xgipzgojn",
         "kcbr9wxduewmujpbecqdxcnob",
@@ -12923,7 +13035,7 @@
     }
   ],
   "hot": {
-    "computedAt": "2026-12-07T02:25:33.026Z",
+    "computedAt": "2026-12-08T02:25:26.406Z",
     "windowHours": 48,
     "entries": []
   }
