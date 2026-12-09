@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T02:30:08.766Z",
+  "generatedAt": "2026-12-09T02:30:06.260Z",
   "categories": [
     {
       "key": "paper",
@@ -29,7 +29,31 @@
   ],
   "sources": [
     {
+      "name": "rioxarray · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "Rasterio · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "Google Earth 与 Earth Engine · 官方博客",
+      "kind": "rss"
+    },
+    {
+      "name": "NASA Earthdata · 科学数据与工具",
+      "kind": "rss"
+    },
+    {
       "name": "STAC FastAPI · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "earthaccess · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "Copernicus Data Space · 数据与平台动态",
       "kind": "rss"
     },
     {
@@ -37,27 +61,15 @@
       "kind": "rss"
     },
     {
-      "name": "PySTAC · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "openEO Python Client · 稳定版本发布",
-      "kind": "rss"
+      "name": "Earth System Science Data · 数据论文与讨论稿",
+      "kind": "web_list"
     },
     {
       "name": "arXiv · 遥感与地球观测预印本",
       "kind": "rss"
     },
     {
-      "name": "GDAL · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "Earth System Science Data · 数据论文与讨论稿",
-      "kind": "web_list"
-    },
-    {
-      "name": "TerraTorch · 稳定版本发布",
+      "name": "PySTAC · 稳定版本发布",
       "kind": "rss"
     },
     {
@@ -65,7 +77,15 @@
       "kind": "web_list"
     },
     {
-      "name": "Copernicus Data Space · 数据与平台动态",
+      "name": "geemap · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "openEO Python Client · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "TerraTorch · 稳定版本发布",
       "kind": "rss"
     },
     {
@@ -81,31 +101,133 @@
       "kind": "rss"
     },
     {
-      "name": "rioxarray · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "geemap · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "Google Earth 与 Earth Engine · 官方博客",
-      "kind": "rss"
-    },
-    {
-      "name": "Rasterio · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "NASA Earthdata · 科学数据与工具",
-      "kind": "rss"
-    },
-    {
-      "name": "earthaccess · 稳定版本发布",
+      "name": "GDAL · 稳定版本发布",
       "kind": "rss"
     }
   ],
   "items": [
+    {
+      "id": "kugy0ypyzz7i33pp1byx73ats",
+      "title": "青藏高原多年冻土区首个90 m分辨率活动层水分数据集发布",
+      "originalTitle": "A first 90 m resolution active layer moisture dataset across the Qinghai–Tibet Plateau permafrost region",
+      "summary": "基于论文摘要，研究发布青藏高原整个多年冻土区的首个90 m分辨率、空间完整的活动层水分数据集，表征整个活动层的深度平均体积含水量。",
+      "reason": "该数据集同时报告随机交叉验证、分组空间交叉验证及最终融合产品的像素级指标，并提供适用区域掩膜和逐像元不确定性估计，可用于判断青藏高原活动层水分图的空间可迁移性。",
+      "source": {
+        "name": "Earth System Science Data · 数据论文与讨论稿",
+        "kind": "web_list",
+        "firstParty": true
+      },
+      "originalUrl": "https://essd.copernicus.org/articles/18/9453/2026/",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "timelineAt": "2026-12-08T17:21:35.274Z",
+      "category": "data",
+      "tags": [
+        "论文/研究",
+        "数据集/基准",
+        "定量反演",
+        "数据质量",
+        "开源生态"
+      ],
+      "score": 78,
+      "selected": true
+    },
+    {
+      "id": "wzgsq51bnekh4si8qzry8v1gd",
+      "title": "ChinaTidalVSC：基于LiDAR相对熵与AlphaEarth Foundation数据的中国潮间带湿地植被结构复杂度10 m年度数据集",
+      "originalTitle": "ChinaTidalVSC: a 10 m wall-to-wall dataset of vegetation structural complexity in China's tidal wetlands derived from LiDAR-based relative entropy and AlphaEarth Foundation data",
+      "summary": "基于论文摘要，ChinaTidalVSC提出植被结构相对熵（VSRE），并生成2017–2025年中国潮间带湿地植被结构复杂度10 m年度图，共九期。",
+      "reason": "提出基于LiDAR三维点分布相对熵的VSRE指标，并与1337个野外样本及AlphaEarth Foundation嵌入结合生成2017–2025年10 m年度产品，同时提供质控样本、标准LAS样例和推理工具，可用于湿地植被结构制图方法比较。",
+      "source": {
+        "name": "Earth System Science Data · 数据论文与讨论稿",
+        "kind": "web_list",
+        "firstParty": true
+      },
+      "originalUrl": "https://essd.copernicus.org/articles/18/9407/2026/",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "timelineAt": "2026-12-08T07:11:28.536Z",
+      "category": "data",
+      "tags": [
+        "数据集/基准",
+        "LiDAR",
+        "森林/生态",
+        "时序分析"
+      ],
+      "score": 87,
+      "selected": true
+    },
+    {
+      "id": "n9ezrn2na3xgbloynxe9xakxn",
+      "title": "ReInsGen：面向遥感影像的视觉先验引导布局到图像生成预印本",
+      "originalTitle": "ReInsGen: Visual Prior-Guided Layout-to-Image Generation for Remote Sensing",
+      "summary": "基于论文摘要，ReInsGen提出参考实例引导的遥感布局到图像生成框架，以全局描述、对象布局、类别和参考实例为条件，改善对象保真度、结构失真与语义一致性。",
+      "reason": "针对布局到图像生成的低保真、结构失真与类别监督限制，提出结合参考实例外观和布局条件的扩散框架，并用四个遥感基准检验其对象保真度及未见类别生成能力。",
+      "source": {
+        "name": "arXiv · 遥感与地球观测预印本",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://arxiv.org/abs/2612.10337v1",
+      "publishedAt": "2026-12-07T04:52:16.000Z",
+      "timelineAt": "2026-12-08T05:50:39.316Z",
+      "category": "paper",
+      "tags": [
+        "论文/研究",
+        "遥感基础模型",
+        "数据融合",
+        "目标检测"
+      ],
+      "score": 76,
+      "selected": true
+    },
+    {
+      "id": "lqbe5ah385wjuu7x1ciice8x0",
+      "title": "SPoC 提出用于高分辨率遥感扩散生成的免训练选择性位置控制方法",
+      "originalTitle": "SPoC: Training-Free Selective Positional Control for High-Resolution Remote-Sensing Diffusion",
+      "summary": "SPoC 提出一种免训练方法，在推理时选择性调整位置编码与注意力，以提升高分辨率遥感扩散生成。基于论文摘要，该方法筛选持续活跃的 RoPE 对，通过频率混合校准相位并利用局部结构线索分别引导高度和宽度响应，再以分块相关性—不确定性路由提高信息丰富区域的 K/V 贡献。",
+      "reason": "SPoC 在不训练扩散模型的情况下，依据 RoPE 对活跃度及区域结构差异选择性调整位置编码、注意力和 K/V 贡献，并以六种高分辨率生成设置报告结果，便于评估免训练分辨率提升方法的设计。",
+      "source": {
+        "name": "arXiv · 遥感与地球观测预印本",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://arxiv.org/abs/2612.09512v1",
+      "publishedAt": "2026-12-06T08:28:45.000Z",
+      "timelineAt": "2026-12-08T04:49:32.037Z",
+      "category": "paper",
+      "tags": [
+        "论文/研究",
+        "遥感基础模型",
+        "部署/工程"
+      ],
+      "score": 71,
+      "selected": true
+    },
+    {
+      "id": "c2izq7aph33wbi9ppohdf40rz",
+      "title": "GeoScaleSeg预印本提出尺度一致的遥感指令分割模型与百万级多GSD数据集",
+      "originalTitle": "GeoScaleSeg: Scale-Consistent Instruction-Driven Segmentation for Remote Sensing",
+      "summary": "基于论文摘要，GeoScaleSeg预印本提出尺度感知视觉语言模型及GeoScaleSeg-1M数据集，用于改善不同GSD下的指令驱动遥感分割。",
+      "reason": "论文针对指令分割忽视GSD变化的问题，提出跨尺度数据集与尺度感知视觉语言模型，并以双分支训练、单分支推理分别约束骨干宏观特征和像素解码器边界结构。",
+      "source": {
+        "name": "arXiv · 遥感与地球观测预印本",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://arxiv.org/abs/2612.09637v1",
+      "publishedAt": "2026-12-06T11:25:39.000Z",
+      "timelineAt": "2026-12-08T04:49:32.028Z",
+      "category": "paper",
+      "tags": [
+        "论文/研究",
+        "语义分割",
+        "数据集/基准",
+        "多模态",
+        "泛化/迁移",
+        "arXiv"
+      ],
+      "score": 79,
+      "selected": true
+    },
     {
       "id": "u4s0hd0i1dqty8t557g476gtb",
       "title": "Earth Engine API v1.7.56 发布",
@@ -726,52 +848,6 @@
       ],
       "score": 74,
       "selected": true
-    },
-    {
-      "id": "kzsww1ebqn0e2gev1js8xd4tx",
-      "title": "《中国图象图形学报》被EI工程索引收录",
-      "originalTitle": null,
-      "summary": "《中国图象图形学报》近日正式纳入EI工程索引数据库收录范围。学报创刊于1996年，现已被Ei Compendex、Scopus、JST、EBSCO等国际数据库收录，并入选中国科协四大学科领域高质量科技期刊T1级。",
-      "reason": null,
-      "source": {
-        "name": "中国科学院空天院 · 科研动态",
-        "kind": "web_list",
-        "firstParty": true
-      },
-      "originalUrl": "https://aircas.cas.cn/dtxw/kydt/202612/t20261201_8318819.html",
-      "publishedAt": "2026-11-30T16:00:00.000Z",
-      "timelineAt": "2026-12-01T10:34:13.431Z",
-      "category": "industry",
-      "tags": [
-        "行业动态",
-        "开源生态",
-        "中国科学院空天院"
-      ],
-      "score": 28,
-      "selected": false
-    },
-    {
-      "id": "tvsg6zqp98snh16t5jup4f2u3",
-      "title": "openEO Python Client v0.55.0 发布",
-      "originalTitle": "openEO Python Client v0.55.0",
-      "summary": "openEO Python Client v0.55.0 发布，新增 openeo.extra.job_management 中的 group_geometries 辅助函数，可将采样位置等几何对象按空间聚类拆分为作业批次，并支持按瓦片网格逐瓦片分组。",
-      "reason": null,
-      "source": {
-        "name": "openEO Python Client · 稳定版本发布",
-        "kind": "rss",
-        "firstParty": true
-      },
-      "originalUrl": "https://github.com/Open-EO/openeo-python-client/releases/tag/v0.55.0",
-      "publishedAt": "2026-12-01T08:19:16.000Z",
-      "timelineAt": "2026-12-01T09:09:17.856Z",
-      "category": "rs-tools",
-      "tags": [
-        "工具更新",
-        "云端处理",
-        "开源生态"
-      ],
-      "score": 55,
-      "selected": false
     },
     {
       "id": "fzcf8h106vy05zwa3p7eqky50",
@@ -5875,6 +5951,67 @@
     }
   ],
   "reports": [
+    {
+      "kind": "daily",
+      "key": "2026-12-09",
+      "title": "遥感日报 · 2026-12-09",
+      "generatedAt": "2026-12-09T00:00:46.055Z",
+      "editorialMode": "model",
+      "lead": {
+        "title": "ChinaTidalVSC发布中国潮间带植被结构10米年度图",
+        "leadParagraph": "ChinaTidalVSC提出植被结构相对熵，生成2017至2025年中国潮间带湿地植被结构复杂度10米年度图。青藏高原多年冻土区首个90米分辨率、空间完整的活动层水分数据集同步发布。GeoScaleSeg以尺度感知视觉语言模型及百万级多GSD数据集，改进不同分辨率下的遥感指令分割。"
+      },
+      "overview": null,
+      "sections": [
+        {
+          "label": "论文与方法",
+          "summary": null,
+          "items": [
+            {
+              "itemId": "c2izq7aph33wbi9ppohdf40rz",
+              "title": "GeoScaleSeg预印本提出尺度一致的遥感指令分割模型与百万级多GSD数据集",
+              "summary": "基于论文摘要，GeoScaleSeg预印本提出尺度感知视觉语言模型及GeoScaleSeg-1M数据集，用于改善不同GSD下的指令驱动遥感分割。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2612.09637v1"
+            },
+            {
+              "itemId": "n9ezrn2na3xgbloynxe9xakxn",
+              "title": "ReInsGen：面向遥感影像的视觉先验引导布局到图像生成预印本",
+              "summary": "基于论文摘要，ReInsGen提出参考实例引导的遥感布局到图像生成框架，以全局描述、对象布局、类别和参考实例为条件，改善对象保真度、结构失真与语义一致性。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2612.10337v1"
+            },
+            {
+              "itemId": "lqbe5ah385wjuu7x1ciice8x0",
+              "title": "SPoC 提出用于高分辨率遥感扩散生成的免训练选择性位置控制方法",
+              "summary": "SPoC 提出一种免训练方法，在推理时选择性调整位置编码与注意力，以提升高分辨率遥感扩散生成。基于论文摘要，该方法筛选持续活跃的 RoPE 对，通过频率混合校准相位并利用局部结构线索分别引导高度和宽度响应，再以分块相关性—不确定性路由提高信息丰富区域的 K/V 贡献。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2612.09512v1"
+            }
+          ]
+        },
+        {
+          "label": "数据集与基准",
+          "summary": null,
+          "items": [
+            {
+              "itemId": "wzgsq51bnekh4si8qzry8v1gd",
+              "title": "ChinaTidalVSC：基于LiDAR相对熵与AlphaEarth Foundation数据的中国潮间带湿地植被结构复杂度10 m年度数据集",
+              "summary": "基于论文摘要，ChinaTidalVSC提出植被结构相对熵（VSRE），并生成2017–2025年中国潮间带湿地植被结构复杂度10 m年度图，共九期。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/9407/2026/"
+            },
+            {
+              "itemId": "kugy0ypyzz7i33pp1byx73ats",
+              "title": "青藏高原多年冻土区首个90 m分辨率活动层水分数据集发布",
+              "summary": "基于论文摘要，研究发布青藏高原整个多年冻土区的首个90 m分辨率、空间完整的活动层水分数据集，表征整个活动层的深度平均体积含水量。",
+              "sourceName": "Earth System Science Data · 数据论文与讨论稿",
+              "originalUrl": "https://essd.copernicus.org/articles/18/9453/2026/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "kind": "daily",
       "key": "2026-12-08",
@@ -12376,6 +12513,7 @@
       "group": "field",
       "definition": "追踪LiDAR的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "wzgsq51bnekh4si8qzry8v1gd",
         "wj3lye4n1u4e7ke32hjfv564t",
         "iuyrnjp0wthooz0sg4zxvky0n",
         "nmyduvxm54vgtav4batzar5bq",
@@ -12461,6 +12599,7 @@
       "group": "field",
       "definition": "追踪目标检测的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "n9ezrn2na3xgbloynxe9xakxn",
         "x127d9a5ocge3h1ra6wzg3k0q",
         "fzcf8h106vy05zwa3p7eqky50",
         "qneqw9033ifhaece9ww9i3anf",
@@ -12484,6 +12623,7 @@
       "group": "field",
       "definition": "追踪语义分割的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "c2izq7aph33wbi9ppohdf40rz",
         "kj21q36jt2y8t1j8xgipzgojn",
         "t2hq3h7mt0t5w1mfe8liov4vc",
         "x127d9a5ocge3h1ra6wzg3k0q",
@@ -12516,6 +12656,7 @@
       "group": "field",
       "definition": "追踪定量反演的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "kugy0ypyzz7i33pp1byx73ats",
         "crjoe8fcuu8uquymks6kxhvbw",
         "rp6fixlqviyex3s52ig5yitzs",
         "mmnxrqorcpm15sktbb3y9ljnj",
@@ -12573,6 +12714,8 @@
       "group": "field",
       "definition": "追踪遥感基础模型的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "n9ezrn2na3xgbloynxe9xakxn",
+        "lqbe5ah385wjuu7x1ciice8x0",
         "grrg9dx8vg1h5bt3czrsweo96",
         "o2dodl75wnfuyzffq3dr69xwt",
         "x127d9a5ocge3h1ra6wzg3k0q",
@@ -12629,6 +12772,7 @@
       "group": "field",
       "definition": "追踪泛化与迁移的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "c2izq7aph33wbi9ppohdf40rz",
         "e39q5zgnyhrkqqp1l0cl9z28m",
         "d1nb9n3fi0cp4p13cvblxc681",
         "pcrc7uazq9i3q4ihhmonbgfpg",
@@ -12718,6 +12862,7 @@
       "group": "field",
       "definition": "追踪森林与生态的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "wzgsq51bnekh4si8qzry8v1gd",
         "xbt5ao4toyz8wepb4whidjelg",
         "mjq868a18m244i0n1skmqf9gx",
         "wj3lye4n1u4e7ke32hjfv564t",
@@ -12742,6 +12887,10 @@
       "group": "genre",
       "definition": "值得关注的遥感论文与研究，保留原文入口与适用条件。",
       "itemIds": [
+        "kugy0ypyzz7i33pp1byx73ats",
+        "n9ezrn2na3xgbloynxe9xakxn",
+        "lqbe5ah385wjuu7x1ciice8x0",
+        "c2izq7aph33wbi9ppohdf40rz",
         "mmnxrqorcpm15sktbb3y9ljnj",
         "grrg9dx8vg1h5bt3czrsweo96",
         "kj21q36jt2y8t1j8xgipzgojn",
@@ -12863,6 +13012,9 @@
       "group": "genre",
       "definition": "值得关注的遥感数据集与基准，保留原文入口与适用条件。",
       "itemIds": [
+        "kugy0ypyzz7i33pp1byx73ats",
+        "wzgsq51bnekh4si8qzry8v1gd",
+        "c2izq7aph33wbi9ppohdf40rz",
         "xbt5ao4toyz8wepb4whidjelg",
         "rp6fixlqviyex3s52ig5yitzs",
         "kj21q36jt2y8t1j8xgipzgojn",
@@ -13035,7 +13187,7 @@
     }
   ],
   "hot": {
-    "computedAt": "2026-12-08T02:25:26.406Z",
+    "computedAt": "2026-12-09T02:30:04.496Z",
     "windowHours": 48,
     "entries": []
   }
