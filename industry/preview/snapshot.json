@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T02:30:06.260Z",
+  "generatedAt": "2026-12-10T02:30:10.439Z",
   "categories": [
     {
       "key": "paper",
@@ -29,63 +29,11 @@
   ],
   "sources": [
     {
-      "name": "rioxarray · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "Rasterio · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "Google Earth 与 Earth Engine · 官方博客",
-      "kind": "rss"
-    },
-    {
-      "name": "NASA Earthdata · 科学数据与工具",
-      "kind": "rss"
-    },
-    {
-      "name": "STAC FastAPI · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "earthaccess · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "Copernicus Data Space · 数据与平台动态",
-      "kind": "rss"
-    },
-    {
-      "name": "EOReader · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "Earth System Science Data · 数据论文与讨论稿",
-      "kind": "web_list"
-    },
-    {
-      "name": "arXiv · 遥感与地球观测预印本",
-      "kind": "rss"
-    },
-    {
-      "name": "PySTAC · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
       "name": "中国科学院空天院 · 科研动态",
       "kind": "web_list"
     },
     {
-      "name": "geemap · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "openEO Python Client · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "TerraTorch · 稳定版本发布",
+      "name": "earthaccess · 稳定版本发布",
       "kind": "rss"
     },
     {
@@ -93,19 +41,218 @@
       "kind": "rss"
     },
     {
-      "name": "Earth Engine API · 稳定版本发布",
+      "name": "Rasterio · 稳定版本发布",
       "kind": "rss"
     },
     {
-      "name": "TorchGeo · 稳定版本发布",
+      "name": "STAC FastAPI · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "Earth System Science Data · 数据论文与讨论稿",
+      "kind": "web_list"
+    },
+    {
+      "name": "openEO Python Client · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "arXiv · 遥感与地球观测预印本",
       "kind": "rss"
     },
     {
       "name": "GDAL · 稳定版本发布",
       "kind": "rss"
+    },
+    {
+      "name": "PySTAC · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "rioxarray · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "Google Earth 与 Earth Engine · 官方博客",
+      "kind": "rss"
+    },
+    {
+      "name": "TerraTorch · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "NASA Earthdata · 科学数据与工具",
+      "kind": "rss"
+    },
+    {
+      "name": "Earth Engine API · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "EOReader · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "geemap · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "Copernicus Data Space · 数据与平台动态",
+      "kind": "rss"
+    },
+    {
+      "name": "TorchGeo · 稳定版本发布",
+      "kind": "rss"
     }
   ],
   "items": [
+    {
+      "id": "gg8fuof3gl5fe7j1hrtvqfwzh",
+      "title": "TerraTorch v1.2.15 发布",
+      "originalTitle": "v1.2.15",
+      "summary": "TerraTorch v1.2.15 发布，修复 TerraMind 的 select_tokens_batched 回退逻辑、tokenizer registry 的 clip_sample 覆盖及 OlmoEarth backbone forward pass 的 API 匹配问题。",
+      "reason": null,
+      "source": {
+        "name": "TerraTorch · 稳定版本发布",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://github.com/torchgeo/terratorch/releases/tag/v1.2.15",
+      "publishedAt": "2026-12-09T15:12:03.000Z",
+      "timelineAt": "2026-12-09T15:21:38.400Z",
+      "category": "rs-tools",
+      "tags": [
+        "工具更新",
+        "遥感基础模型",
+        "开源生态",
+        "部署/工程",
+        "TorchGeo"
+      ],
+      "score": 39,
+      "selected": false
+    },
+    {
+      "id": "ier4erekvbufxbbcx285ngsi2",
+      "title": "Copernicus Data Space 发布新 notebook：用 openEO 矢量数据立方体探索栖息地连通性",
+      "originalTitle": "New Notebook: Explore Habitat Connectivity in openEO with Vector Cubes",
+      "summary": "Copernicus Data Space Ecosystem 发布新 notebook，分步演示如何在 openEO 中利用矢量数据立方体分析安特卫普港周边的树冠斑块连通性。",
+      "reason": "新 notebook 用具体案例演示 openEO 矢量数据立方体与后端 UDF 的组合，将土地覆盖栅格转为可筛选、分组和导出的斑块连通网络，并明确其探索性适用边界。",
+      "source": {
+        "name": "Copernicus Data Space · 数据与平台动态",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://dataspace.copernicus.eu/news/2026-12-9-new-notebook-explore-habitat-connectivity-openeo-vector-cubes",
+      "publishedAt": "2026-12-09T12:58:35.000Z",
+      "timelineAt": "2026-12-09T14:32:22.347Z",
+      "category": "tip",
+      "tags": [
+        "教程/实践",
+        "云端处理",
+        "森林/生态",
+        "开源生态",
+        "Copernicus"
+      ],
+      "score": 62,
+      "selected": true
+    },
+    {
+      "id": "dh8ho7g7gukxiprc493fbc8of",
+      "title": "Copernicus CDSE 服务 12 月 9 日访问降级事件已解决",
+      "originalTitle": "Degradation in access to CDSE services - 09.12",
+      "summary": "12 月 9 日 07:00 至 09:00 CET，CDSE 用户访问 Browser、Sentinel Hub、openEO、Download 和 eodata 等服务时可能出现降级。该时段内新 EO 产品的发布也受到影响，目前问题已解决。",
+      "reason": null,
+      "source": {
+        "name": "Copernicus Data Space · 数据与平台动态",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://dataspace.copernicus.eu/news/2026-12-9-degradation-access-cdse-services-0912",
+      "publishedAt": "2026-12-09T08:55:37.000Z",
+      "timelineAt": "2026-12-09T09:27:17.979Z",
+      "category": "industry",
+      "tags": [
+        "行业动态",
+        "云端处理",
+        "Copernicus"
+      ],
+      "score": 20,
+      "selected": false
+    },
+    {
+      "id": "n3obunyvy3yiur1dlvuidqn22",
+      "title": "预印本提出开放词汇变化定位任务、FCEarth 与 FCPrague 数据集及 ChangeScan 方法",
+      "originalTitle": "Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation",
+      "summary": "基于论文摘要，该预印本提出开放词汇变化定位任务，让模型根据自然语言变化查询在影像序列档案中定位发生地点、时间或二者。",
+      "reason": "将自然语言变化查询统一为时空定位任务，并以两组新标注序列数据和兼容任意 VLM 的免训练评分方法提供可比较基线。",
+      "source": {
+        "name": "arXiv · 遥感与地球观测预印本",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://arxiv.org/abs/2612.13564v1",
+      "publishedAt": "2026-12-08T17:32:17.000Z",
+      "timelineAt": "2026-12-09T06:10:23.733Z",
+      "category": "paper",
+      "tags": [
+        "论文/研究",
+        "变化检测",
+        "多模态",
+        "数据集/基准"
+      ],
+      "score": 76,
+      "selected": true
+    },
+    {
+      "id": "d59b020arv0y5jui8p3navvgm",
+      "title": "预印本：利用AlphaEarth地理空间基础模型嵌入将Copernicus DEM GLO-30精化为高分辨率地形图",
+      "originalTitle": "High-resolution terrain mapping from global elevation products using geospatial foundation model embeddings",
+      "summary": "基于论文摘要，该预印本提出以AlphaEarth嵌入为辅助信息，通过残差学习和DEM中心的DualBranch-FiLM结构，将Copernicus DEM GLO-30精化为裸地DTM。",
+      "reason": "该预印本在相同三种融合结构下比较AlphaEarth与Sentinel-1/2，并采用AOI随机划分和LOEO地理迁移测试，区分了嵌入表示与融合设计对GLO-30地形精化的作用。",
+      "source": {
+        "name": "arXiv · 遥感与地球观测预印本",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://arxiv.org/abs/2612.13604v1",
+      "publishedAt": "2026-12-08T18:00:18.000Z",
+      "timelineAt": "2026-12-09T05:09:18.508Z",
+      "category": "paper",
+      "tags": [
+        "论文/研究",
+        "遥感基础模型",
+        "数据融合",
+        "定量反演",
+        "USGS"
+      ],
+      "score": 79,
+      "selected": true
+    },
+    {
+      "id": "ay1328xfz2dt6ywdw6ql1xgz4",
+      "title": "预印本提出 FOVIS：面向超高分辨率遥感推理的中央凹视觉框架",
+      "originalTitle": "FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning",
+      "summary": "基于论文摘要，FOVIS 是面向超高分辨率遥感推理的框架，通过将视觉 token 组织为二维空间块并执行任务相关的选择性计算，在三个既有 UHR 遥感基准和新提出的 R³-VQA 上取得最高分。",
+      "reason": "FOVIS 通过基于查询—块亲和度与问题意图引导的中央凹路由，将超高分辨率遥感影像中的证据定位与推理结合，并提出含2K样本、5类推理的R³-VQA基准。",
+      "source": {
+        "name": "arXiv · 遥感与地球观测预印本",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://arxiv.org/abs/2612.13625v1",
+      "publishedAt": "2026-12-08T18:13:32.000Z",
+      "timelineAt": "2026-12-09T05:09:18.501Z",
+      "category": "paper",
+      "tags": [
+        "论文/研究",
+        "遥感基础模型",
+        "多模态",
+        "数据集/基准",
+        "泛化/迁移"
+      ],
+      "score": 74,
+      "selected": true
+    },
     {
       "id": "kugy0ypyzz7i33pp1byx73ats",
       "title": "青藏高原多年冻土区首个90 m分辨率活动层水分数据集发布",
@@ -662,30 +809,6 @@
       "selected": false
     },
     {
-      "id": "xl6wpj5596cd53x1n35ifa4tq",
-      "title": "Earth Engine API v1.7.55 发布",
-      "originalTitle": "v1.7.55",
-      "summary": "Google Earth Engine 发布 Earth Engine API v1.7.55，客户端库更新构建产物与 algorithms.json，并防止 GcsHelper.download_dir_to_temp 路径穿越。publish-to-npm 工作流改用 NPM“trusted publishing”，且仅支持 immutable type。",
-      "reason": null,
-      "source": {
-        "name": "Earth Engine API · 稳定版本发布",
-        "kind": "rss",
-        "firstParty": true
-      },
-      "originalUrl": "https://github.com/google/earthengine-api/releases/tag/v1.7.55",
-      "publishedAt": "2026-12-02T20:34:56.000Z",
-      "timelineAt": "2026-12-02T21:04:42.489Z",
-      "category": "rs-tools",
-      "tags": [
-        "工具更新",
-        "Google Earth Engine",
-        "部署/工程",
-        "开源生态"
-      ],
-      "score": 33,
-      "selected": false
-    },
-    {
       "id": "fwbreyfwbzag0d6kuipfqeak2",
       "title": "预印本记录OCO-2/3任务二氧化碳反演的模拟不确定性量化实现",
       "originalTitle": "Simulation-based uncertainty quantification implementation for the Orbiting Carbon Observatory-2/3 missions",
@@ -757,29 +880,6 @@
       "selected": true
     },
     {
-      "id": "dvb7prg9w61ujp3n5p8bip2pb",
-      "title": "Copernicus Browser 30 天访问量突破一百万",
-      "originalTitle": "Copernicus Browser reaches more than one million visitors in 30 days!",
-      "summary": "Copernicus Browser 的 30 天访客量达到一百万并持续增长，访问按唯一 IP 地址统计。平台近期在 Browser URL 根目录加入 llms.txt，方便 AI agents 生成有效链接，例如生成布鲁塞尔 Sentinel-2 影像的直达链接；指南发布后，团队观察到来自常用 AI 聊天 agents 推荐来源的流量增加，认为增长部分与 AI 工具带来的访问提升有关。",
-      "reason": null,
-      "source": {
-        "name": "Copernicus Data Space · 数据与平台动态",
-        "kind": "rss",
-        "firstParty": true
-      },
-      "originalUrl": "https://dataspace.copernicus.eu/news/2026-11-30-copernicus-browser-reaches-more-one-million-visitors-30-days",
-      "publishedAt": "2026-11-30T12:29:29.000Z",
-      "timelineAt": "2026-12-02T08:52:25.685Z",
-      "category": "rs-tools",
-      "tags": [
-        "工具更新",
-        "Copernicus",
-        "云端处理"
-      ],
-      "score": 44,
-      "selected": false
-    },
-    {
       "id": "gwy5k3dvoke7fsi2micaevmcd",
       "title": "格陵兰冰盖中西部冰面湖排水机制分类基准深度学习数据集发表",
       "originalTitle": "A benchmark deep learning dataset for the classification of supraglacial lake drainage mechanism across the central-west Greenland Ice Sheet",
@@ -803,28 +903,6 @@
       ],
       "score": 85,
       "selected": true
-    },
-    {
-      "id": "wztr6kilekuali6fzcnmppzqt",
-      "title": "rioxarray 0.25.2 发布：修复写入 CRS 时保留 transform 的问题",
-      "originalTitle": "0.25.2",
-      "summary": "rioxarray 0.25.2 发布，修复写入 CRS 时保留 transform 的问题（#972）。该版本距上一提交仅包含 1 个提交，贡献者包括 snowman2 与 alfredoahds。",
-      "reason": null,
-      "source": {
-        "name": "rioxarray · 稳定版本发布",
-        "kind": "rss",
-        "firstParty": true
-      },
-      "originalUrl": "https://github.com/vylor/rioxarray/releases/tag/0.25.2",
-      "publishedAt": "2026-12-01T16:05:02.000Z",
-      "timelineAt": "2026-12-02T05:33:21.931Z",
-      "category": "rs-tools",
-      "tags": [
-        "工具更新",
-        "开源生态"
-      ],
-      "score": 36,
-      "selected": false
     },
     {
       "id": "y5a0q59cme2slw710a7r342fl",
@@ -5951,6 +6029,60 @@
     }
   ],
   "reports": [
+    {
+      "kind": "daily",
+      "key": "2026-12-10",
+      "title": "遥感日报 · 2026-12-10",
+      "generatedAt": "2026-12-10T00:00:38.042Z",
+      "editorialMode": "model",
+      "lead": {
+        "title": "AlphaEarth嵌入助力全球30米DEM精化为高分辨率裸地地形",
+        "leadParagraph": "新预印本利用AlphaEarth地理空间基础模型嵌入，通过残差学习与DualBranch-FiLM结构将Copernicus DEM GLO-30精化为高分辨率裸地DTM。同日，开放词汇变化定位与超高分辨率中央凹视觉框架FOVIS相继提出，Copernicus Data Space也发布了栖息地连通性分析新工具。"
+      },
+      "overview": null,
+      "sections": [
+        {
+          "label": "论文与方法",
+          "summary": null,
+          "items": [
+            {
+              "itemId": "d59b020arv0y5jui8p3navvgm",
+              "title": "预印本：利用AlphaEarth地理空间基础模型嵌入将Copernicus DEM GLO-30精化为高分辨率地形图",
+              "summary": "基于论文摘要，该预印本提出以AlphaEarth嵌入为辅助信息，通过残差学习和DEM中心的DualBranch-FiLM结构，将Copernicus DEM GLO-30精化为裸地DTM。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2612.13604v1"
+            },
+            {
+              "itemId": "n3obunyvy3yiur1dlvuidqn22",
+              "title": "预印本提出开放词汇变化定位任务、FCEarth 与 FCPrague 数据集及 ChangeScan 方法",
+              "summary": "基于论文摘要，该预印本提出开放词汇变化定位任务，让模型根据自然语言变化查询在影像序列档案中定位发生地点、时间或二者。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2612.13564v1"
+            },
+            {
+              "itemId": "ay1328xfz2dt6ywdw6ql1xgz4",
+              "title": "预印本提出 FOVIS：面向超高分辨率遥感推理的中央凹视觉框架",
+              "summary": "基于论文摘要，FOVIS 是面向超高分辨率遥感推理的框架，通过将视觉 token 组织为二维空间块并执行任务相关的选择性计算，在三个既有 UHR 遥感基准和新提出的 R³-VQA 上取得最高分。",
+              "sourceName": "arXiv · 遥感与地球观测预印本",
+              "originalUrl": "https://arxiv.org/abs/2612.13625v1"
+            }
+          ]
+        },
+        {
+          "label": "应用与工程实践",
+          "summary": null,
+          "items": [
+            {
+              "itemId": "ier4erekvbufxbbcx285ngsi2",
+              "title": "Copernicus Data Space 发布新 notebook：用 openEO 矢量数据立方体探索栖息地连通性",
+              "summary": "Copernicus Data Space Ecosystem 发布新 notebook，分步演示如何在 openEO 中利用矢量数据立方体分析安特卫普港周边的树冠斑块连通性。",
+              "sourceName": "Copernicus Data Space · 数据与平台动态",
+              "originalUrl": "https://dataspace.copernicus.eu/news/2026-12-9-new-notebook-explore-habitat-connectivity-openeo-vector-cubes"
+            }
+          ]
+        }
+      ]
+    },
     {
       "kind": "daily",
       "key": "2026-12-09",
@@ -12383,6 +12515,7 @@
       "group": "company",
       "definition": "Copernicus 的遥感研究、观测数据与工程动态。",
       "itemIds": [
+        "ier4erekvbufxbbcx285ngsi2",
         "crjoe8fcuu8uquymks6kxhvbw",
         "rp6fixlqviyex3s52ig5yitzs",
         "qomvd4lk7a0ds6u9m1gyj5u2g",
@@ -12581,6 +12714,7 @@
       "group": "field",
       "definition": "追踪变化检测的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "n3obunyvy3yiur1dlvuidqn22",
         "t2hq3h7mt0t5w1mfe8liov4vc",
         "e9ltnkuftkqn56bwxqyg7s2om",
         "zm1w1koscn6xb6tdbkzhrgbjs",
@@ -12656,6 +12790,7 @@
       "group": "field",
       "definition": "追踪定量反演的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "d59b020arv0y5jui8p3navvgm",
         "kugy0ypyzz7i33pp1byx73ats",
         "crjoe8fcuu8uquymks6kxhvbw",
         "rp6fixlqviyex3s52ig5yitzs",
@@ -12714,6 +12849,8 @@
       "group": "field",
       "definition": "追踪遥感基础模型的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "d59b020arv0y5jui8p3navvgm",
+        "ay1328xfz2dt6ywdw6ql1xgz4",
         "n9ezrn2na3xgbloynxe9xakxn",
         "lqbe5ah385wjuu7x1ciice8x0",
         "grrg9dx8vg1h5bt3czrsweo96",
@@ -12772,6 +12909,7 @@
       "group": "field",
       "definition": "追踪泛化与迁移的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "ay1328xfz2dt6ywdw6ql1xgz4",
         "c2izq7aph33wbi9ppohdf40rz",
         "e39q5zgnyhrkqqp1l0cl9z28m",
         "d1nb9n3fi0cp4p13cvblxc681",
@@ -12793,6 +12931,7 @@
       "group": "field",
       "definition": "追踪云端处理的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "ier4erekvbufxbbcx285ngsi2",
         "pk71zslrbaehq42jud6b4bd93",
         "nufwx9l5i1dzk41e0b5tt17zf",
         "zb5gptdjtpjlcnezo0tgdg44n",
@@ -12862,6 +13001,7 @@
       "group": "field",
       "definition": "追踪森林与生态的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "ier4erekvbufxbbcx285ngsi2",
         "wzgsq51bnekh4si8qzry8v1gd",
         "xbt5ao4toyz8wepb4whidjelg",
         "mjq868a18m244i0n1skmqf9gx",
@@ -12887,6 +13027,9 @@
       "group": "genre",
       "definition": "值得关注的遥感论文与研究，保留原文入口与适用条件。",
       "itemIds": [
+        "n3obunyvy3yiur1dlvuidqn22",
+        "d59b020arv0y5jui8p3navvgm",
+        "ay1328xfz2dt6ywdw6ql1xgz4",
         "kugy0ypyzz7i33pp1byx73ats",
         "n9ezrn2na3xgbloynxe9xakxn",
         "lqbe5ah385wjuu7x1ciice8x0",
@@ -13012,6 +13155,8 @@
       "group": "genre",
       "definition": "值得关注的遥感数据集与基准，保留原文入口与适用条件。",
       "itemIds": [
+        "n3obunyvy3yiur1dlvuidqn22",
+        "ay1328xfz2dt6ywdw6ql1xgz4",
         "kugy0ypyzz7i33pp1byx73ats",
         "wzgsq51bnekh4si8qzry8v1gd",
         "c2izq7aph33wbi9ppohdf40rz",
@@ -13172,6 +13317,7 @@
       "group": "genre",
       "definition": "值得关注的遥感教程与实践，保留原文入口与适用条件。",
       "itemIds": [
+        "ier4erekvbufxbbcx285ngsi2",
         "oly7ht74h0ot0mvd61dempnax",
         "vagy2606lxpx63a5kvx2ysjz5",
         "e6k689dwph4dv1hh8r53kh0n7",
@@ -13187,7 +13333,7 @@
     }
   ],
   "hot": {
-    "computedAt": "2026-12-09T02:30:04.496Z",
+    "computedAt": "2026-12-10T02:25:27.486Z",
     "windowHours": 48,
     "entries": []
   }
