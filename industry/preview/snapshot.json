@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T02:30:10.439Z",
+  "generatedAt": "2026-12-21T02:30:09.191Z",
   "categories": [
     {
       "key": "paper",
@@ -33,7 +33,7 @@
       "kind": "web_list"
     },
     {
-      "name": "earthaccess · 稳定版本发布",
+      "name": "Google Earth 与 Earth Engine · 官方博客",
       "kind": "rss"
     },
     {
@@ -41,7 +41,7 @@
       "kind": "rss"
     },
     {
-      "name": "Rasterio · 稳定版本发布",
+      "name": "openEO Python Client · 稳定版本发布",
       "kind": "rss"
     },
     {
@@ -49,15 +49,7 @@
       "kind": "rss"
     },
     {
-      "name": "Earth System Science Data · 数据论文与讨论稿",
-      "kind": "web_list"
-    },
-    {
-      "name": "openEO Python Client · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "arXiv · 遥感与地球观测预印本",
+      "name": "PySTAC · 稳定版本发布",
       "kind": "rss"
     },
     {
@@ -65,7 +57,7 @@
       "kind": "rss"
     },
     {
-      "name": "PySTAC · 稳定版本发布",
+      "name": "earthaccess · 稳定版本发布",
       "kind": "rss"
     },
     {
@@ -73,16 +65,20 @@
       "kind": "rss"
     },
     {
-      "name": "Google Earth 与 Earth Engine · 官方博客",
-      "kind": "rss"
-    },
-    {
       "name": "TerraTorch · 稳定版本发布",
       "kind": "rss"
     },
     {
-      "name": "NASA Earthdata · 科学数据与工具",
+      "name": "Rasterio · 稳定版本发布",
       "kind": "rss"
+    },
+    {
+      "name": "Copernicus Data Space · 数据与平台动态",
+      "kind": "rss"
+    },
+    {
+      "name": "Earth System Science Data · 数据论文与讨论稿",
+      "kind": "web_list"
     },
     {
       "name": "Earth Engine API · 稳定版本发布",
@@ -93,43 +89,70 @@
       "kind": "rss"
     },
     {
-      "name": "geemap · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "Copernicus Data Space · 数据与平台动态",
-      "kind": "rss"
-    },
-    {
       "name": "TorchGeo · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "NASA Earthdata · 科学数据与工具",
+      "kind": "rss"
+    },
+    {
+      "name": "arXiv · 遥感与地球观测预印本",
+      "kind": "rss"
+    },
+    {
+      "name": "geemap · 稳定版本发布",
       "kind": "rss"
     }
   ],
   "items": [
     {
-      "id": "gg8fuof3gl5fe7j1hrtvqfwzh",
-      "title": "TerraTorch v1.2.15 发布",
-      "originalTitle": "v1.2.15",
-      "summary": "TerraTorch v1.2.15 发布，修复 TerraMind 的 select_tokens_batched 回退逻辑、tokenizer registry 的 clip_sample 覆盖及 OlmoEarth backbone forward pass 的 API 匹配问题。",
-      "reason": null,
+      "id": "b1gz2hkfjw76jz06xdhl8i5ja",
+      "title": "预印本提出 TerraMoisture，利用 TerraMind 卫星基础模型嵌入估计全球根区土壤湿度时空动态",
+      "originalTitle": "TerraMoisture: satellite foundation-model embeddings reveal global root-zone soil moisture dynamics across space and time",
+      "summary": "基于论文摘要，TerraMoisture 将逐次获取的 Sentinel-1 和 Sentinel-2 TerraMind 嵌入与 ERA5-Land 气象、静态及植被预测变量结合，以 Transformer 估计 300 m 分辨率、0–10、10–30 和 30–100 cm 深度的每日土壤湿度。",
+      "reason": "该预印本通过输入交换实验与 Shapley 值验证逐次获取的 TerraMind 卫星嵌入对根区土壤湿度估计的空间和时间信息贡献，并报告新站点、新年份及两者兼具条件下的误差结果。",
       "source": {
-        "name": "TerraTorch · 稳定版本发布",
+        "name": "arXiv · 遥感与地球观测预印本",
         "kind": "rss",
         "firstParty": true
       },
-      "originalUrl": "https://github.com/torchgeo/terratorch/releases/tag/v1.2.15",
-      "publishedAt": "2026-12-09T15:12:03.000Z",
-      "timelineAt": "2026-12-09T15:21:38.400Z",
-      "category": "rs-tools",
+      "originalUrl": "https://arxiv.org/abs/2612.14734v1",
+      "publishedAt": "2026-12-09T10:25:15.000Z",
+      "timelineAt": "2026-12-10T05:29:42.131Z",
+      "category": "paper",
       "tags": [
-        "工具更新",
+        "论文/研究",
+        "定量反演",
         "遥感基础模型",
-        "开源生态",
-        "部署/工程",
-        "TorchGeo"
+        "多模态"
       ],
-      "score": 39,
-      "selected": false
+      "score": 77,
+      "selected": true
+    },
+    {
+      "id": "r8daijt2howiijxvqykch5swx",
+      "title": "预印本提出 H2RBoxGeo：仅用水平框标注学习跨视图目标地理定位的旋转框",
+      "originalTitle": "H2RBoxGeo: Weakly Supervised Rotated Box Learning for Cross-View Object Geo-Localization",
+      "summary": "H2RBoxGeo 提出仅用水平框（HBB）标注学习跨视图旋转框（OBB）定位的弱监督框架，以降低跨视图目标地理定位对高成本标注的依赖。基于论文摘要，作者将该问题定义为 HBB-to-OBB CVOGL，构建 CVROGL 数据集及相应基准；实验报告称 H2RBoxGeo 在多数 OBB 定位指标上达到最先进性能。论文为 arXiv 预印本，代码和数据可用性未说明。",
+      "reason": "论文将跨视图目标地理定位从水平框表示扩展为仅用水平框标注学习旋转框的任务，并配套构建 CVROGL 数据集与基准以支持统一评估。",
+      "source": {
+        "name": "arXiv · 遥感与地球观测预印本",
+        "kind": "rss",
+        "firstParty": true
+      },
+      "originalUrl": "https://arxiv.org/abs/2612.15206v1",
+      "publishedAt": "2026-12-09T15:58:06.000Z",
+      "timelineAt": "2026-12-10T05:29:42.112Z",
+      "category": "paper",
+      "tags": [
+        "论文/研究",
+        "目标检测",
+        "数据集/基准",
+        "自监督学习"
+      ],
+      "score": 79,
+      "selected": true
     },
     {
       "id": "ier4erekvbufxbbcx285ngsi2",
@@ -155,29 +178,6 @@
       ],
       "score": 62,
       "selected": true
-    },
-    {
-      "id": "dh8ho7g7gukxiprc493fbc8of",
-      "title": "Copernicus CDSE 服务 12 月 9 日访问降级事件已解决",
-      "originalTitle": "Degradation in access to CDSE services - 09.12",
-      "summary": "12 月 9 日 07:00 至 09:00 CET，CDSE 用户访问 Browser、Sentinel Hub、openEO、Download 和 eodata 等服务时可能出现降级。该时段内新 EO 产品的发布也受到影响，目前问题已解决。",
-      "reason": null,
-      "source": {
-        "name": "Copernicus Data Space · 数据与平台动态",
-        "kind": "rss",
-        "firstParty": true
-      },
-      "originalUrl": "https://dataspace.copernicus.eu/news/2026-12-9-degradation-access-cdse-services-0912",
-      "publishedAt": "2026-12-09T08:55:37.000Z",
-      "timelineAt": "2026-12-09T09:27:17.979Z",
-      "category": "industry",
-      "tags": [
-        "行业动态",
-        "云端处理",
-        "Copernicus"
-      ],
-      "score": 20,
-      "selected": false
     },
     {
       "id": "n3obunyvy3yiur1dlvuidqn22",
@@ -376,29 +376,6 @@
       "selected": true
     },
     {
-      "id": "u4s0hd0i1dqty8t557g476gtb",
-      "title": "Earth Engine API v1.7.56 发布",
-      "originalTitle": "v1.7.56",
-      "summary": "Google Earth Engine API 发布 v1.7.56，更新 v1.7.56rc0 构建产物，并替换 ee.layers.AbstractOverlay、ee.layers.MapLayerOverlay 和 ee.arguments 中已弃用的 goog.structs.Set 方法。",
-      "reason": null,
-      "source": {
-        "name": "Earth Engine API · 稳定版本发布",
-        "kind": "rss",
-        "firstParty": true
-      },
-      "originalUrl": "https://github.com/google/earthengine-api/releases/tag/v1.7.56",
-      "publishedAt": "2026-12-07T18:38:11.000Z",
-      "timelineAt": "2026-12-07T19:20:20.427Z",
-      "category": "rs-tools",
-      "tags": [
-        "工具更新",
-        "云端处理",
-        "Google Earth Engine"
-      ],
-      "score": 25,
-      "selected": false
-    },
-    {
       "id": "xbt5ao4toyz8wepb4whidjelg",
       "title": "ESSD 讨论稿构建 1900–2022 年热带主要种植园类型协调年度数据集",
       "originalTitle": "A harmonized annual dataset of major tropical plantation types from 1900 to 2022",
@@ -421,30 +398,6 @@
       ],
       "score": 81,
       "selected": true
-    },
-    {
-      "id": "nmj9foex5f1jyjf8x8jw0jsb6",
-      "title": "Copernicus Browser 已完成所有欧盟官方语言翻译",
-      "originalTitle": "Copernicus Browser is fully translated to all EU official languages",
-      "summary": "Copernicus Browser 已全面翻译为所有欧盟官方语言，消除了欧盟公民的语言障碍。此举旨在便利科学传播、教学及下游用户使用地球观测数据，支持自然过程解释、环境行动举证和媒体报道。翻译由 AI 完成，用户可在论坛反馈错误。",
-      "reason": null,
-      "source": {
-        "name": "Copernicus Data Space · 数据与平台动态",
-        "kind": "rss",
-        "firstParty": true
-      },
-      "originalUrl": "https://dataspace.copernicus.eu/news/2026-12-7-copernicus-browser-fully-translated-all-eu-official-languages",
-      "publishedAt": "2026-12-07T14:22:26.000Z",
-      "timelineAt": "2026-12-07T13:47:55.453Z",
-      "category": "rs-tools",
-      "tags": [
-        "工具更新",
-        "多模态",
-        "云端处理",
-        "Copernicus"
-      ],
-      "score": 43,
-      "selected": false
     },
     {
       "id": "crjoe8fcuu8uquymks6kxhvbw",
@@ -521,32 +474,6 @@
       "selected": true
     },
     {
-      "id": "pg1xo9laxh38yp3ncnxsmqsn0",
-      "title": "阿萨蒂格岛被东北风暴重塑，Tom's Cove 被冲出新入水口",
-      "originalTitle": "Assateague Island Reshaped by Nor'easter",
-      "summary": "11月24日的东北风暴重塑了阿萨蒂格岛海岸线，摧毁沙丘、停车场和海滩设施，并在弗吉尼亚州南段的 Tom's Cove 冲出新入水口。NASA Worldview 用11月17日与30日的 HLS Sentinel-2B 30米影像对比变化：真彩色图更清楚显示沙粒羽流，短波红外假彩色图（波段12、8A、4）更突出海岸缺口。",
-      "reason": null,
-      "source": {
-        "name": "NASA Earthdata · 科学数据与工具",
-        "kind": "rss",
-        "firstParty": true
-      },
-      "originalUrl": "https://www.earthdata.nasa.gov/news/worldview-image-archive/assateague-island-reshaped-noreaster",
-      "publishedAt": "2026-12-03T20:42:11.000Z",
-      "timelineAt": "2026-12-04T18:47:44.003Z",
-      "category": "tip",
-      "tags": [
-        "应用案例",
-        "光学遥感",
-        "变化检测",
-        "灾害监测",
-        "NASA",
-        "ESA"
-      ],
-      "score": 27,
-      "selected": false
-    },
-    {
       "id": "grrg9dx8vg1h5bt3czrsweo96",
       "title": "RSPrune 预印本提出面向超高分辨率遥感多模态大模型的移除敏感度引导视觉 token 剪枝方法",
       "originalTitle": "RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs",
@@ -592,29 +519,6 @@
       ],
       "score": 80,
       "selected": true
-    },
-    {
-      "id": "b8be95ihpwl1aga6ikecrtpth",
-      "title": "CDSE 互动圣诞工作坊：从卫星影像到艺术版画",
-      "originalTitle": "CDSE Interactive Christmas Workshop: From Satellite Imagery to Art Prints",
-      "summary": "Copernicus Data Space 推出 CDSE 互动圣诞工作坊，引导参与者将卫星影像创作成艺术版画。活动面向制作个性礼物、共同体验节日创作或尝试新型艺术的人群，即使没有看过卫星图像也可参加。",
-      "reason": null,
-      "source": {
-        "name": "Copernicus Data Space · 数据与平台动态",
-        "kind": "rss",
-        "firstParty": true
-      },
-      "originalUrl": "https://dataspace.copernicus.eu/news/2026-12-4-cdse-interactive-christmas-workshop-satellite-imagery-art-prints",
-      "publishedAt": "2026-12-04T07:47:58.000Z",
-      "timelineAt": "2026-12-04T08:36:37.900Z",
-      "category": "tip",
-      "tags": [
-        "教程/实践",
-        "云端处理",
-        "Copernicus"
-      ],
-      "score": 14,
-      "selected": false
     },
     {
       "id": "kcbr9wxduewmujpbecqdxcnob",
@@ -737,29 +641,6 @@
       "selected": true
     },
     {
-      "id": "b9gxfx5wefwn6ebpz4ypdax5k",
-      "title": "openEO Python Client v0.55.1 发布",
-      "originalTitle": "openEO Python Client v0.55.1",
-      "summary": "openEO Python Client v0.55.1 移除了 BatchJob.logs() 的 audience 参数，不再请求日志 audience。此前 v0.55.0 请求 \"all\" 会被部分后端拒绝，现在 execute_batch / start_and_wait 等获取的任务日志（含错误日志）始终为用户（非开发者）日志。",
-      "reason": null,
-      "source": {
-        "name": "openEO Python Client · 稳定版本发布",
-        "kind": "rss",
-        "firstParty": true
-      },
-      "originalUrl": "https://github.com/Open-EO/openeo-python-client/releases/tag/v0.55.1",
-      "publishedAt": "2026-12-03T13:27:26.000Z",
-      "timelineAt": "2026-12-03T16:48:18.133Z",
-      "category": "rs-tools",
-      "tags": [
-        "工具更新",
-        "云端处理",
-        "开源生态"
-      ],
-      "score": 28,
-      "selected": false
-    },
-    {
       "id": "qomvd4lk7a0ds6u9m1gyj5u2g",
       "title": "亚洲甲烷反演比较（MICA）：多模型估算区域与国家排放并开放数据集",
       "originalTitle": "Methane Inversion interComparison (MICA): a multi-model estimation of regional and national emissions in Asia",
@@ -784,29 +665,6 @@
       ],
       "score": 84,
       "selected": true
-    },
-    {
-      "id": "pes74qu03uxxeosi9tmcz23lx",
-      "title": "Copernicus CDSE 基础设施将于 12 月 7 日升级",
-      "originalTitle": "Upgrade of CDSE infrastructure on 07 December 2026",
-      "summary": "Copernicus 宣布 CDSE 基础设施将于 12 月 7 日 10:00 至 16:00（CET）进行计划升级。期间数据访问（Download 和 EOData）、Sentinel Hub 及 Copernicus Browser 服务可能出现轻微中断，新 EO 产品发布或有短暂延迟。",
-      "reason": null,
-      "source": {
-        "name": "Copernicus Data Space · 数据与平台动态",
-        "kind": "rss",
-        "firstParty": true
-      },
-      "originalUrl": "https://dataspace.copernicus.eu/news/2026-12-3-upgrade-cdse-infrastructure-07-december-2026",
-      "publishedAt": "2026-12-03T08:55:09.000Z",
-      "timelineAt": "2026-12-03T09:15:14.969Z",
-      "category": "rs-tools",
-      "tags": [
-        "工具更新",
-        "Copernicus",
-        "云端处理"
-      ],
-      "score": 19,
-      "selected": false
     },
     {
       "id": "fwbreyfwbzag0d6kuipfqeak2",
@@ -12733,6 +12591,7 @@
       "group": "field",
       "definition": "追踪目标检测的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "r8daijt2howiijxvqykch5swx",
         "n9ezrn2na3xgbloynxe9xakxn",
         "x127d9a5ocge3h1ra6wzg3k0q",
         "fzcf8h106vy05zwa3p7eqky50",
@@ -12790,6 +12649,7 @@
       "group": "field",
       "definition": "追踪定量反演的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "b1gz2hkfjw76jz06xdhl8i5ja",
         "d59b020arv0y5jui8p3navvgm",
         "kugy0ypyzz7i33pp1byx73ats",
         "crjoe8fcuu8uquymks6kxhvbw",
@@ -12849,6 +12709,7 @@
       "group": "field",
       "definition": "追踪遥感基础模型的研究方法、数据、工具与应用实践。",
       "itemIds": [
+        "b1gz2hkfjw76jz06xdhl8i5ja",
         "d59b020arv0y5jui8p3navvgm",
         "ay1328xfz2dt6ywdw6ql1xgz4",
         "n9ezrn2na3xgbloynxe9xakxn",
@@ -13027,6 +12888,8 @@
       "group": "genre",
       "definition": "值得关注的遥感论文与研究，保留原文入口与适用条件。",
       "itemIds": [
+        "b1gz2hkfjw76jz06xdhl8i5ja",
+        "r8daijt2howiijxvqykch5swx",
         "n3obunyvy3yiur1dlvuidqn22",
         "d59b020arv0y5jui8p3navvgm",
         "ay1328xfz2dt6ywdw6ql1xgz4",
@@ -13155,6 +13018,7 @@
       "group": "genre",
       "definition": "值得关注的遥感数据集与基准，保留原文入口与适用条件。",
       "itemIds": [
+        "r8daijt2howiijxvqykch5swx",
         "n3obunyvy3yiur1dlvuidqn22",
         "ay1328xfz2dt6ywdw6ql1xgz4",
         "kugy0ypyzz7i33pp1byx73ats",
@@ -13333,7 +13197,7 @@
     }
   ],
   "hot": {
-    "computedAt": "2026-12-10T02:25:27.486Z",
+    "computedAt": "2026-12-21T02:25:23.724Z",
     "windowHours": 48,
     "entries": []
   }
