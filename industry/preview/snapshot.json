@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T02:30:09.358Z",
+  "generatedAt": "2026-12-29T02:30:10.309Z",
   "categories": [
     {
       "key": "paper",
@@ -29,31 +29,19 @@
   ],
   "sources": [
     {
-      "name": "earthaccess · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "ESA · 对地观测",
-      "kind": "rss"
+      "name": "Earth System Science Data · 数据论文与讨论稿",
+      "kind": "web_list"
     },
     {
       "name": "NASA Earthdata · 科学数据与工具",
       "kind": "rss"
     },
     {
-      "name": "TerraTorch · 稳定版本发布",
+      "name": "Google Earth 与 Earth Engine · 官方博客",
       "kind": "rss"
     },
     {
-      "name": "GDAL · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "STAC FastAPI · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "arXiv · 遥感与地球观测预印本",
+      "name": "openEO Python Client · 稳定版本发布",
       "kind": "rss"
     },
     {
@@ -61,27 +49,11 @@
       "kind": "rss"
     },
     {
-      "name": "中国科学院空天院 · 科研动态",
-      "kind": "web_list"
-    },
-    {
-      "name": "rioxarray · 稳定版本发布",
-      "kind": "rss"
-    },
-    {
-      "name": "Earth System Science Data · 数据论文与讨论稿",
-      "kind": "web_list"
-    },
-    {
-      "name": "Google Earth 与 Earth Engine · 官方博客",
+      "name": "earthaccess · 稳定版本发布",
       "kind": "rss"
     },
     {
       "name": "Copernicus Data Space · 数据与平台动态",
-      "kind": "rss"
-    },
-    {
-      "name": "openEO Python Client · 稳定版本发布",
       "kind": "rss"
     },
     {
@@ -93,15 +65,43 @@
       "kind": "rss"
     },
     {
+      "name": "中国科学院空天院 · 科研动态",
+      "kind": "web_list"
+    },
+    {
       "name": "Rasterio · 稳定版本发布",
       "kind": "rss"
     },
     {
-      "name": "geemap · 稳定版本发布",
+      "name": "STAC FastAPI · 稳定版本发布",
       "kind": "rss"
     },
     {
       "name": "Earth Engine API · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "GDAL · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "ESA · 对地观测",
+      "kind": "rss"
+    },
+    {
+      "name": "TerraTorch · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "arXiv · 遥感与地球观测预印本",
+      "kind": "rss"
+    },
+    {
+      "name": "rioxarray · 稳定版本发布",
+      "kind": "rss"
+    },
+    {
+      "name": "geemap · 稳定版本发布",
       "kind": "rss"
     }
   ],
@@ -13197,7 +13197,7 @@
     }
   ],
   "hot": {
-    "computedAt": "2026-12-28T02:25:32.833Z",
+    "computedAt": "2026-12-29T02:25:25.487Z",
     "windowHours": 48,
     "entries": []
   }
